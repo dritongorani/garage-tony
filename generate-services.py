@@ -331,69 +331,73 @@ SERVICES = [
         "hub_url": "index.html#services",
         "hub_label": "Toutes nos prestations",
         "breadcrumb": "Mécanique &amp; entretien — Lyon",
-        "badge": "mécanique et entretien Lyon — révision &amp; réparation 69 / Lyon",
+        "badge": "mécanique auto Lyon — vidange, freins, suspension &amp; pneus en garage",
         "icon": "wrench",
-        "h1": "Mécanique &amp; entretien automobile à Lyon et sa métropole (69)",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Mécanique &amp; entretien Lyon</strong>&nbsp;: révision constructeur, freins, suspension, distribution et réparation mécanique — <strong class=\"font-semibold text-zinc-200\">uniquement au garage</strong>, vous venez à nous sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>, devis gratuit avant toute intervention.",
-        "title": "Mécanique &amp; Entretien Lyon — réparation | Mecanoo",
-        "description": "Mécanique et entretien automobile à Lyon : révision, freins, suspension, distribution et réparation — au garage, devis gratuit, Lyon et sa métropole (69).",
-        "keywords": "mécanique auto Lyon, entretien automobile Lyon, révision voiture 69, réparation mécanique Lyon 69, accueil au garage Lyon",
-        "og_title": "Mécanique &amp; entretien automobile Lyon | Mecanoo",
-        "og_description": "Révision, freins, suspension, distribution et réparation mécanique au garage sur Lyon et sa métropole (69) — devis gratuit.",
+        "h1": "Mécanique &amp; entretien automobile à Lyon — vidange, freins et suspension",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Mécanique auto Lyon</strong>&nbsp;: vidange, filtres et révision constructeur, disques et plaquettes, suspension (amortisseurs, triangles, rotules, biellettes) et pneus — <strong class=\"font-semibold text-zinc-200\">uniquement en garage à Lyon</strong>, sans déplacement. Devis gratuit avant toute intervention.",
+        "title": "Mécanique Lyon — entretien, freins &amp; pneus | Mecanoo",
+        "description": "Mécanique auto Lyon : vidange, révision, filtres, disques et plaquettes, suspension et pneus — entretien voiture en garage à Lyon, devis gratuit.",
+        "keywords": "mécanique auto Lyon, entretien voiture Lyon, vidange freins suspension Lyon, garage mécanique Lyon, révision voiture Lyon, disques plaquettes Lyon, amortisseurs triangles rotules biellettes, pneus Lyon",
+        "og_title": "Mécanique auto Lyon — entretien, freins &amp; suspension | Mecanoo",
+        "og_description": "Vidange, révision, filtres, disques et plaquettes, suspension et pneus — garage mécanique à Lyon, sans déplacement, devis gratuit.",
         "service_name": "Mécanique &amp; entretien Lyon",
-        "service_type": "Révision, entretien et réparation mécanique automobile au garage",
-        "step3": "Réparation ou remplacement des pièces défaillantes, contrôle final et devis validé avant intervention.",
-        "problem_title": "Quand faire entretenir ou réparer son véhicule ?",
-        "problem_intro": "Voyant moteur, bruit suspect, freinage dégradé ou échéance de révision dépassée&nbsp;: un diagnostic ciblé évite les remplacements à l'aveugle et les factures surprises.",
+        "service_type": "Vidange, filtres, révision, freinage (disques/plaquettes), suspension (amortisseurs, triangles, rotules, biellettes) et pneus — garage à Lyon",
+        "step3": "Réparation ou remplacement des pièces défaillantes, contrôle final et devis validé avant intervention, en garage à Lyon.",
+        "problem_title": "Entretien, freins, suspension ou pneus — les cas fréquents",
+        "problem_intro": "Voyant moteur, bruit de roulement, freinage dégradé, tenue de route imprécise ou échéance de révision dépassée&nbsp;: un diagnostic ciblé évite les remplacements à l'aveugle et les factures surprises.",
         "problems": [
-            ("Révision à échéance", "Huile, filtres, bougies et niveaux à contrôler selon le plan constructeur.", "file-text"),
-            ("Freins fatigués", "Disques, plaquettes et liquide de frein — sécurité à ne pas négliger.", "gauge"),
-            ("Suspension / direction", "Amortisseurs, triangles et roulements — bruits et tenue de route dégradés.", "settings"),
-            ("Voyant moteur", "Défaut moteur à lire avant toute réparation mécanique.", "alert-triangle"),
+            ("Révision &amp; vidange", "Huile, filtres, bougies et niveaux à contrôler selon le plan constructeur.", "file-text"),
+            ("Disques &amp; plaquettes", "Freinage dégradé, bruit ou voyant — contrôle et remplacement des disques, plaquettes et liquide de frein.", "gauge"),
+            ("Suspension &amp; direction", "Amortisseurs, triangles, rotules et biellettes usés — bruits, jeu et tenue de route dégradés.", "settings"),
+            ("Pneus &amp; usure", "Usure irrégulière, crevaison ou vibration — montage, équilibrage et contrôle de géométrie.", "car"),
         ],
-        "solution_title": "Révision &amp; réparation mécanique au garage",
-        "solution_intro": "Entretien constructeur et réparation ciblée <strong class=\"font-semibold text-zinc-200\">au garage uniquement</strong> sur Lyon et sa métropole (69)&nbsp;: pas de déplacement à domicile, chaque pièce est remplacée après diagnostic et devis validé.",
+        "solution_title": "Entretien &amp; mécanique en garage à Lyon",
+        "solution_intro": "Vidange, filtres, révision constructeur, freinage (disques et plaquettes), suspension (amortisseurs, triangles, rotules, biellettes) et pneus&nbsp;: tous les travaux sont réalisés <strong class=\"font-semibold text-zinc-200\">en garage à Lyon uniquement</strong>, sans déplacement à domicile. Chaque pièce est remplacée après diagnostic et devis validé.",
         "solution_points": [
-            "Révision constructeur : huile, filtres, bougies et niveaux",
-            "Freins, suspension, direction et transmission",
-            "Diagnostic valise avant remplacement de pièce",
-            "Accueil au garage sur Lyon et sa métropole (69)",
+            "Vidange, filtres à huile / air / habitacle et révision constructeur",
+            "Freinage : disques, plaquettes, liquide et capteurs d'usure",
+            "Suspension : amortisseurs, triangles, rotules et biellettes",
+            "Pneus : montage, équilibrage et contrôle d'usure — garage à Lyon",
         ],
-        "faq_intro": "« mécanique auto Lyon », « révision voiture 69 », « réparation freins Lyon 69 »",
+        "faq_intro": "« mécanique auto Lyon », « entretien voiture Lyon », « vidange freins suspension Lyon », « garage mécanique Lyon »",
         "faqs": [
-            ("Faites-vous les révisions constructeur au garage ?", "Oui : révision selon le plan constructeur (huile, filtres, bougies, niveaux) réalisée au garage sur Lyon et sa métropole (69), avec devis gratuit avant intervention."),
-            ("Pouvez-vous remplacer les freins ou la suspension ?", "Oui : disques, plaquettes, amortisseurs, triangles et roulements sont remplacés après diagnostic du symptôme — aucune pièce n'est changée à l'aveugle."),
-            ("Intervenez-vous sur Lyon et sa métropole ?", "Oui : Accueil au garage sur Lyon et sa métropole (69) — créneau le jour même si disponible, réponse sous 24 h en général. Aucun déplacement pour la mécanique."),
+            ("Faites-vous la vidange et la révision à Lyon ?", "Oui : vidange, filtres à huile, air et habitacle, bougies et niveaux selon le plan constructeur — entretien voiture réalisé en garage mécanique à Lyon, avec devis gratuit avant intervention."),
+            ("Remplacez-vous disques, plaquettes et éléments de suspension ?", "Oui : disques, plaquettes, liquide de frein, amortisseurs, triangles, rotules et biellettes sont remplacés après diagnostic du symptôme — aucune pièce n'est changée à l'aveugle."),
+            ("Prenez-vous en charge les pneus ?", "Oui : montage, démontage, équilibrage et contrôle d'usure ou de géométrie, dans notre garage à Lyon. Indiquez la dimension et le type de véhicule pour un devis rapide."),
+            ("Y a-t-il un déplacement à domicile pour la mécanique ?", "Non : la mécanique et l'entretien sont réalisés exclusivement en garage à Lyon — vous amenez le véhicule à l'atelier. Le déplacement est réservé au diagnostic auto."),
         ],
         "wa_text": "Bonjour%2C%20m%C3%A9canique%20et%20entretien%20Lyon",
-        "img_alt": "Mécanique et entretien automobile à Lyon — révision et réparation au garage Rhône 69",
+        "img_alt": "Mécanique auto Lyon — vidange, révision, disques et plaquettes, suspension et pneus en garage",
+        "hero_image": "images/carrosserie/img_1.jpeg",
+        "hero_img_w": "1536",
+        "hero_img_h": "2048",
         "related_links": [
             ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
-            ("service-carrosserie-devis-photo.html", "Carrosserie &amp; devis photo à Lyon"),
+            ("service-carrosserie-devis-photo.html", "Carrosserie &amp; peinture en cabine à Lyon"),
             ("zone-intervention.html", "Zone d'intervention — Lyon et métropole"),
         ],
         "cards_modern": True,
         "sticky_cta": True,
         "reassurance": [
-            ("wrench", "Toutes marques", "Entretien et réparation mécanique essence, diesel et hybride."),
-            ("timer", "Intervention rapide", "Créneau le jour même si disponible, réponse sous 24 h."),
-            ("file-text", "Devis gratuit", "Chiffrage validé par vous avant toute dépose de pièce."),
-            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
+            ("wrench", "Vidange &amp; révision", "Huile, filtres et contrôles selon le plan constructeur, toutes marques."),
+            ("gauge", "Freins &amp; suspension", "Disques, plaquettes, amortisseurs, triangles, rotules et biellettes."),
+            ("car", "Pneus &amp; géométrie", "Montage, équilibrage et contrôle d'usure au garage à Lyon."),
+            ("map-pin", "Garage à Lyon uniquement", "Vous venez à l'atelier — aucun déplacement pour la mécanique."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "L'entretien en 4 étapes",
         "process_intro": "Aucune pièce n'est remplacée à l'aveugle&nbsp;: le symptôme est diagnostiqué d'abord, et chaque étape est validée avec vous.",
         "process": [
-            ("Diagnostic", "scan-line", "Lecture des codes défaut et contrôle visuel&nbsp;: l'origine du symptôme est identifiée avant toute dépose."),
-            ("Devis", "file-text", "Chiffrage détaillé des pièces et de la main-d'œuvre, validé par vous avant intervention."),
-            ("Réparation", "wrench", "Révision, remplacement des pièces défaillantes et remise en état au garage."),
-            ("Contrôle", "shield-check", "Contrôle final et essai routier — le véhicule est remis en état de fonctionnement avant notre départ."),
+            ("Diagnostic", "scan-line", "Lecture des codes défaut et contrôle visuel de l'usure (freins, suspension, pneus)&nbsp;: l'origine du symptôme est identifiée avant toute dépose."),
+            ("Devis", "file-text", "Chiffrage détaillé des pièces et de la main-d'œuvre (vidange, filtres, disques, amortisseurs, pneus), validé par vous avant intervention."),
+            ("Réparation", "wrench", "Révision, remplacement des pièces défaillantes et remise en état dans notre garage à Lyon."),
+            ("Contrôle", "shield-check", "Contrôle final et essai routier — le véhicule est remis en état de fonctionnement avant restitution."),
         ],
         "cta": {
-            "kicker": "Un entretien ou une révision&nbsp;? Appelez maintenant",
-            "title": "Un bruit, un voyant ou une échéance&nbsp;? Un appel suffit pour cadrer l'intervention.",
-            "text": "Indiquez la marque, le modèle, l'année et le symptôme&nbsp;: nous vous donnons une première orientation et un créneau — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute dépose</strong>.",
-            "points": ["Devis gratuit", "Toutes marques", "Rapidité d'intervention", "Au garage Lyon &amp; 69"],
+            "kicker": "Vidange, révision ou freins&nbsp;? Appelez maintenant",
+            "title": "Un bruit, un voyant ou une échéance&nbsp;? Un appel suffit pour cadrer l'entretien.",
+            "text": "Indiquez la marque, le modèle, l'année et le symptôme&nbsp;: nous vous donnons une première orientation et un créneau au garage à Lyon — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute dépose</strong>.",
+            "points": ["Devis gratuit", "Toutes marques", "Vidange &amp; révision", "Garage mécanique Lyon"],
         },
     },
     {
@@ -412,7 +416,7 @@ SERVICES = [
         "hero": "<strong class=\"font-semibold text-zinc-200\">Carrosserie peinture Lyon</strong>&nbsp;: tous les travaux en atelier à Lyon grâce à notre <strong class=\"font-semibold text-zinc-200\">cabine de peinture professionnelle (four)</strong> — peinture complète et raccords teinte constructeur, portières, ailes, capots, pare-chocs avant/arrière et bas de caisse, tôlerie, redressage et débosselage. <strong class=\"font-semibold text-zinc-200\">Devis rapide par photo sur WhatsApp au 06 03 43 99 54</strong> ou via le formulaire, puis prise en charge exclusivement en garage à Lyon, sans déplacement.",
         "title": "Carrosserie Peinture Lyon — cabine &amp; devis photo | Mecanoo",
         "description": "Carrosserie peinture Lyon : cabine de peinture (four), peinture complète, réparation portière et pare-chocs, tôlerie — devis WhatsApp rapide par photo.",
-        "keywords": "carrosserie peinture Lyon, cabine de peinture Lyon, peinture complète voiture Lyon, réparation portière et pare-chocs Lyon, carrosserie par photo WhatsApp, devis WhatsApp rapide",
+        "keywords": "carrosserie Lyon, carrosserie peinture Lyon, cabine de peinture Lyon, peinture complète voiture Lyon, réparation portière et pare-chocs Lyon, carrosserie par photo WhatsApp, devis WhatsApp rapide",
         "og_title": "Carrosserie peinture Lyon — cabine de peinture &amp; devis photo | Mecanoo",
         "og_description": "Cabine de peinture à Lyon : peinture complète, portières, pare-chocs, tôlerie. Devis carrosserie par photo sur WhatsApp au 06 03 43 99 54 — atelier à Lyon uniquement.",
         "service_name": "Carrosserie, peinture &amp; devis photo Lyon",
@@ -441,6 +445,9 @@ SERVICES = [
             ("Comment obtenir un devis carrosserie rapide ?", "Envoyez vos photos sur WhatsApp au 06 03 43 99 54 (le lien ouvre la conversation, vous joignez les images vous-même) ou utilisez le formulaire en ligne. Prévoyez une vue d'ensemble et un gros plan du dégât — estimation sous 24 h en général, puis prise en charge en atelier, sans déplacement."),
         ],
         "wa_text": "Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20par%20photo%20Lyon.%20Je%20joints%20les%20photos%20dans%20cette%20conversation.%20V%C3%A9hicule%20%3A%20marque%2C%20mod%C3%A8le%2C%20ann%C3%A9e%20et%20commune.",
+        "hero_image": "images/carrosserie/bmw_rest_Img_1.jpeg",
+        "hero_img_w": "1536",
+        "hero_img_h": "2048",
         "img_alt": "Carrosserie et cabine de peinture à Lyon — peinture complète voiture, réparation portière et pare-chocs, devis photo WhatsApp",
         "hero_cta_label": "Demander un devis",
         "hero_cta_href": "#devis",
@@ -1899,6 +1906,9 @@ def build_page(s):
     canonical = f"{SITE}/{s.get('route', s['file'])}"
     nav = render_nav(s["active"], prefix=P)
     hero_href = s.get("hero_cta_href", f"{P}index.html#contact")
+    hero_img = s.get("hero_image", f"{P}images/seo-reparation-voiture-lyon_1.jpg")
+    hero_img_w = s.get("hero_img_w", "1264")
+    hero_img_h = s.get("hero_img_h", "848")
 
     head = render_head({
         "prefix": P,
@@ -1946,7 +1956,7 @@ def build_page(s):
         <div class="mt-10 lg:col-span-2 lg:mt-0">
           <figure class="overflow-hidden rounded-2xl border border-white/10">
             <div class="aspect-[4/5] max-h-[520px] bg-zinc-900/80 sm:aspect-video sm:max-h-none">
-              <img src="{P}images/seo-reparation-voiture-lyon_1.jpg" alt="{s['img_alt']}" width="1264" height="848" loading="eager" decoding="async" class="size-full object-cover object-center" />
+              <img src="{hero_img}" alt="{s['img_alt']}" width="{hero_img_w}" height="{hero_img_h}" loading="eager" decoding="async" class="size-full object-cover object-center" />
             </div>
           </figure>
         </div>
@@ -2279,6 +2289,8 @@ def build_services_hub():
     cards = [HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href) for href, icon, title, desc in hub_items]
 
     other_items = [
+        ("/service-mecanique-entretien.html", "wrench", "Mécanique &amp; entretien à Lyon", "Vidange, révision, freins, suspension et pneus en garage à Lyon."),
+        ("/service-carrosserie-devis-photo.html", "sparkles", "Carrosserie &amp; peinture à Lyon", "Cabine de peinture (four), tous travaux et devis photo WhatsApp."),
         ("/service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte et ABS."),
         ("/service-ecu-clonage.html", "cpu", "Clonage ECU &amp; programmation ECU/BSI", "Copie firmware, codage VIN, synchronisation immo."),
         ("/service-cle-voiture.html", "key-round", "Clé de voiture — programmation", "Clé de rechange, appairage avec l'immobiliseur."),
