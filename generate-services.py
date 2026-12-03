@@ -2329,9 +2329,9 @@ def build_services_hub():
 
     head = render_head({
         "prefix": P,
-        "description": "Services clés auto à Lyon : reproduction de clés et télécommandes, création de clé au garage (perte totale), ouverture de véhicule non destructive, programmation électronique ECU — Lyon et sa métropole (69).",
+        "description": "Services clés auto à Lyon : reproduction de clés, création de clé sur place après perte totale, ouverture non destructive et programmation ECU — devis gratuit.",
         "keywords": "services clés auto Lyon, reproduction clé voiture 69, perte totale clé Lyon, ouverture véhicule sans clé, programmation ECU Rhône",
-        "title": "Services clés auto &amp; électronique Lyon — clés, ouverture, ECU | Mecanoo",
+        "title": "Services clés auto Lyon — ouverture &amp; ECU | Mecanoo",
         "canonical": f"{SITE}/services/",
         "og_title": "Services clés auto & électronique — Lyon | Mecanoo",
         "og_description": "Reproduction de clés, perte totale, ouverture de véhicule et programmation ECU à Lyon et sa métropole (69).",
