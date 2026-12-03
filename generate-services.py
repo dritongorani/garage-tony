@@ -164,11 +164,11 @@ FOOTER = """
     <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-start sm:px-6">
       <div>
         <p class="text-sm text-zinc-400">© <span id="year"></span> Mecanoo Lyon. Tous droits réservés.</p>
-        <p class="mt-2 text-sm text-zinc-400"><a href="{prefix}service-diagnostic.html" class="text-racing hover:underline">Diagnostic</a> · <a href="{prefix}service-abs.html" class="hover:text-zinc-300 hover:underline">Bloc ABS</a> · <a href="{prefix}service-airbag.html" class="hover:text-zinc-300 hover:underline">Airbag</a> · <a href="{prefix}service-ecu-clonage.html" class="hover:text-zinc-300 hover:underline">Calculateurs ECU/BSI</a> · <a href="{prefix}service-reprogrammation.html" class="hover:text-zinc-300 hover:underline">Reprog moteur</a> · <a href="{prefix}service-antipollution.html" class="hover:text-zinc-300 hover:underline">Anti-pollution</a> · <a href="{prefix}zone-intervention.html" class="hover:text-zinc-300 hover:underline">Zone Lyon &amp; Ain</a> · <a href="{prefix}index.html#contact" class="hover:text-zinc-300 hover:underline">Contact</a>.</p>
+        <p class="mt-2 text-sm text-zinc-400"><a href="{prefix}service-diagnostic.html" class="text-racing hover:underline">Diagnostic</a> · <a href="{prefix}service-abs.html" class="hover:text-zinc-300 hover:underline">Bloc ABS</a> · <a href="{prefix}service-mecanique-entretien.html" class="hover:text-zinc-300 hover:underline">Mécanique &amp; Entretien</a> · <a href="{prefix}service-carrosserie-devis-photo.html" class="hover:text-zinc-300 hover:underline">Carrosserie &amp; Devis Photo</a> · <a href="{prefix}service-ecu-clonage.html" class="hover:text-zinc-300 hover:underline">Calculateurs ECU/BSI</a> · <a href="{prefix}service-reprogrammation.html" class="hover:text-zinc-300 hover:underline">Reprog moteur</a> · <a href="{prefix}service-antipollution.html" class="hover:text-zinc-300 hover:underline">Anti-pollution</a> · <a href="{prefix}zone-intervention.html" class="hover:text-zinc-300 hover:underline">Zone Lyon &amp; métropole</a> · <a href="{prefix}index.html#contact" class="hover:text-zinc-300 hover:underline">Contact</a>.</p>
         <p class="mt-2 text-sm text-zinc-400"><span class="font-medium text-zinc-300">Services clés auto &amp; électronique&nbsp;:</span> <a href="{prefix}services/reproduction-cles-auto/" class="hover:text-zinc-300 hover:underline">Reproduction de clés</a> · <a href="{prefix}services/perte-totale-cles-lyon/" class="hover:text-zinc-300 hover:underline">Perte totale de clés</a> · <a href="{prefix}services/ouverture-vehicule-sans-cle/" class="hover:text-zinc-300 hover:underline">Ouverture de véhicule</a> · <a href="{prefix}services/programmation-electronique-ecu/" class="hover:text-zinc-300 hover:underline">Programmation ECU</a> · <a href="{prefix}services/" class="hover:text-zinc-300 hover:underline">Tous les services clés</a>.</p>
       </div>
       <div class="flex flex-col items-start gap-3 sm:items-end">
-        <p class="text-xs text-zinc-400 uppercase tracking-wide text-left sm:text-right">Diagnostic &amp; électronique automobile — Lyon · 69 · Ain 01</p>
+        <p class="text-xs text-zinc-400 uppercase tracking-wide text-left sm:text-right">Diagnostic &amp; électronique automobile — Lyon · 69 · métropole</p>
         <a href="https://wa.me/33603439954" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-[#25D366]/35 bg-[#25D366]/15 px-4 py-2 text-sm font-medium text-emerald-300 transition hover:bg-[#25D366]/25">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.883 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           WhatsApp +33&nbsp;6&nbsp;03&nbsp;43&nbsp;99&nbsp;54
@@ -206,15 +206,15 @@ SERVICES = [
         "hub_url": "index.html#services",
         "hub_label": "Toutes nos prestations",
         "breadcrumb": "Diagnostic électronique — Lyon",
-        "badge": "diagnostic valise Lyon — OBD 69 / Ain 01",
+        "badge": "diagnostic valise Lyon — OBD 69 / Lyon",
         "icon": "scan-line",
         "h1": "Diagnostic électronique &amp; valise OBD à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Diagnostic électronique Lyon</strong>&nbsp;: lecture des codes défaut moteur, boîte, ABS et airbag avec <strong class=\"font-semibold text-zinc-200\">valise OBD multimarque</strong> — rapport complet et devis avant intervention sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Diagnostic électronique Lyon</strong>&nbsp;: lecture des codes défaut moteur, boîte et ABS avec <strong class=\"font-semibold text-zinc-200\">valise OBD multimarque</strong> — accueil au garage ou <strong class=\"font-semibold text-zinc-200\">déplacement possible si nécessaire</strong> sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>, rapport complet et devis avant intervention.",
         "title": "Diagnostic Électronique Lyon — Valise OBD | Mecanoo",
-        "description": "Diagnostic électronique à Lyon : valise OBD multimarque, lecture codes défaut moteur, boîte, ABS et airbag. Rapport et devis — Rhône (69) et Ain (01).",
-        "keywords": "diagnostic électronique Lyon, diagnostic valise Lyon, lecture codes défaut Lyon, diagnostic auto OBD 69, diagnostic automobile Ain 01",
+        "description": "Diagnostic auto à Lyon : valise OBD multimarque, lecture des codes défaut — accueil au garage ou déplacement possible, rapport et devis à Lyon (69).",
+        "keywords": "diagnostic électronique Lyon, diagnostic valise Lyon, lecture codes défaut Lyon, diagnostic auto OBD 69, diagnostic automobile Lyon 69",
         "og_title": "Diagnostic électronique Lyon — Valise OBD | Mecanoo",
-        "og_description": "Diagnostic valise OBD multimarque à Lyon, Rhône (69) et Ain (01) — codes défaut moteur, boîte, ABS, airbag.",
+        "og_description": "Diagnostic valise OBD multimarque à Lyon et sa métropole (69) — codes défaut moteur, boîte et ABS.",
         "service_name": "Diagnostic électronique Lyon",
         "step3": "Rapport détaillé des codes défaut et proposition de réparation chiffrée.",
         "problem_title": "Quand faire un diagnostic électronique automobile ?",
@@ -222,27 +222,27 @@ SERVICES = [
         "problems": [
             ("Voyant moteur allumé", "Code défaut moteur (P0xxx) à lire et interpréter avant toute réparation.", "alert-triangle"),
             ("Mode dégradé", "Véhicule bridé, puissance limitée — origine électronique à identifier rapidement.", "gauge"),
-            ("Voyants ABS / ESP / airbag", "Calculateurs annexes à diagnostiquer (freinage, stabilité, sécurité passive).", "shield-alert"),
+            ("Voyants ABS / ESP", "Calculateurs annexes à diagnostiquer (freinage et stabilité).", "shield-alert"),
             ("Devis aveugle", "Sans diagnostic valise, les réparations se font à l'aveugle et coûtent cher.", "euro"),
         ],
         "solution_title": "Diagnostic valise OBD multimarque",
         "solution_intro": "Lecture et interprétation de tous les calculateurs du véhicule, rapport détaillé avec préconisations et devis transparent avant toute intervention.",
         "solution_points": [
             "Valise OBD multimarque — essence, diesel, hybride",
-            "Lecture et effacement codes défaut moteur, boîte, ABS, airbag",
+            "Lecture et effacement codes défaut moteur, boîte et ABS",
             "Rapport écrit avec préconisations et devis",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Accueil au garage sur Lyon et sa métropole (69)",
+            "Déplacement possible pour le diagnostic si nécessaire",
         ],
         "faq_intro": "« diagnostic valise Lyon », « voyant ABS allumé Lyon », « lecture codes défaut Lyon »",
         "faqs": [
-            ("Que fait un diagnostic électronique automobile ?", "La valise OBD se connecte au calculateur, lit les codes défaut enregistrés (moteur, boîte, ABS, airbag), permet de cibler la panne puis d'effacer les codes après réparation."),
+            ("Que fait un diagnostic électronique automobile ?", "La valise OBD se connecte au calculateur, lit les codes défaut enregistrés (moteur, boîte et ABS), permet de cibler la panne puis d'effacer les codes après réparation."),
             ("Combien coûte un diagnostic valise à Lyon ?", "Tarif selon véhicule et périmètre (moteur seul ou diagnostic complet) — devis après marque et modèle. Souvent déduit du montant de la réparation."),
-            ("Diagnostic sur Peugeot, Citroën, Renault, BMW à Lyon ?", "Oui, valise multimarque essence / diesel / hybride sur Lyon, la métropole, le Rhône (69) et l'Ain (01)."),
+            ("Le diagnostic auto peut-il se faire à domicile à Lyon ?", "Oui : c'est le seul service avec déplacement possible si nécessaire sur Lyon et sa métropole (69). Sinon, nous vous accueillons au garage. Valise multimarque essence, diesel et hybride."),
         ],
         "wa_text": "Bonjour%2C%20diagnostic%20%C3%A9lectronique%20Lyon",
-        "img_alt": "Diagnostic électronique automobile à Lyon — valise OBD Rhône 69 et Ain 01",
+        "img_alt": "Diagnostic électronique automobile à Lyon — valise OBD Rhône 69 — Lyon et métropole",
         "related_links": [
-            ("service-airbag.html", "Réparation airbag — voyant airbag allumé"),
             ("service-abs.html", "Réparation bloc ABS — voyant ABS allumé"),
             ("service-ecu-clonage.html", "Calculateurs ECU/BSI"),
         ],
@@ -256,15 +256,15 @@ SERVICES = [
         "hub_url": "service-diagnostic.html",
         "hub_label": "Diagnostic électronique",
         "breadcrumb": "Réparation bloc ABS — Lyon",
-        "badge": "réparation bloc ABS Lyon — voyant ABS 69 / Ain 01",
+        "badge": "réparation bloc ABS Lyon — voyant ABS 69 / Lyon",
         "icon": "shield-alert",
         "h1": "Réparation bloc ABS &amp; voyant ABS allumé à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Réparation bloc ABS Lyon</strong>&nbsp;: <strong class=\"font-semibold text-zinc-200\">voyant ABS allumé</strong>, capteur de roue défaillant ou pompe de frein — diagnostic du circuit antiblocage, test des capteurs et réparation à domicile sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Réparation bloc ABS Lyon</strong>&nbsp;: <strong class=\"font-semibold text-zinc-200\">voyant ABS allumé</strong>, capteur de roue défaillant ou pompe de frein — diagnostic du circuit antiblocage, test des capteurs et réparation au garage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Réparation Bloc ABS Lyon — Voyant ABS allumé | Mecanoo",
-        "description": "Voyant ABS allumé à Lyon ? Diagnostic et réparation du bloc ABS, capteurs de roues et pompe de frein — intervention à domicile, Rhône (69) et Ain (01).",
-        "keywords": "réparation bloc ABS Lyon, voyant ABS allumé, bloc ABS Lyon, capteur de roue ABS 69, diagnostic freinage ABS Lyon, dépannage ABS Ain 01",
+        "description": "Voyant ABS allumé à Lyon ? Diagnostic et réparation du bloc ABS, capteurs de roues et pompe de frein — accueil au garage, Lyon et sa métropole (69).",
+        "keywords": "réparation bloc ABS Lyon, voyant ABS allumé, bloc ABS Lyon, capteur de roue ABS 69, diagnostic freinage ABS Lyon, dépannage ABS Lyon 69",
         "og_title": "Réparation bloc ABS Lyon — Voyant ABS allumé | Mecanoo",
-        "og_description": "Voyant ABS allumé à Lyon ? Diagnostic et réparation bloc ABS, capteurs de roues — Rhône (69) et Ain (01).",
+        "og_description": "Voyant ABS allumé à Lyon ? Diagnostic et réparation bloc ABS, capteurs de roues — Lyon et sa métropole (69).",
         "service_name": "Réparation bloc ABS Lyon",
         "service_type": "Réparation bloc ABS, capteurs de roue & diagnostic freinage (ABS/ESP/ESC)",
         "step3": "Réparation bloc ABS / capteur de roue — effacement des codes défaut et essai routier.",
@@ -282,20 +282,19 @@ SERVICES = [
             "Lecture des codes défaut ABS / ESP / ESC (C0xxx)",
             "Test des capteurs de vitesse de roue un par un",
             "Réparation ou remplacement du bloc ABS / pompe hydraulique",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Accueil au garage sur Lyon et sa métropole (69)",
         ],
         "faq_intro": "« réparation bloc ABS Lyon », « voyant ABS allumé », « capteur de roue ABS 69 »",
         "faqs": [
             ("Pourquoi mon voyant ABS est-il allumé à Lyon ?", "Un défaut sur le circuit antiblocage : capteur de roue, bloc ou pompe ABS, connectique ou liquide de frein. Le diagnostic valise freinage lit les codes C0xxx pour cibler la panne avant toute pièce."),
             ("Combien coûte une réparation de bloc ABS ?", "Capteur de roue : souvent modeste, une centaine d'euros posé. Bloc ou pompe ABS complet : plusieurs centaines d'euros, bien plus en concession — devis après diagnostic sur Lyon et le 69."),
-            ("Peut-on rouler avec le voyant ABS allumé ?", "Le freinage classique reste fonctionnel, mais l'ABS et souvent l'ESP sont désactivés : sécurité réduite en freinage d'urgence. Intervention Mecanoo sur Lyon, Rhône (69) et Ain (01)."),
+            ("Peut-on rouler avec le voyant ABS allumé ?", "Le freinage classique reste fonctionnel, mais l'ABS et souvent l'ESP sont désactivés : sécurité réduite en freinage d'urgence. Intervention Mecanoo sur Lyon et sa métropole (69)."),
         ],
         "wa_text": "Bonjour%2C%20voyant%20ABS%20allum%C3%A9%20Lyon",
         "img_alt": "Réparation bloc ABS à Lyon — voyant ABS allumé, diagnostic freinage Rhône 69",
         "related_links": [
-            ("service-airbag.html", "Réparation airbag — voyant airbag allumé"),
             ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
-            ("zone-intervention.html", "Zone d'intervention — Lyon, 69 &amp; Ain 01"),
+            ("zone-intervention.html", "Zone d'intervention — Lyon et métropole"),
         ],
         # --- Habillage UI spécifique à la page ABS (sections optionnelles) ---
         "cards_modern": True,
@@ -304,7 +303,7 @@ SERVICES = [
             ("shield-check", "Garantie de réparation", "Pièces et main-d'œuvre — suivi assuré après l'intervention."),
             ("timer", "Intervention rapide", "Diagnostic ciblé le jour même si disponible, réponse sous 24 h."),
             ("file-text", "Devis gratuit", "Chiffrage validé par vous avant toute dépose de pièce."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "La réparation de bloc ABS en 4 étapes",
@@ -319,81 +318,161 @@ SERVICES = [
             "kicker": "Voyant ABS allumé&nbsp;? Appelez maintenant",
             "title": "Un doute sur votre freinage&nbsp;? Un appel suffit pour cadrer la réparation.",
             "text": "Décrivez les symptômes (voyant ABS, pédale dure, code défaut affiché)&nbsp;: nous vous donnons une première orientation et un créneau d'intervention — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute dépose</strong>.",
-            "points": ["Devis gratuit", "Garantie de réparation", "Rapidité d'intervention", "À domicile Lyon &amp; 69"],
+            "points": ["Devis gratuit", "Garantie de réparation", "Rapidité d'intervention", "Au garage Lyon &amp; 69"],
         },
     },
     {
-        "file": "service-airbag.html",
-        "slug": "service-airbag",
-        "active": "diagnostic",
-        "parent_label": "Diagnostic électronique",
-        "parent_url": "service-diagnostic.html",
-        "hub_url": "service-diagnostic.html",
-        "hub_label": "Diagnostic électronique",
-        "breadcrumb": "Réparation airbag — Lyon",
-        "badge": "réparation airbag Lyon — voyant airbag 69 / Ain 01",
-        "icon": "shield-check",
-        "h1": "Réparation airbag &amp; voyant airbag allumé à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Réparation airbag Lyon</strong>&nbsp;: <strong class=\"font-semibold text-zinc-200\">voyant airbag allumé</strong>, contacteur rotatif de volant ou connecteur sous siège — diagnostic du système SRS, test des prétensionneurs et réparation à domicile sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
-        "title": "Réparation Airbag Lyon — Voyant airbag allumé | Mecanoo",
-        "description": "Voyant airbag allumé à Lyon ? Diagnostic SRS, contacteur rotatif et prétensionneurs — réparation airbag à domicile, Rhône (69) et Ain (01).",
-        "keywords": "réparation airbag Lyon, voyant airbag allumé, contacteur rotatif volant Lyon, prétensionneur 69, diagnostic SRS Lyon, airbag Ain 01",
-        "og_title": "Réparation Airbag Lyon — Voyant airbag allumé | Mecanoo",
-        "og_description": "Voyant airbag allumé à Lyon ? Diagnostic SRS et contacteur rotatif — réparation airbag à domicile, Rhône (69) et Ain (01).",
-        "service_name": "Réparation airbag Lyon",
-        "service_type": "Réparation airbag, contacteur rotatif & prétensionneurs — diagnostic système SRS",
-        "step3": "Remplacement de la pièce défaillante, effacement des codes SRS et contrôle du voyant airbag.",
-        "problem_title": "Voyant airbag allumé — les causes fréquentes",
-        "problem_intro": "Contacteur rotatif, connecteur sous siège, prétensionneur ou capteur de choc&nbsp;: le témoin SRS s'allume dès qu'un défaut est enregistré dans le calculateur d'airbag. Le diagnostic valise SRS passe avant toute dépose.",
+        "file": "service-mecanique-entretien.html",
+        "slug": "service-mecanique-entretien",
+        "active": None,
+        "legal": False,
+        "parent_label": None,
+        "parent_url": None,
+        "hub_url": "index.html#services",
+        "hub_label": "Toutes nos prestations",
+        "breadcrumb": "Mécanique &amp; entretien — Lyon",
+        "badge": "mécanique et entretien Lyon — révision &amp; réparation 69 / Lyon",
+        "icon": "wrench",
+        "h1": "Mécanique &amp; entretien automobile à Lyon et sa métropole (69)",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Mécanique &amp; entretien Lyon</strong>&nbsp;: révision constructeur, freins, suspension, distribution et réparation mécanique — <strong class=\"font-semibold text-zinc-200\">uniquement au garage</strong>, vous venez à nous sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>, devis gratuit avant toute intervention.",
+        "title": "Mécanique &amp; Entretien Lyon — réparation | Mecanoo",
+        "description": "Mécanique et entretien automobile à Lyon : révision, freins, suspension, distribution et réparation — au garage, devis gratuit, Lyon et sa métropole (69).",
+        "keywords": "mécanique auto Lyon, entretien automobile Lyon, révision voiture 69, réparation mécanique Lyon 69, accueil au garage Lyon",
+        "og_title": "Mécanique &amp; entretien automobile Lyon | Mecanoo",
+        "og_description": "Révision, freins, suspension, distribution et réparation mécanique au garage sur Lyon et sa métropole (69) — devis gratuit.",
+        "service_name": "Mécanique &amp; entretien Lyon",
+        "service_type": "Révision, entretien et réparation mécanique automobile au garage",
+        "step3": "Réparation ou remplacement des pièces défaillantes, contrôle final et devis validé avant intervention.",
+        "problem_title": "Quand faire entretenir ou réparer son véhicule ?",
+        "problem_intro": "Voyant moteur, bruit suspect, freinage dégradé ou échéance de révision dépassée&nbsp;: un diagnostic ciblé évite les remplacements à l'aveugle et les factures surprises.",
         "problems": [
-            ("Voyant airbag allumé", "Défaut enregistré dans le calculateur SRS — codes B0xxx à lire en priorité.", "alert-triangle"),
-            ("Contacteur rotatif de volant", "Courant porté sur les touchez-commandes et l'airbag volant : contact intermittent.", "rotate-cw"),
-            ("Connecteur sous siège", "Connecteur mal positionné ou corrodé — cause la plus fréquente et la moins onéreuse.", "plug"),
-            ("Capteur de choc / prétensionneur", "Élément pyrotechnique ou capteur hors service : remplacement pièce par pièce.", "shield-alert"),
+            ("Révision à échéance", "Huile, filtres, bougies et niveaux à contrôler selon le plan constructeur.", "file-text"),
+            ("Freins fatigués", "Disques, plaquettes et liquide de frein — sécurité à ne pas négliger.", "gauge"),
+            ("Suspension / direction", "Amortisseurs, triangles et roulements — bruits et tenue de route dégradés.", "settings"),
+            ("Voyant moteur", "Défaut moteur à lire avant toute réparation mécanique.", "alert-triangle"),
         ],
-        "solution_title": "Réparation airbag &amp; contrôle du système SRS",
-        "solution_intro": "Lecture des codes défaut airbag, test des prétensionneurs et de la connectique (volant, sièges, portières), remplacement ciblé de la pièce défaillante — devis avant toute intervention.",
+        "solution_title": "Révision &amp; réparation mécanique au garage",
+        "solution_intro": "Entretien constructeur et réparation ciblée <strong class=\"font-semibold text-zinc-200\">au garage uniquement</strong> sur Lyon et sa métropole (69)&nbsp;: pas de déplacement à domicile, chaque pièce est remplacée après diagnostic et devis validé.",
         "solution_points": [
-            "Lecture et effacement des codes défaut airbag / SRS (B0xxx)",
-            "Test du contacteur rotatif et de la connectique volant, sièges, portières",
-            "Remplacement du contacteur, capteur ou prétensionneur défaillant",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Révision constructeur : huile, filtres, bougies et niveaux",
+            "Freins, suspension, direction et transmission",
+            "Diagnostic valise avant remplacement de pièce",
+            "Accueil au garage sur Lyon et sa métropole (69)",
         ],
-        "faq_intro": "« voyant airbag allumé Lyon », « réparation airbag 69 », « contacteur rotatif volant Lyon »",
+        "faq_intro": "« mécanique auto Lyon », « révision voiture 69 », « réparation freins Lyon 69 »",
         "faqs": [
-            ("Pourquoi mon voyant airbag est-il allumé ?", "Défaut sur le système SRS : contacteur rotatif du volant, connecteur sous siège, prétensionneur, capteur de choc ou bougie pyrotechnique. La valise lit les codes B0xxx pour cibler la panne avant toute dépose."),
-            ("Est-il risqué de rouler avec le voyant airbag allumé ?", "L'airbag peut ne pas se déclencher en cas de choc et certains prétensionneurs sont concernés : roulez prudemment et faites diagnostiquer le système SRS rapidement. Le circuit pyrotechnique n'est jamais manipulé sans consigne constructeur (batterie débranchée, délai de vidage respecté)."),
-            ("Combien coûte une réparation d'airbag à Lyon ?", "Contacteur rotatif : pièce et pose généralement abordables. Capteur, déclencheur ou prétensionneur : selon la marque et la disponibilité de la pièce — devis après diagnostic sur Lyon, le 69 et l'Ain (01)."),
+            ("Faites-vous les révisions constructeur au garage ?", "Oui : révision selon le plan constructeur (huile, filtres, bougies, niveaux) réalisée au garage sur Lyon et sa métropole (69), avec devis gratuit avant intervention."),
+            ("Pouvez-vous remplacer les freins ou la suspension ?", "Oui : disques, plaquettes, amortisseurs, triangles et roulements sont remplacés après diagnostic du symptôme — aucune pièce n'est changée à l'aveugle."),
+            ("Intervenez-vous sur Lyon et sa métropole ?", "Oui : Accueil au garage sur Lyon et sa métropole (69) — créneau le jour même si disponible, réponse sous 24 h en général. Aucun déplacement pour la mécanique."),
         ],
-        "wa_text": "Bonjour%2C%20voyant%20airbag%20allum%C3%A9%20Lyon",
-        "img_alt": "Réparation airbag à Lyon — voyant airbag allumé, diagnostic système SRS Rhône 69",
+        "wa_text": "Bonjour%2C%20m%C3%A9canique%20et%20entretien%20Lyon",
+        "img_alt": "Mécanique et entretien automobile à Lyon — révision et réparation au garage Rhône 69",
         "related_links": [
             ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
-            ("service-abs.html", "Réparation bloc ABS — voyant ABS allumé"),
+            ("service-carrosserie-devis-photo.html", "Carrosserie &amp; devis photo à Lyon"),
+            ("zone-intervention.html", "Zone d'intervention — Lyon et métropole"),
         ],
-        # --- Habillage UI spécifique à la page Airbag (sections optionnelles) ---
         "cards_modern": True,
         "sticky_cta": True,
         "reassurance": [
-            ("shield-check", "Circuit pyrotechnique sécurisé", "Consignes constructeur appliquées — aucune pièce déposée sans précaution."),
-            ("timer", "Intervention rapide", "Diagnostic SRS ciblé le jour même si disponible, réponse sous 24 h."),
+            ("wrench", "Toutes marques", "Entretien et réparation mécanique essence, diesel et hybride."),
+            ("timer", "Intervention rapide", "Créneau le jour même si disponible, réponse sous 24 h."),
             ("file-text", "Devis gratuit", "Chiffrage validé par vous avant toute dépose de pièce."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
-        "process_title": "La réparation d'airbag en 4 étapes",
-        "process_intro": "Aucun élément pyrotechnique n'est déposé à l'aveugle&nbsp;: le calculateur SRS est diagnostiqué d'abord, et chaque étape est validée avec vous avant de passer à la suivante.",
+        "process_title": "L'entretien en 4 étapes",
+        "process_intro": "Aucune pièce n'est remplacée à l'aveugle&nbsp;: le symptôme est diagnostiqué d'abord, et chaque étape est validée avec vous.",
         "process": [
-            ("Diagnostic SRS", "scan-line", "Lecture des codes défaut airbag / SRS (B0xxx), vérification des prétensionneurs, du contacteur rotatif et des connecteurs&nbsp;: la cause réelle est identifiée avant toute dépose."),
-            ("Mise en sécurité", "shield-check", "Batterie débranchée et délai de vidage respecté avant toute intervention sur le circuit pyrotechnique, conformément aux consignes constructeur."),
-            ("Remplacement ciblé", "wrench", "Dépose du contacteur rotatif, du capteur ou du prétensionneur défaillant, remplacement compatible, repose et contrôle des connecteurs."),
-            ("Effacement &amp; contrôle", "activity", "Effacement des codes défaut, vérification du voyant airbag au contacteur puis contrôle final&nbsp;: le témoin SRS reste éteint."),
+            ("Diagnostic", "scan-line", "Lecture des codes défaut et contrôle visuel&nbsp;: l'origine du symptôme est identifiée avant toute dépose."),
+            ("Devis", "file-text", "Chiffrage détaillé des pièces et de la main-d'œuvre, validé par vous avant intervention."),
+            ("Réparation", "wrench", "Révision, remplacement des pièces défaillantes et remise en état au garage."),
+            ("Contrôle", "shield-check", "Contrôle final et essai routier — le véhicule est remis en état de fonctionnement avant notre départ."),
         ],
         "cta": {
-            "kicker": "Voyant airbag allumé&nbsp;? Appelez maintenant",
-            "title": "Un doute sur votre sécurité passive&nbsp;? Un appel suffit pour cadrer l'intervention.",
-            "text": "Décrivez les symptômes (voyant airbag, contacteur de volant, code défaut affiché)&nbsp;: nous vous donnons une première orientation et un créneau d'intervention — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute dépose</strong>.",
-            "points": ["Devis gratuit", "Circuit pyrotechnique sécurisé", "Rapidité d'intervention", "À domicile Lyon &amp; 69"],
+            "kicker": "Un entretien ou une révision&nbsp;? Appelez maintenant",
+            "title": "Un bruit, un voyant ou une échéance&nbsp;? Un appel suffit pour cadrer l'intervention.",
+            "text": "Indiquez la marque, le modèle, l'année et le symptôme&nbsp;: nous vous donnons une première orientation et un créneau — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute dépose</strong>.",
+            "points": ["Devis gratuit", "Toutes marques", "Rapidité d'intervention", "Au garage Lyon &amp; 69"],
+        },
+    },
+    {
+        "file": "service-carrosserie-devis-photo.html",
+        "slug": "service-carrosserie-devis-photo",
+        "active": None,
+        "legal": False,
+        "parent_label": None,
+        "parent_url": None,
+        "hub_url": "index.html#services",
+        "hub_label": "Toutes nos prestations",
+        "breadcrumb": "Carrosserie &amp; peinture — Lyon",
+        "badge": "carrosserie peinture Lyon — cabine de peinture &amp; four, devis photo WhatsApp",
+        "icon": "sparkles",
+        "h1": "Carrosserie &amp; peinture à Lyon — cabine de peinture &amp; devis photo",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Carrosserie peinture Lyon</strong>&nbsp;: tous les travaux en atelier à Lyon grâce à notre <strong class=\"font-semibold text-zinc-200\">cabine de peinture professionnelle (four)</strong> — peinture complète et raccords teinte constructeur, portières, ailes, capots, pare-chocs avant/arrière et bas de caisse, tôlerie, redressage et débosselage. <strong class=\"font-semibold text-zinc-200\">Devis rapide par photo sur WhatsApp au 06 03 43 99 54</strong> ou via le formulaire, puis prise en charge exclusivement en garage à Lyon, sans déplacement.",
+        "title": "Carrosserie Peinture Lyon — cabine &amp; devis photo | Mecanoo",
+        "description": "Carrosserie peinture Lyon : cabine de peinture (four), peinture complète, réparation portière et pare-chocs, tôlerie — devis WhatsApp rapide par photo.",
+        "keywords": "carrosserie peinture Lyon, cabine de peinture Lyon, peinture complète voiture Lyon, réparation portière et pare-chocs Lyon, carrosserie par photo WhatsApp, devis WhatsApp rapide",
+        "og_title": "Carrosserie peinture Lyon — cabine de peinture &amp; devis photo | Mecanoo",
+        "og_description": "Cabine de peinture à Lyon : peinture complète, portières, pare-chocs, tôlerie. Devis carrosserie par photo sur WhatsApp au 06 03 43 99 54 — atelier à Lyon uniquement.",
+        "service_name": "Carrosserie, peinture &amp; devis photo Lyon",
+        "service_type": "Carrosserie et peinture en cabine (four), tôlerie, redressage, débosselage, remplacement d'éléments et devis par photo — atelier à Lyon",
+        "step3": "Devis validé puis prise en charge exclusivement en garage à Lyon : préparation, peinture en cabine (four), tôlerie et remontage.",
+        "problem_title": "Quels travaux de carrosserie et peinture en atelier ?",
+        "problem_intro": "Peinture complète en cabine, raccords à la teinte constructeur, dégâts de stationnement, impacts, rayures profondes ou éléments endommagés&nbsp;: tous les travaux se réalisent dans notre atelier à Lyon, sans déplacement à domicile.",
+        "problems": [
+            ("Peinture complète &amp; raccords", "Peinture générale du véhicule en cabine (four) et raccords à la teinte constructeur.", "sparkles"),
+            ("Portières, ailes &amp; capots", "Remplacement et réparation des éléments : portières, ailes, capots, pare-chocs avant/arrière et bas de caisse.", "car"),
+            ("Tôlerie &amp; débosselage", "Redressage, débosselage, rayures profondes, impacts et chocs — remise en état esthétique complète.", "tool"),
+            ("Devis photo WhatsApp", "Envoyez vos images au 06 03 43 99 54 ou utilisez le formulaire — estimation rapide avant prise en charge au garage.", "message-circle"),
+        ],
+        "solution_title": "Carrosserie &amp; peinture en cabine à Lyon",
+        "solution_intro": "Notre atelier lyonnais réalise <strong class=\"font-semibold text-zinc-200\">tous les travaux de carrosserie et peinture</strong> : cabine de peinture (four) pour la peinture complète et les raccords, tôlerie, redressage, débosselage, remplacement de portières, ailes, capots, pare-chocs et bas de caisse. Prise en charge exclusivement en garage, sans déplacement.",
+        "solution_points": [
+            "Peinture complète en cabine (four) et raccords teinte constructeur",
+            "Portières, ailes, capots, pare-chocs avant/arrière et bas de caisse",
+            "Tôlerie, redressage, débosselage, rayures profondes et impacts",
+            "Devis rapide par photo WhatsApp ou formulaire — atelier à Lyon",
+        ],
+        "faq_intro": "« carrosserie peinture Lyon », « cabine de peinture Lyon », « peinture complète voiture Lyon », « devis carrosserie photo WhatsApp »",
+        "faqs": [
+            ("Faites-vous la peinture complète d'un véhicule à Lyon ?", "Oui : peinture complète et raccords à la teinte constructeur réalisés en cabine de peinture professionnelle (four) dans notre atelier à Lyon. Devis rapide par photo sur WhatsApp au 06 03 43 99 54 ou via le formulaire."),
+            ("Réparez-vous portières, ailes et pare-chocs ?", "Oui : remplacement et réparation des portières, ailes, capots, pare-chocs avant et arrière, bas de caisse, ainsi que tôlerie, redressage et débosselage des rayures profondes et impacts — exclusivement en garage à Lyon."),
+            ("Comment obtenir un devis carrosserie rapide ?", "Envoyez vos photos sur WhatsApp au 06 03 43 99 54 (le lien ouvre la conversation, vous joignez les images vous-même) ou utilisez le formulaire en ligne. Prévoyez une vue d'ensemble et un gros plan du dégât — estimation sous 24 h en général, puis prise en charge en atelier, sans déplacement."),
+        ],
+        "wa_text": "Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20par%20photo%20Lyon.%20Je%20joints%20les%20photos%20dans%20cette%20conversation.%20V%C3%A9hicule%20%3A%20marque%2C%20mod%C3%A8le%2C%20ann%C3%A9e%20et%20commune.",
+        "img_alt": "Carrosserie et cabine de peinture à Lyon — peinture complète voiture, réparation portière et pare-chocs, devis photo WhatsApp",
+        "hero_cta_label": "Demander un devis",
+        "hero_cta_href": "#devis",
+        "contact_form": True,
+        "gallery": True,
+        "related_links": [
+            ("service-mecanique-entretien.html", "Mécanique &amp; entretien à Lyon"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+            ("zone-intervention.html", "Zone d'intervention — Lyon et métropole"),
+        ],
+        "cards_modern": True,
+        "sticky_cta": True,
+        "reassurance": [
+            ("sparkles", "Cabine de peinture (four)", "Peinture complète et raccords à la teinte constructeur en atelier à Lyon."),
+            ("tool", "Tôlerie &amp; débosselage", "Redressage, impacts, rayures profondes et remise en état esthétique."),
+            ("timer", "Devis WhatsApp rapide", "Photos au 06 03 43 99 54 ou formulaire — réponse sous 24 h en général."),
+            ("map-pin", "Garage à Lyon uniquement", "Vous venez à l'atelier ; aucun déplacement pour la carrosserie."),
+        ],
+        "process_kicker": "Du devis à la réparation",
+        "process_title": "Votre carrosserie en 4 étapes",
+        "process_intro": "Les photos se transmettent dans la conversation WhatsApp (ou via le formulaire pour la demande écrite), puis la réparation se fait intégralement en cabine et en atelier à Lyon.",
+        "process": [
+            ("Photographier", "sparkles", "Vue d'ensemble du véhicule avec la plaque, puis gros plan du dégât à la lumière du jour."),
+            ("Devis WhatsApp", "message-circle", "Ouvrez le bouton pré-rempli et joignez vos images au 06 03 43 99 54 — estimation rapide, sans engagement."),
+            ("Prise en charge au garage", "car", "Vous amenez le véhicule à notre atelier à Lyon : tôlerie, redressage, débosselage et préparation."),
+            ("Peinture en cabine (four)", "sparkles", "Peinture complète ou raccords teinte constructeur en cabine, remontage et contrôle final avant restitution."),
+        ],
+        "cta": {
+            "kicker": "Un dégât ou une peinture à refaire&nbsp;? Envoyez vos photos",
+            "title": "Carrosserie peinture Lyon : cabine de peinture et tous travaux en atelier.",
+            "text": "Portière, aile, capot, pare-chocs, bas de caisse, rayure profonde ou peinture complète — <strong class=\"font-semibold text-zinc-200\">devis rapide par photo sur WhatsApp au 06 03 43 99 54</strong> ou via le formulaire, puis réparation exclusivement en garage à Lyon.",
+            "points": ["Cabine de peinture (four)", "Peinture complète &amp; raccords", "Devis WhatsApp rapide", "Atelier à Lyon — sans déplacement"],
         },
     },
     {
@@ -410,7 +489,7 @@ SERVICES = [
         "h1": "Clonage ECU &amp; programmation calculateurs ECU/BSI à Lyon",
         "hero": "<strong class=\"font-semibold text-zinc-200\">Clonage ECU Lyon</strong>, calculateur HS, ECU noyé ou véhicule ne démarre plus&nbsp;? Copie intégrale du firmware sur un calculateur neuf ou d'occasion avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — codage VIN et synchronisation immobiliseur sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Clonage ECU Lyon — Programmation ECU/BSI | Mecanoo",
-        "description": "Clonage ECU/BSI à Lyon : copie du firmware, codage VIN, synchronisation immo. Calculateur HS ou noyé — Rhône (69) et Ain (01), outils FoxFlash.",
+        "description": "Clonage ECU/BSI à Lyon : copie du firmware, codage VIN, synchronisation immo. Calculateur HS ou noyé — Lyon et sa métropole (69), outils FoxFlash.",
         "keywords": "clonage ECU Lyon, programmation calculateur ECU BSI Lyon, copie calculateur Lyon, ECU cloning 69, reprogrammation calculateur Rhône",
         "og_title": "Clonage ECU &amp; programmation ECU/BSI Lyon | Mecanoo",
         "og_description": "Copie calculateur moteur, clonage ECU/BSI et codage VIN sur Lyon et le Rhône (69).",
@@ -429,12 +508,12 @@ SERVICES = [
             "Lecture complète ECU d'origine (Flash, EEPROM, OTP)",
             "Transfert sur calculateur neuf ou d'occasion compatible",
             "Codage VIN, immo, kilométrage selon besoin",
-            "Peugeot, Citroën, Renault, VW, BMW, Mercedes… Lyon, 69 et Ain 01",
+            "Peugeot, Citroën, Renault, VW, BMW, Mercedes… Lyon, 69 et Lyon 69",
         ],
         "faq_intro": "« clonage ECU Lyon », « programmation calculateur ECU BSI Lyon », « ECU cloning 69 »",
         "faqs": [
             ("Qu'est-ce que le clonage ECU et dans quels cas l'utiliser à Lyon ?", "Copie intégrale du firmware d'un calculateur HS vers un ECU de remplacement. Indispensable si l'ECU d'origine est irréparable ou lors d'un remplacement par un calculateur d'occasion."),
-            ("Peut-on cloner un calculateur Peugeot ou Citroën sans aller en concession ?", "Oui, avec outils FoxFlash sur Lyon, le Rhône (69) et l'Ain (01) — lecture, copie et codage sur place selon modèle."),
+            ("Peut-on cloner un calculateur Peugeot ou Citroën sans aller en concession ?", "Oui, avec outils FoxFlash sur Lyon et sa métropole (69) — lecture, copie et codage au garage selon modèle."),
             ("Combien de temps dure un clonage ECU chez Mecanoo ?", "Selon marque et accès calculateur : généralement quelques heures. Devis après marque, modèle et motorisation."),
         ],
         "wa_text": "Bonjour%2C%20clonage%20ECU%20Lyon",
@@ -459,7 +538,7 @@ SERVICES = [
         "h1": "Immo Off &amp; suppression antidémarrage à Lyon",
         "hero": "<strong class=\"font-semibold text-zinc-200\">Immo off Lyon</strong>, problème antidémarrage, ECU ou BSI verrouillé&nbsp;? Suppression immobiliseur par reprogrammation avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — dépannage électronique sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Immo Off Lyon — Suppression antidémarrage | Mecanoo",
-        "description": "Immo off à Lyon : suppression antidémarrage et reprogrammation immobiliseur ECU/BSI. Véhicule ne démarre plus — Rhône (69) et Ain (01).",
+        "description": "Immo off à Lyon : suppression antidémarrage et reprogrammation immobiliseur ECU/BSI. Véhicule ne démarre plus — Lyon et sa métropole (69).",
         "keywords": "immo off Lyon, suppression antidémarrage Lyon, reprogrammation immo 69, dépannage immobiliseur ECU BSI Rhône",
         "og_title": "Immo Off Lyon | Mecanoo",
         "og_description": "Suppression antidémarrage et immo off ECU/BSI sur Lyon et le 69.",
@@ -503,7 +582,7 @@ SERVICES = [
         "h1": "Reprogrammation Stage 1 &amp; gain de puissance à Lyon",
         "hero": "<strong class=\"font-semibold text-zinc-200\">Reprogrammation stage 1 Lyon</strong>, reprog moteur ou gain de puissance/couple&nbsp;? Cartographie optimisée avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — diesel et essence sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Stage 1 Lyon — Reprogrammation moteur | Mecanoo",
-        "description": "Stage 1 à Lyon : reprogrammation moteur sur mesure, +20 à +40 ch, +40 à +80 Nm. Cartographie FoxFlash — Rhône (69) et Ain (01).",
+        "description": "Stage 1 à Lyon : reprogrammation moteur sur mesure, +20 à +40 ch, +40 à +80 Nm. Cartographie FoxFlash — Lyon et sa métropole (69).",
         "keywords": "reprogrammation stage 1 Lyon, reprog moteur Lyon, gain puissance 69, tuning automobile Rhône",
         "og_title": "Reprogrammation Stage 1 Lyon | Mecanoo",
         "og_description": "Stage 1 : gain de puissance et couple sur Lyon et le 69 avec FoxFlash.",
@@ -547,7 +626,7 @@ SERVICES = [
         "h1": "Reprogrammation Flexfuel E85 &amp; conversion Éthanol à Lyon",
         "hero": "<strong class=\"font-semibold text-zinc-200\">Reprogrammation E85 Lyon</strong>, conversion flexfuel ou passage à l'éthanol&nbsp;? Cartographie Flex Fuel avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — roulez SP95/E85 indifféremment, économies à la pompe sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Conversion E85 Lyon — Flexfuel sans boîtier | Mecanoo",
-        "description": "Conversion éthanol E85 à Lyon : cartographie Flex Fuel intégrée au calculateur, sans boîtier. Roulez E85 et SP95 — Rhône (69), Ain (01).",
+        "description": "Conversion éthanol E85 à Lyon : cartographie Flex Fuel intégrée au calculateur, sans boîtier. Roulez E85 et SP95 — Lyon et sa métropole (69).",
         "keywords": "reprogrammation E85 Lyon, flexfuel Lyon, conversion éthanol 69, passage E85 Rhône",
         "og_title": "Reprogrammation Flexfuel E85 Lyon | Mecanoo",
         "og_description": "Flexfuel E85 : conversion éthanol par reprogrammation sur Lyon et le 69.",
@@ -591,7 +670,7 @@ SERVICES = [
         "h1": "Suppression FAP &amp; solution filtre à particules à Lyon",
         "hero": "<strong class=\"font-semibold text-zinc-200\">Suppression FAP Lyon</strong>, filtre à particules saturé ou régénération impossible&nbsp;? Reprogrammation logicielle définitive du FAP / DPF avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — évitez le remplacement à 1 500 €+ en concession sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Suppression FAP Lyon — Filtre à particules | Mecanoo",
-        "description": "Suppression FAP à Lyon : filtre à particules saturé, régénérations ratées, voyant allumé. Reprogrammation définitive — Rhône (69), Ain (01).",
+        "description": "Suppression FAP à Lyon : filtre à particules saturé, régénérations ratées, voyant allumé. Reprogrammation définitive — Lyon et sa métropole (69).",
         "keywords": "suppression FAP Lyon, filtre à particules Lyon, décalaminage FAP 69, reprogrammation DPF Rhône",
         "og_title": "Suppression FAP Lyon | Mecanoo",
         "og_description": "Filtre à particules saturé ? Solution électronique FAP / DPF sur Lyon et le 69.",
@@ -635,7 +714,7 @@ SERVICES = [
         "h1": "Suppression EGR &amp; vanne EGR bloquée à Lyon",
         "hero": "<strong class=\"font-semibold text-zinc-200\">Suppression EGR Lyon</strong>, vanne EGR bloquée ou encrassée&nbsp;? Reprogrammation logicielle définitive + option démontage vanne — solution durable avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Suppression EGR Lyon — Vanne EGR bloquée | Mecanoo",
-        "description": "Suppression EGR à Lyon : vanne EGR bloquée, encrassement, codes défaut. Reprogrammation logicielle définitive — Rhône (69) et Ain (01).",
+        "description": "Suppression EGR à Lyon : vanne EGR bloquée, encrassement, codes défaut. Reprogrammation logicielle définitive — Lyon et sa métropole (69).",
         "keywords": "suppression EGR Lyon, vanne EGR bloquée Lyon, reprogrammation EGR 69, dépannage EGR Rhône",
         "og_title": "Suppression EGR Lyon | Mecanoo",
         "og_description": "Vanne EGR bloquée ? Suppression EGR par reprogrammation sur Lyon et le 69.",
@@ -679,7 +758,7 @@ SERVICES = [
         "h1": "Dépannage &amp; solution électronique AdBlue / SCR à Lyon",
         "hero": "<strong class=\"font-semibold text-zinc-200\">Problème AdBlue Lyon</strong>, <strong class=\"font-semibold text-zinc-200\">défaut antipollution Peugeot Citroën</strong> ou voyant SCR récurrent&nbsp;? Reprogrammation logicielle définitive avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — alternative aux devis exorbitants en concession sur Lyon et le <strong class=\"font-semibold text-zinc-200\">69</strong>.",
         "title": "Dépannage AdBlue Lyon — Défaut SCR | Mecanoo",
-        "description": "Problème AdBlue à Lyon : défaut SCR, voyant antipollution, pompe et injecteur. Suppression logicielle AdBlue — Rhône (69) et Ain (01).",
+        "description": "Problème AdBlue à Lyon : défaut SCR, voyant antipollution, pompe et injecteur. Suppression logicielle AdBlue — Lyon et sa métropole (69).",
         "keywords": "problème AdBlue Lyon, défaut antipollution Peugeot Citroën Lyon, suppression AdBlue 69, dépannage SCR Lyon",
         "og_title": "Dépannage AdBlue / SCR Lyon | Mecanoo",
         "og_description": "Problème AdBlue Lyon, défaut antipollution Peugeot Citroën, solution SCR sur le Rhône (69).",
@@ -718,15 +797,15 @@ SERVICES = [
         "hub_url": "service-ecu-clonage.html",
         "hub_label": "Calculateurs ECU/BSI &amp; immobiliseur",
         "breadcrumb": "Clé de voiture — Lyon",
-        "badge": "clé de voiture Lyon — duplication &amp; programmation 69 / Ain 01",
+        "badge": "clé de voiture Lyon — duplication &amp; programmation 69 / Lyon",
         "icon": "key-round",
         "h1": "Clé de voiture — duplication &amp; programmation à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Clé de voiture Lyon</strong>&nbsp;: clé perdue, boîtier cassé ou clé non détectée — <strong class=\"font-semibold text-zinc-200\">duplication</strong>, programmation d'une clé de rechange et appairage avec l'<strong class=\"font-semibold text-zinc-200\">immobiliseur</strong> à domicile sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Clé de voiture Lyon</strong>&nbsp;: clé perdue, boîtier cassé ou clé non détectée — <strong class=\"font-semibold text-zinc-200\">duplication</strong>, programmation d'une clé de rechange et appairage avec l'<strong class=\"font-semibold text-zinc-200\">immobiliseur</strong> au garage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Clé de voiture Lyon — Duplication &amp; programmation | Mecanoo",
-        "description": "Clé de voiture perdue ou cassée à Lyon ? Duplication et programmation de clé de rechange, décodage transpondeur — Rhône (69) et Ain (01).",
-        "keywords": "clé de voiture Lyon, duplication clé auto 69, programmer clé rechange Lyon, clé pliante cassée, transpondeur immobiliseur Ain 01",
+        "description": "Clé de voiture perdue ou cassée à Lyon ? Duplication et programmation de clé de rechange, décodage transpondeur — Lyon et sa métropole (69).",
+        "keywords": "clé de voiture Lyon, duplication clé auto 69, programmer clé rechange Lyon, clé pliante cassée, transpondeur immobiliseur Lyon 69",
         "og_title": "Clé de voiture Lyon — Duplication & programmation | Mecanoo",
-        "og_description": "Clé perdue ou cassée à Lyon ? Duplication et programmation de clé de rechange, décodage transpondeur — Rhône (69) et Ain (01).",
+        "og_description": "Clé perdue ou cassée à Lyon ? Duplication et programmation de clé de rechange, décodage transpondeur — Lyon et sa métropole (69).",
         "service_name": "Clé de voiture Lyon",
         "service_type": "Duplication, programmation & codage de clé automobile — décodage transpondeur et immobiliseur",
         "step3": "Programmation de la clé, appairage avec l'immobiliseur et test de démarrage avant restitution.",
@@ -744,13 +823,13 @@ SERVICES = [
             "Duplication de clé simple, clé pliante ou télécommande",
             "Programmation et appairage avec l'immobiliseur (transpondeur)",
             "Réparation de boîtier, gâchette et batterie sur clé existante",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Accueil au garage sur Lyon et sa métropole (69)",
         ],
         "faq_intro": "« duplication clé voiture Lyon », « programmer clé de rechange 69 », « clé non détectée Lyon »",
         "faqs": [
             ("Combien coûte une clé de voiture supplémentaire à Lyon ?", "Une clé de rechange simple reste abordable ; une clé pliante multimarque avec codage est plus onéreuse — devis après marque et modèle. Duplier avant la casse revient toujours moins cher qu'une urgence sans aucune clé."),
             ("Peut-on programmer une clé si toutes les clés sont perdues ?", "Dans la plupart des cas, oui : le transpondeur est lu ou reprogrammé puis appairé avec l'immobiliseur. Selon la marque et le niveau de sécurité, une réinitialisation peut être nécessaire — diagnostic préalable sur Lyon et le 69."),
-            ("Le véhicule ne détecte plus ma clé : que faire ?", "Essayez une seconde clé, contrôlez la pile puis le boîtier. Si le démarrage reste impossible, le défaut vient de la clé ou du capteur de lecture — dépannage à domicile sur Lyon, Rhône (69) et Ain (01)."),
+            ("Le véhicule ne détecte plus ma clé : que faire ?", "Essayez une seconde clé, contrôlez la pile puis le boîtier. Si le démarrage reste impossible, le défaut vient de la clé ou du capteur de lecture — prise en charge au garage sur Lyon et sa métropole (69)."),
         ],
         "wa_text": "Bonjour%2C%20programmation%20cl%C3%A9%20voiture%20Lyon",
         "img_alt": "Duplication et programmation de clé de voiture à Lyon — immobiliseur Rhône 69",
@@ -758,7 +837,7 @@ SERVICES = [
             ("service-ecu-clonage.html", "Clonage ECU/BSI &amp; codage VIN"),
             ("service-immo-off.html", "Suppression d'immobiliseur"),
             ("services/reproduction-cles-auto/", "Reproduction de clés &amp; télécommandes"),
-            ("services/perte-totale-cles-lyon/", "Perte totale de clés — création sur place"),
+            ("services/perte-totale-cles-lyon/", "Perte totale de clés — création au garage"),
         ],
         # --- Habillage UI spécifique à la page clé (sections optionnelles) ---
         "cards_modern": True,
@@ -767,7 +846,7 @@ SERVICES = [
             ("key-round", "Toutes marques", "Clé simple, pliante ou télécommande — essence, diesel, hybride."),
             ("timer", "Intervention rapide", "Diagnostic ciblé le jour même si disponible, réponse sous 24 h."),
             ("file-text", "Devis gratuit", "Tarif annoncé avant toute programmation ou commande de clé."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "Intervenir sur une clé de voiture en 4 étapes",
@@ -782,7 +861,7 @@ SERVICES = [
             "kicker": "Clé perdue ou cassée&nbsp;? Appelez maintenant",
             "title": "Une clé bloquante ne s'arrange pas seule — un appel suffit pour cadrer l'intervention.",
             "text": "Indiquez la marque, le modèle et l'année&nbsp;: nous vous confirmons si la clé peut être programmée à distance de l'atelier et fixons un créneau — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute intervention</strong>.",
-            "points": ["Devis gratuit", "Clé testée avant départ", "Rapidité d'intervention", "À domicile Lyon &amp; 69"],
+            "points": ["Devis gratuit", "Clé testée avant départ", "Rapidité d'intervention", "Au garage Lyon &amp; 69"],
         },
     },
     {
@@ -794,15 +873,15 @@ SERVICES = [
         "hub_url": "service-ecu-clonage.html",
         "hub_label": "Calculateurs ECU/BSI",
         "breadcrumb": "Suppression d'options — Lyon",
-        "badge": "suppression d'options Lyon — codage BSI / ECU 69 / Ain 01",
+        "badge": "suppression d'options Lyon — codage BSI / ECU 69 / Lyon",
         "icon": "sliders-horizontal",
         "h1": "Suppression d'options à Lyon — limiteur, start/stop &amp; feux",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Suppression d'options Lyon</strong>&nbsp;: <strong class=\"font-semibold text-zinc-200\">limiteur de vitesse</strong>, start/stop, feux de jour ou menu bloqué — codage de la <strong class=\"font-semibold text-zinc-200\">BSI et de l'ECU</strong> avec sauvegarde de la configuration d'origine, à domicile sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Suppression d'options Lyon</strong>&nbsp;: <strong class=\"font-semibold text-zinc-200\">limiteur de vitesse</strong>, start/stop, feux de jour ou menu bloqué — codage de la <strong class=\"font-semibold text-zinc-200\">BSI et de l'ECU</strong> avec sauvegarde de la configuration d'origine, au garage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Suppression options — limiteur &amp; start/stop Lyon | Mecanoo",
-        "description": "Suppression d'options automobile à Lyon : limiteur de vitesse, start/stop, feux de jour, codage BSI et ECU — intervention à domicile, Rhône (69) et Ain (01).",
-        "keywords": "suppression options Lyon, désactivation limiteur vitesse 69, désactiver start stop Lyon, codage BSI ECU Ain 01, menu compteur caché",
+        "description": "Suppression d'options automobile à Lyon : limiteur de vitesse, start/stop, feux de jour, codage BSI et ECU — accueil au garage, Lyon et sa métropole (69).",
+        "keywords": "suppression options Lyon, désactivation limiteur vitesse 69, désactiver start stop Lyon, codage BSI ECU Lyon 69, menu compteur caché",
         "og_title": "Suppression options — limiteur & start/stop Lyon | Mecanoo",
-        "og_description": "Suppression d'options automobile à Lyon : limiteur, start/stop, feux de jour, codage BSI et ECU — Rhône (69) et Ain (01).",
+        "og_description": "Suppression d'options automobile à Lyon : limiteur, start/stop, feux de jour, codage BSI et ECU — Lyon et sa métropole (69).",
         "service_name": "Suppression d'options Lyon",
         "service_type": "Codage et désactivation d'options automobile — limiteur, start/stop, feux, menu BSI / ECU",
         "step3": "Vérification des options codées, sauvegarde de la configuration puis restitution du véhicule testé.",
@@ -820,13 +899,13 @@ SERVICES = [
             "Sauvegarde de la configuration d'origine avant modification",
             "Limiteur, start/stop, feux de jour, menu et langues recodés",
             "Outils de codage multimarque — BSI, ECU, compteur",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Accueil au garage sur Lyon et sa métropole (69)",
         ],
         "faq_intro": "« suppression d'options Lyon », « désactiver limiteur vitesse 69 », « désactiver start stop Lyon »",
         "faqs": [
             ("Quelles options peut-on désactiver à Lyon ?", "Selon la marque et le calculateur : limiteur de vitesse, start/stop, feux de jour, alerte de vitesse, menu ou langue du compteur, éclairage d'ambiance. La liste réelle est confirmée après lecture de la configuration du véhicule."),
             ("La suppression d'options est-elle définitive ?", "Elle est enregistrée dans la configuration du calculateur et survit aux coupures de batterie. La configuration d'origine étant sauvegardée lors de l'intervention, une remise à l'état d'origine reste possible."),
-            ("Combien coûte un codage d'options à Lyon ?", "Tarif selon le nombre d'options et le véhicule — devis après marque et modèle. Intervention à domicile sur Lyon, le Rhône (69) et l'Ain (01)."),
+            ("Combien coûte un codage d'options à Lyon ?", "Tarif selon le nombre d'options et le véhicule — devis après marque et modèle. Accueil au garage sur Lyon et sa métropole (69)."),
         ],
         "wa_text": "Bonjour%2C%20suppression%20options%20automobile%20Lyon",
         "img_alt": "Suppression d'options automobile à Lyon — codage BSI et ECU Rhône 69",
@@ -841,7 +920,7 @@ SERVICES = [
             ("shield-check", "Configuration sauvegardée", "L'état d'origine est conservé — retour possible si besoin."),
             ("timer", "Intervention rapide", "Codage le jour même si disponible, réponse sous 24 h."),
             ("file-text", "Devis gratuit", "Tarif annoncé avant toute modification de configuration."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "Coder ou désactiver une option en 4 étapes",
@@ -856,7 +935,7 @@ SERVICES = [
             "kicker": "Une option vous gêne&nbsp;? Appelez maintenant",
             "title": "Dites-nous quelle option bloquée — nous confirmons sa désactivation en quelques minutes.",
             "text": "Marque, modèle, année et option concernée (limiteur, start/stop, feux, menu)&nbsp;: nous vérifions la faisabilité puis fixons un créneau — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute intervention</strong>.",
-            "points": ["Devis gratuit", "Configuration sauvegardée", "Rapidité d'intervention", "À domicile Lyon &amp; 69"],
+            "points": ["Devis gratuit", "Configuration sauvegardée", "Rapidité d'intervention", "Au garage Lyon &amp; 69"],
         },
     },
 ]
@@ -886,15 +965,15 @@ KEY_SERVICES = [
         "hub_url": "services/",
         "hub_label": "Services clés auto",
         "breadcrumb": "Reproduction de clés auto — Lyon",
-        "badge": "reproduction clés auto Lyon — doubles &amp; télécommandes 69 / Ain 01",
+        "badge": "reproduction clés auto Lyon — doubles &amp; télécommandes 69 / Lyon",
         "icon": "key",
         "h1": "Reproduction de clés auto — doubles, télécommandes &amp; réfection de cartes à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Reproduction de clés auto Lyon</strong>&nbsp;: double de clé, télécommande usée ou <strong class=\"font-semibold text-zinc-200\">carte à réparer</strong> — décodage du tracé, copie du transpondeur et programmation à domicile sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Reproduction de clés auto Lyon</strong>&nbsp;: double de clé, télécommande usée ou <strong class=\"font-semibold text-zinc-200\">carte à réparer</strong> — décodage du tracé, copie du transpondeur et programmation au garage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Double clé &amp; carte auto — reproduction Lyon | Mecanoo",
-        "description": "Double de clé voiture à Lyon et reproduction de carte auto à Villeurbanne : réfection, télécommande, programmation à domicile — devis gratuit, Rhône (69).",
-        "keywords": "reproduction clé voiture Lyon, double clé auto 69, réfection carte clé Lyon, réparer télécommande voiture, dupliquer clé pliante Ain 01",
+        "description": "Double de clé voiture à Lyon et reproduction de carte auto à Villeurbanne : réfection, télécommande, programmation au garage — devis gratuit, Rhône (69).",
+        "keywords": "reproduction clé voiture Lyon, double clé auto 69, réfection carte clé Lyon, réparer télécommande voiture, dupliquer clé pliante Lyon 69",
         "og_title": "Double clé & carte auto — reproduction Lyon | Mecanoo",
-        "og_description": "Double de clé voiture à Lyon et reproduction de carte auto à Villeurbanne : réfection, télécommande, programmation à domicile — devis gratuit.",
+        "og_description": "Double de clé voiture à Lyon et reproduction de carte auto à Villeurbanne : réfection, télécommande, programmation au garage — devis gratuit.",
         "service_name": "Reproduction de clés auto Lyon",
         "service_type": "Reproduction de clés automobiles, doubles, télécommandes & réfection de cartes / boîtiers",
         "step3": "Programmation de la copie, appairage avec l'immobiliseur et test de démarrage.",
@@ -912,19 +991,19 @@ KEY_SERVICES = [
             "Double de clé simple, clé pliante ou télécommande multimarque",
             "Réfection de carte : coque, gâchette, touches et batterie",
             "Décodage du tracé mécanique et lecture / copie du transpondeur",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Accueil au garage sur Lyon et sa métropole (69)",
         ],
         "faq_intro": "« reproduction clé voiture Lyon », « double clé auto 69 », « réfection carte clé Lyon »",
         "faqs": [
             ("Pouvez-vous réparer ma clé au lieu d'en acheter une nouvelle ?", "Souvent oui : gâchette, coque, touches, batterie ou câblage se remplacent pièce par pièce sur de nombreuses marques. Si l'électronique est morte, une clé de rechange compatible est programmée — le point est fait avant toute commande."),
-            ("Dupliquez-vous les clés pliantes et les clés cartes ?", "Oui : clé pliante, clé cartes et télécommandes se dupliquent, avec décodage du tracé et copie du transpondeur. Devis après marque, modèle et année sur Lyon, Rhône (69) et Ain (01)."),
+            ("Dupliquez-vous les clés pliantes et les clés cartes ?", "Oui : clé pliante, clé cartes et télécommandes se dupliquent, avec décodage du tracé et copie du transpondeur. Devis après marque, modèle et année sur Lyon et sa métropole (69)."),
             ("Combien de temps prend une reproduction de clé à Lyon ?", "Généralement le jour même quand la clé de référence est présente, sinon sur rendez-vous après commande du boîtier compatible. La clé est appairée puis testée au démarrage avant restitution."),
         ],
         "wa_text": "Bonjour%2C%20reproduction%20de%20cl%C3%A9s%20auto%20Lyon",
         "img_alt": "Reproduction de clés auto à Lyon — doubles, télécommandes et réfection de cartes Rhône 69",
         "related_links": [
             ("service-cle-voiture.html", "Clé de voiture — programmation &amp; immobiliseur"),
-            ("services/perte-totale-cles-lyon/", "Perte totale de clés — création sur place"),
+            ("services/perte-totale-cles-lyon/", "Perte totale de clés — création au garage"),
             ("services/ouverture-vehicule-sans-cle/", "Ouverture de véhicule sans clé"),
         ],
         "cards_modern": True,
@@ -933,7 +1012,7 @@ KEY_SERVICES = [
             ("key-round", "Toutes les clés", "Simple, pliante, cartes ou télécommande — multimarque."),
             ("timer", "Intervention rapide", "Créneau le jour même si disponible, réponse sous 24 h."),
             ("file-text", "Devis gratuit", "Tarif annoncé avant toute commande ou programmation."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "Reproduire une clé en 4 étapes",
@@ -948,7 +1027,7 @@ KEY_SERVICES = [
             "kicker": "Clé abîmée ou sans double&nbsp;? Appelez maintenant",
             "title": "Un double se prépare avant la panne — un appel suffit pour cadrer l'intervention.",
             "text": "Indiquez la marque, le modèle et l'année&nbsp;: nous confirmons le type de clé et fixons un créneau — <strong class=\"font-semibold text-zinc-200\">devis express à Lyon avant toute intervention</strong>.",
-            "points": ["Devis express à Lyon", "Clé testée avant départ", "Rapidité d'intervention", "À domicile Lyon &amp; 69"],
+            "points": ["Devis express à Lyon", "Clé testée avant départ", "Rapidité d'intervention", "Au garage Lyon &amp; 69"],
         },
     },
     {
@@ -965,16 +1044,16 @@ KEY_SERVICES = [
         "hub_url": "services/",
         "hub_label": "Services clés auto",
         "breadcrumb": "Perte totale de clés — Lyon",
-        "badge": "perte totale de clés Lyon — création de clé sur place 69 / Ain 01",
+        "badge": "perte totale de clés Lyon — création de clé au garage 69 / Lyon",
         "icon": "key-round",
-        "h1": "Perte totale de clés — création de clé sur place à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Toutes vos clés sont perdues</strong>&nbsp;? Nous créons une clé neuve <strong class=\"font-semibold text-zinc-200\">sur place</strong>, même sans aucun exemplaire restant&nbsp;: lecture ou reprogrammation de l'immobiliseur, décodage mécanique et appairage à domicile sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "h1": "Perte totale de clés — création de clé au garage à Lyon",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Toutes vos clés sont perdues</strong>&nbsp;? Nous créons une clé neuve <strong class=\"font-semibold text-zinc-200\">au garage</strong>, même sans aucun exemplaire restant&nbsp;: lecture ou reprogrammation de l'immobiliseur, décodage mécanique et appairage au garage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Perte totale clé Lyon — refaire clé sans double | Mecanoo",
-        "description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reprogrammation de l'immobiliseur sur place — devis gratuit, Rhône (69).",
-        "keywords": "perte totale clé voiture Lyon, créer clé sans exemplaire 69, clé perdue toutes Lyon, programme clé perdue immobiliseur Ain 01",
+        "description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reprogrammation de l'immobiliseur au garage — devis gratuit, Rhône (69).",
+        "keywords": "perte totale clé voiture Lyon, créer clé sans exemplaire 69, clé perdue toutes Lyon, programme clé perdue immobiliseur Lyon 69",
         "og_title": "Perte totale clé Lyon — refaire clé sans double | Mecanoo",
-        "og_description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reprogrammation de l'immobiliseur sur place — devis gratuit.",
-        "service_name": "Création de clé sur place — perte totale Lyon",
+        "og_description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reprogrammation de l'immobiliseur au garage — devis gratuit.",
+        "service_name": "Création de clé au garage — perte totale Lyon",
         "service_type": "Création de clé automobile quand toutes les clés sont perdues — reprogrammation immobiliseur & décodage mécanique",
         "step3": "Appairage de la clé créée avec l'immobiliseur et test complet de démarrage et de verrouillage.",
         "problem_title": "Quand plus aucune clé n'existe",
@@ -985,22 +1064,22 @@ KEY_SERVICES = [
             ("Clé unique d'origine", "Beaucoup de véhicules sortent avec une seule clé — aucun secours.", "copy"),
             ("Devis concession élevé", "Recodage et clé d'origine très chers, avec délais d'attente.", "euro"),
         ],
-        "solution_title": "Création de clé sur place, sans exemplaire",
-        "solution_intro": "Connexion au calculateur d'immobiliseur pour lire ou reprogrammer les autorisations, décodage du tracé mécanique sur place puis appairage&nbsp;: la clé créée démarre le véhicule avant notre départ.",
+        "solution_title": "Création de clé au garage, sans exemplaire",
+        "solution_intro": "Connexion au calculateur d'immobiliseur pour lire ou reprogrammer les autorisations, décodage du tracé mécanique au garage puis appairage&nbsp;: la clé créée démarre le véhicule avant notre départ.",
         "solution_points": [
             "Création d'une clé neuve quand plus aucune clé n'existe",
             "Lecture ou reprogrammation du calculateur d'immobiliseur",
-            "Décodage du tracé mécanique sur place — pas d'aller-retour concession",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Décodage du tracé mécanique au garage — pas d'aller-retour concession",
+            "Accueil au garage sur Lyon et sa métropole (69)",
         ],
         "faq_intro": "« perte totale clé voiture Lyon », « créer clé sans exemplaire 69 », « toutes les clés perdues Lyon »",
         "faqs": [
             ("Peut-on créer une clé quand toutes les clés sont perdues ?", "Dans la plupart des cas oui : les autorisations sont lues ou reprogrammées dans l'immobiliseur, la clé est décodée puis appairée. Certaines marques et certains niveaux de sécurité imposent une procédure particulière — diagnostic préalable sur Lyon et le 69."),
-            ("Faut-il aller en concession pour une clé perdue ?", "Pas nécessairement : l'intervention se fait à domicile sur Lyon, le Rhône (69) et l'Ain (01), avec devis avant de commencer. La concession reste une option si le constructeur verrouille fortement la procédure — nous vous le disons clairement."),
+            ("Faut-il aller en concession pour une clé perdue ?", "Pas nécessairement : l'intervention se fait au garage sur Lyon et sa métropole (69), avec devis avant de commencer. La concession reste une option si le constructeur verrouille fortement la procédure — nous vous le disons clairement."),
             ("Combien de temps pour recréer une clé à Lyon ?", "Selon marque et sécurité : souvent à la journée une fois le véhicule identifié, parfois après commande d'un boîtier compatible. Un créneau vous est confirmé au téléphone ou par WhatsApp."),
         ],
         "wa_text": "Bonjour%2C%20perte%20totale%20de%20cl%C3%A9s%20Lyon",
-        "img_alt": "Création de clé sur place à Lyon — perte totale de clés, immobiliseur Rhône 69",
+        "img_alt": "Création de clé au garage à Lyon — perte totale de clés, immobiliseur Rhône 69",
         "related_links": [
             ("service-cle-voiture.html", "Clé de voiture — duplication &amp; programmation"),
             ("services/reproduction-cles-auto/", "Reproduction de clés &amp; télécommandes"),
@@ -1009,17 +1088,17 @@ KEY_SERVICES = [
         "cards_modern": True,
         "sticky_cta": True,
         "reassurance": [
-            ("key-round", "Même sans aucune clé", "Création sur place quand plus rien n'existe."),
+            ("key-round", "Même sans aucune clé", "Création au garage quand plus rien n'existe."),
             ("timer", "Réponse rapide", "Orientation téléphonique immédiate, créneau le jour même si disponible."),
             ("file-text", "Devis gratuit", "Tarif confirmé avant toute programmation ou commande."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "Recréer une clé perdue en 4 étapes",
         "process_intro": "Aucun codage à l'aveugle&nbsp;: l'immobiliseur est d'abord interrogé, puis chaque étape est validée avec vous avant de passer à la suivante.",
         "process": [
-            ("Diagnostic immobiliseur", "scan-line", "Lecture du calculateur et du système antidémarrage&nbsp;: nous déterminons si la clé est créable sur place et quelle procédure de sécurité s'applique à votre marque."),
-            ("Préparation de la clé", "key-round", "Clé neuve compatible, mise en forme du tracé mécanique sur place, contrôle de la gâchette et de la batterie."),
+            ("Diagnostic immobiliseur", "scan-line", "Lecture du calculateur et du système antidémarrage&nbsp;: nous déterminons si la clé est créable au garage et quelle procédure de sécurité s'applique à votre marque."),
+            ("Préparation de la clé", "key-round", "Clé neuve compatible, mise en forme du tracé mécanique au garage, contrôle de la gâchette et de la batterie."),
             ("Programmation &amp; appairage", "cpu", "Autorisation de démarrage enregistrée dans l'immobiliseur, télécommande mémorisée, verrouillage à distance opérationnel."),
             ("Test complet", "activity", "Démarrage, verrouillage, déverrouillage et essai avec vous — la clé est remise fonctionnelle, avec ses consignes d'utilisation."),
         ],
@@ -1027,7 +1106,7 @@ KEY_SERVICES = [
             "kicker": "Plus aucune clé&nbsp;? Appelez maintenant",
             "title": "Sans aucune clé, rien ne s'arrange tout seul — un appel suffit pour débloquer la situation.",
             "text": "Marque, modèle, année et motorisation&nbsp;: nous confirmons la faisabilité et fixons un créneau d'intervention — <strong class=\"font-semibold text-zinc-200\">devis express à Lyon, gratuit et sans engagement</strong>.",
-            "points": ["Devis express à Lyon", "Création même sans exemplaire", "Réponse rapide", "À domicile Lyon &amp; 69"],
+            "points": ["Devis express à Lyon", "Création même sans exemplaire", "Réponse rapide", "Au garage Lyon &amp; 69"],
         },
     },
     {
@@ -1044,17 +1123,17 @@ KEY_SERVICES = [
         "hub_url": "services/",
         "hub_label": "Services clés auto",
         "breadcrumb": "Ouverture de véhicule sans clé — Lyon",
-        "badge": "ouverture de véhicule Lyon — dépannage d'urgence non destructif 69 / Ain 01",
+        "badge": "ouverture de véhicule Lyon — dépannage d'urgence non destructif 69 / Lyon",
         "icon": "unlock",
         "h1": "Ouverture de véhicule sans clé — dépannage d'urgence à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Clé fermée à l'intérieur</strong> ou télécommande bloquée&nbsp;? Ouverture <strong class=\"font-semibold text-zinc-200\">non destructive</strong> du véhicule&nbsp;: la carrosserie, le joint et la porte restent intacts — dépannage sur Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Clé fermée à l'intérieur</strong> ou télécommande bloquée&nbsp;? Ouverture <strong class=\"font-semibold text-zinc-200\">non destructive</strong> du véhicule&nbsp;: la carrosserie, le joint et la porte restent intacts — dépannage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Ouverture voiture bloquée Lyon — sans dégât, 69 | Mecanoo",
-        "description": "Porte de voiture bloquée avec clé à l'intérieur à Lyon ? Ouverture sans dégât, non destructive, en urgence — dépannage à domicile, Rhône (69).",
-        "keywords": "ouverture voiture sans clé Lyon, dépannage auto urgence 69, clé fermée à l'intérieur Lyon, ouverture non destructive voiture Ain 01",
+        "description": "Porte de voiture bloquée avec clé à l'intérieur à Lyon ? Ouverture sans dégât, non destructive, en urgence — prise en charge au garage, Rhône (69).",
+        "keywords": "ouverture voiture sans clé Lyon, dépannage auto urgence 69, clé fermée à l'intérieur Lyon, ouverture non destructive voiture Lyon 69",
         "og_title": "Ouverture voiture bloquée Lyon — sans dégât, 69 | Mecanoo",
-        "og_description": "Porte de voiture bloquée avec clé à l'intérieur à Lyon ? Ouverture sans dégât, non destructive, en urgence — dépannage à domicile.",
+        "og_description": "Porte de voiture bloquée avec clé à l'intérieur à Lyon ? Ouverture sans dégât, non destructive, en urgence — prise en charge au garage.",
         "service_name": "Ouverture de véhicule sans clé Lyon",
-        "service_type": "Ouverture non destructive de véhicule, dépannage d'urgence sans clé — intervention à domicile",
+        "service_type": "Ouverture non destructive de véhicule, dépannage d'urgence sans clé — accueil au garage",
         "step3": "Contrôle du verrouillage, test de la fermeture et remise en service du véhicule.",
         "problem_title": "Véhicule fermé — les situations d'urgence",
         "problem_intro": "Clé inaccessible à l'intérieur, pile de télécommande morte ou portière verrouillée sans recours&nbsp;: une ouverture propre évite la casse, la dépose de cylindre et la réparation qui suit.",
@@ -1070,18 +1149,18 @@ KEY_SERVICES = [
             "Ouverture non destructive — carrosserie, joint et porte préservés",
             "Méthode adaptée au modèle : ni percement ni déformation",
             "Contrôle du verrouillage et essai de fermeture après intervention",
-            "Intervention à domicile Lyon, Rhône (69) et Ain (01)",
+            "Accueil au garage sur Lyon et sa métropole (69)",
         ],
         "faq_intro": "« ouverture voiture sans clé Lyon », « dépannage auto urgence 69 », « clé fermée à l'intérieur Lyon »",
         "faqs": [
             ("L'ouverture d'une voiture abîme-t-elle la porte ?", "Non, quand elle est faite avec les bons outils : l'ouverture non destructive ne force ni le joint, ni la carrosserie, ni la serrure. C'est précisément ce qui la distingue d'une effraction improvisée."),
-            ("Intervenez-vous en urgence à Lyon et dans le 69 ?", "Oui — Lyon, la métropole, le Rhône (69) et l'Ain (01). Appelez ou écrivez sur WhatsApp : le créneau est confirmé immédiatement et le dépannage est planifié au plus tôt selon la disponibilité du jour."),
-            ("Que faire si ma télécommande de clé ne répond plus ?", "Contrôlez d'abord la pile et essayez la seconde clé. Si le verrouillage reste impossible, l'ouverture du véhicule puis la réparation de la télécommande (ou une clé de rechange) se font sur place — Lyon, Rhône (69) et Ain (01)."),
+            ("Intervenez-vous en urgence à Lyon et dans le 69 ?", "Oui — Lyon et sa métropole (69). Appelez ou écrivez sur WhatsApp : le créneau est confirmé immédiatement et le dépannage est planifié au plus tôt selon la disponibilité du jour."),
+            ("Que faire si ma télécommande de clé ne répond plus ?", "Contrôlez d'abord la pile et essayez la seconde clé. Si le verrouillage reste impossible, l'ouverture du véhicule puis la réparation de la télécommande (ou une clé de rechange) se font au garage — Lyon et sa métropole (69)."),
         ],
         "wa_text": "Bonjour%2C%20ouverture%20de%20v%C3%A9hicule%20sans%20cl%C3%A9%20Lyon",
         "img_alt": "Ouverture de véhicule sans clé à Lyon — dépannage d'urgence non destructif Rhône 69",
         "related_links": [
-            ("services/perte-totale-cles-lyon/", "Perte totale de clés — création sur place"),
+            ("services/perte-totale-cles-lyon/", "Perte totale de clés — création au garage"),
             ("services/reproduction-cles-auto/", "Reproduction de clés &amp; télécommandes"),
             ("service-cle-voiture.html", "Clé de voiture — programmation &amp; immobiliseur"),
         ],
@@ -1091,7 +1170,7 @@ KEY_SERVICES = [
             ("unlock", "Ouverture non destructive", "Carrosserie, joint et porte intacts."),
             ("siren", "Dépannage d'urgence", "Réponse immédiate, créneau le jour même si disponible."),
             ("shield-check", "Aucun percement", "Ni dépose de cylindre, ni déformation — contrôle final."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "Ouvrir un véhicule en 4 étapes",
@@ -1100,13 +1179,13 @@ KEY_SERVICES = [
             ("Diagnostic du verrou", "scan-line", "Identification du véhicule et du type de fermeture (centralisée, à distance, antivol) — la méthode d'ouverture dépend du modèle."),
             ("Choix de la méthode", "settings", "Outils d'ouverture dédiés sélectionnés selon la portière et la serrure : aucune intervention au hasard sur la carrosserie."),
             ("Ouverture non destructive", "unlock", "Ouverture de la porte sans forcer, sans percement ni déformation — le joint et la peinture restent intacts."),
-            ("Contrôle &amp; remise en service", "activity", "Test du verrouillage, fermeture et réouverture avec vous, vérification de la centrale — puis, si besoin, réparation de la télécommande sur place."),
+            ("Contrôle &amp; remise en service", "activity", "Test du verrouillage, fermeture et réouverture avec vous, vérification de la centrale — puis, si besoin, réparation de la télécommande au garage."),
         ],
         "cta": {
             "kicker": "Véhicule fermé&nbsp;? Appelez maintenant",
             "title": "Une clé bloquante ne s'ouvre pas seule — un appel débloque la situation en quelques minutes.",
             "text": "Précisez le modèle et l'endroit où se trouve le véhicule&nbsp;: nous confirmons l'intervention et le créneau — <strong class=\"font-semibold text-zinc-200\">dépannage d'urgence avec devis express à Lyon</strong>.",
-            "points": ["Devis express à Lyon", "Ouverture non destructive", "Réponse immédiate", "Lyon, 69 &amp; Ain 01"],
+            "points": ["Devis express à Lyon", "Ouverture non destructive", "Réponse immédiate", "Lyon et métropole (69)"],
         },
     },
     {
@@ -1123,13 +1202,13 @@ KEY_SERVICES = [
         "hub_url": "services/",
         "hub_label": "Services clés auto",
         "breadcrumb": "Programmation électronique ECU — Lyon",
-        "badge": "programmation électronique ECU Lyon — clonage &amp; réparation 69 / Ain 01",
+        "badge": "programmation électronique ECU Lyon — clonage &amp; réparation 69 / Lyon",
         "icon": "circuit-board",
         "h1": "Programmation électronique ECU — clonage, réinitialisation &amp; réparation sur table à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Programmation électronique Lyon</strong>&nbsp;: clonage de calculateurs, <strong class=\"font-semibold text-zinc-200\">réinitialisation de boîtiers</strong> (BSI, compteur, module immo) et <strong class=\"font-semibold text-zinc-200\">réparation électronique sur table</strong> — lecture / écriture des firmware et codage à Lyon, Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> et Ain <strong class=\"font-semibold text-zinc-200\">(01)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Programmation électronique Lyon</strong>&nbsp;: clonage de calculateurs, <strong class=\"font-semibold text-zinc-200\">réinitialisation de boîtiers</strong> (BSI, compteur, module immo) et <strong class=\"font-semibold text-zinc-200\">réparation électronique sur table</strong> — lecture / écriture des firmware et codage à Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Clonage calculateur Lyon — électronique auto 69 | Mecanoo",
         "description": "Clonage de calculateur moteur à Lyon et réparation électronique auto dans le Rhône : clonage ECU, codage, réparation sur table — devis gratuit.",
-        "keywords": "programmation électronique ECU Lyon, clonage calculateur 69, réinitialisation boîtier BSI Lyon, réparation calculateur sur table Ain 01",
+        "keywords": "programmation électronique ECU Lyon, clonage calculateur 69, réinitialisation boîtier BSI Lyon, réparation calculateur sur table Lyon 69",
         "og_title": "Clonage calculateur Lyon — électronique auto 69 | Mecanoo",
         "og_description": "Clonage de calculateur moteur à Lyon et réparation électronique auto dans le Rhône : clonage ECU, codage, réparation sur table — devis gratuit.",
         "service_name": "Programmation électronique ECU Lyon",
@@ -1149,13 +1228,13 @@ KEY_SERVICES = [
             "Clonage de calculateurs : copie Flash + EEPROM sur ECU compatible",
             "Réinitialisation et codage de BSI, compteur et module immobiliseur",
             "Réparation électronique sur table : composants, connectique, alimentation",
-            "Peugeot, Citroën, Renault, VAG, BMW… — Lyon, 69 et Ain 01",
+            "Peugeot, Citroën, Renault, VAG, BMW… — Lyon, 69 et Lyon 69",
         ],
         "faq_intro": "« programmation électronique ECU Lyon », « clonage calculateur 69 », « réparation calculateur sur table Lyon »",
         "faqs": [
             ("Quelle différence entre clonage et réinitialisation d'un calculateur ?", "Le clonage copie intégralement les données d'un calculateur d'origine vers un autre (remplacement). La réinitialisation remet un boîtier codé — BSI, compteur — à un état permettant de le recoder au véhicule. Selon la panne, l'une ou l'autre est nécessaire."),
             ("Réparez-vous les calculateurs sur table ?", "Oui : quand la panne est matérielle (composant grillé, alimentation, connectique), la carte est reprise à l'établi après diagnostic. Si le calculateur est irréparable, le clonage vers un élément compatible reste la solution."),
-            ("Combien de temps pour programmer un calculateur à Lyon ?", "Lecture et écriture : souvent à la journée selon l'accès et la marque. Réparation sur table : délai annoncé après inspection du module — devis avant toute intervention sur Lyon, le 69 et l'Ain (01)."),
+            ("Combien de temps pour programmer un calculateur à Lyon ?", "Lecture et écriture : souvent à la journée selon l'accès et la marque. Réparation sur table : délai annoncé après inspection du module — devis avant toute intervention sur Lyon et sa métropole (69)."),
         ],
         "wa_text": "Bonjour%2C%20programmation%20%C3%A9lectronique%20ECU%20Lyon",
         "img_alt": "Programmation électronique ECU à Lyon — clonage de calculateurs et réparation sur table Rhône 69",
@@ -1170,7 +1249,7 @@ KEY_SERVICES = [
             ("cpu", "Clonage &amp; réinitialisation", "ECU, BSI, compteur et module immobiliseur."),
             ("wrench", "Réparation sur table", "Composants et connectique repris à l'atelier."),
             ("file-text", "Devis gratuit", "Tarif annoncé avant toute lecture ou écriture."),
-            ("map-pin", "Intervention à domicile", "Lyon, Rhône (69) et Ain (01) — on vient à vous."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
         ],
         "process_kicker": "Notre méthode",
         "process_title": "Programmer un calculateur en 4 étapes",
@@ -1185,7 +1264,7 @@ KEY_SERVICES = [
             "kicker": "Calculateur en panne&nbsp;? Appelez maintenant",
             "title": "Un calculateur se diagnostique avant de s'écrire — un appel suffit pour cadrer la réparation.",
             "text": "Marque, modèle et symptôme (ne démarre plus, boîtier remplacé, voyant)&nbsp;: nous donnons une première orientation et fixons un créneau — <strong class=\"font-semibold text-zinc-200\">devis express à Lyon avant toute écriture</strong>.",
-            "points": ["Devis express à Lyon", "Sauvegarde d'origine systématique", "Réponse rapide", "Lyon, 69 &amp; Ain 01"],
+            "points": ["Devis express à Lyon", "Sauvegarde d'origine systématique", "Réponse rapide", "Lyon et métropole (69)"],
         },
     },
 ]
@@ -1215,13 +1294,13 @@ def automotive_business_node():
         "telephone": "+33603439954",
         "priceRange": "€€",
         "description": (
-            "Mecanoo Lyon — spécialiste serrurerie automobile & électronique à Lyon, Rhône (69) et Ain (01) : "
-            "double et reproduction de clés, création de clé sur place en cas de perte totale, ouverture de véhicule "
-            "non destructive, clonage et programmation de calculateurs ECU/BSI — intervention à domicile, devis gratuit."
+            "Mecanoo Lyon — spécialiste serrurerie automobile & électronique à Lyon et sa métropole (69) : "
+            "double et reproduction de clés, création de clé au garage en cas de perte totale, ouverture de véhicule "
+            "non destructive, clonage et programmation de calculateurs ECU/BSI — accueil au garage, devis gratuit."
         ),
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Interventions à domicile",
+            "streetAddress": "Garage — Lyon",
             "addressLocality": "Lyon",
             "addressRegion": "Auvergne-Rhône-Alpes",
             "postalCode": "69000",
@@ -1242,13 +1321,13 @@ def automotive_business_node():
                 "@type": "ContactPoint",
                 "telephone": "+33603439954",
                 "contactType": "customer service",
-                "areaServed": ["FR-69", "FR-01"],
+                "areaServed": ["FR-69"],
                 "availableLanguage": ["French"],
             }
         ],
         "areaServed": [
             {"@type": "AdministrativeArea", "name": "Rhône"},
-            {"@type": "AdministrativeArea", "name": "Ain"},
+            {"@type": "AdministrativeArea", "name": "Métropole de Lyon"},
             {"@type": "City", "name": "Lyon"},
             {"@type": "City", "name": "Villeurbanne"},
             {"@type": "City", "name": "Vénissieux"},
@@ -1258,13 +1337,7 @@ def automotive_business_node():
             {"@type": "City", "name": "Décines-Charpieu"},
             {"@type": "City", "name": "Caluire-et-Cuire"},
             {"@type": "City", "name": "Oullins"},
-            {"@type": "City", "name": "Bourg-en-Bresse"},
-            {"@type": "City", "name": "Ambérieu-en-Bugey"},
-            {"@type": "City", "name": "Nantua"},
-            {"@type": "City", "name": "Gex"},
-            {"@type": "City", "name": "Miribel"},
-            {"@type": "City", "name": "Belley"},
-        ],
+],
     }
 
 
@@ -1283,7 +1356,7 @@ def offer_node(url):
         "seller": {"@id": f"{SITE}/#localbusiness"},
         "areaServed": [
             {"@type": "AdministrativeArea", "name": "Rhône"},
-            {"@type": "AdministrativeArea", "name": "Ain"},
+            {"@type": "AdministrativeArea", "name": "Métropole de Lyon"},
         ],
     }
 
@@ -1309,7 +1382,7 @@ def schema_json(s):
          "provider": {"@id": f"{SITE}/#localbusiness"},
          "areaServed": [
              {"@type": "AdministrativeArea", "name": "Rhône"},
-             {"@type": "AdministrativeArea", "name": "Ain"},
+             {"@type": "AdministrativeArea", "name": "Métropole de Lyon"},
              {"@type": "City", "name": "Lyon"},
              {"@type": "City", "name": "Villeurbanne"},
              {"@type": "City", "name": "Vénissieux"},
@@ -1360,7 +1433,7 @@ def solution_points(points):
 # ---------------------------------------------------------------------------
 
 def reassurance_block(s):
-    """Bandeau de réassurance (garantie, rapidité, devis, domicile) — spec `reassurance`."""
+    """Bandeau de réassurance (garantie, rapidité, devis, accueil garage) — spec `reassurance`."""
     items = s.get("reassurance") or []
     if not items:
         return ""
@@ -1417,13 +1490,13 @@ WHY_CHOOSE = [
 # Problèmes résolus — chaque « symptôme » client renvoie vers la page qui le traite.
 KEY_PROBLEMS_RESOLVED = [
     ("key-round", "«&nbsp;J'ai perdu ma seule clé&nbsp;»",
-     "Plus aucun exemplaire en main&nbsp;: nous recréons une clé sur place et reprogrammons l'immobiliseur.",
+     "Plus aucun exemplaire en main&nbsp;: nous recréons une clé au garage et reprogrammons l'immobiliseur.",
      "/services/perte-totale-cles-lyon/", "Perte totale de clés"),
     ("copy", "«&nbsp;Je veux un double, vite&nbsp;»",
      "Double de clé ou télécommande taillé et programmé dans la foulée, quand la copie de référence est présente.",
      "/services/reproduction-cles-auto/", "Reproduction de clés"),
     ("lock", "«&nbsp;Mes clés sont bloquées à l'intérieur&nbsp;»",
-     "Portes verrouillées avec les clés dedans&nbsp;: ouverture non destructive sur place.",
+     "Portes verrouillées avec les clés dedans&nbsp;: ouverture non destructive au garage.",
      "/services/ouverture-vehicule-sans-cle/", "Ouverture de véhicule"),
     ("cpu", "«&nbsp;Mon calculateur moteur est en panne&nbsp;»",
      "Diagnostic, remplacement ou clonage de calculateur pour repartir avec un boîtier fonctionnel.",
@@ -1584,16 +1657,17 @@ def sticky_cta(s):
 def final_cta(s):
     """Bloc final de conversion — variante percutante (spec `cta`) ou standard."""
     P = s.get("prefix", "")
+    contact_href = "#devis" if s.get("contact_form") else f"{P}index.html#contact"
     cta = s.get("cta")
     if not cta:
         return f"""    <section class="py-14 sm:py-20">
       <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
         <p class="text-lg font-medium text-white">Besoin d'un devis — {s['service_name']} ?</p>
-        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation — réponse sous 24 h en général sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation — réponse sous 24 h en général sur Lyon et sa métropole (69).</p>
         <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-8 py-3.5 font-semibold text-white transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
           <a href="https://wa.me/33603439954?text={s['wa_text']}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-8 py-3.5 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
-          <a href="{P}index.html#contact" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-8 py-3.5 font-semibold text-zinc-200 transition hover:bg-white/10">Formulaire contact<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
+          <a href="{contact_href}" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-8 py-3.5 font-semibold text-zinc-200 transition hover:bg-white/10">Formulaire contact<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
         </div>
       </div>
     </section>"""
@@ -1616,7 +1690,7 @@ def final_cta(s):
           </a>
           <a href="https://wa.me/33603439954?text={s['wa_text']}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#25D366]/45 bg-[#25D366]/15 px-7 py-4 text-base font-bold text-emerald-300 transition duration-200 hover:scale-[1.03] hover:bg-[#25D366]/25 active:scale-95 sm:text-lg"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
         </div>
-        <a href="{P}index.html#contact" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-zinc-300 underline-offset-4 transition hover:text-racing hover:underline">Préférez-vous le formulaire de contact ?<svg class="h-4 w-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
+        <a href="{contact_href}" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-zinc-300 underline-offset-4 transition hover:text-racing hover:underline">Préférez-vous le formulaire de contact ?<svg class="h-4 w-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
         <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm font-medium text-zinc-300">
 {points}
         </ul>
@@ -1697,10 +1771,134 @@ def legal_block(s):
     return "\n" + LEGAL if s.get("legal", True) else ""
 
 
+def gallery_block(s):
+    """Galerie de réalisations (spec `gallery`) : visuels locaux dimensionnés,
+    chargés en lazy et légendés en français — zéro débordement, zéro CLS."""
+    if not s.get("gallery"):
+        return ""
+    g = f"{s.get('prefix', '')}images/carrosserie/"
+    return f"""    <section class="border-b border-white/5 bg-zinc-950 py-14 sm:py-20" aria-labelledby="realisations-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <h2 id="realisations-heading" class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Réalisations carrosserie &amp; peinture en cabine à Lyon</h2>
+        <p class="mt-4 max-w-3xl text-zinc-400">Un aperçu de notre atelier et de nos finitions en cabine de peinture (four) à Lyon et sa métropole (69)&nbsp;: peinture complète, raccords, tôlerie et débosselage. Devis rapide par photo sur WhatsApp.</p>
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-zinc-900/80">
+            <div class="aspect-[4/5] bg-zinc-900/80">
+              <img src="{g}bmw_rest_Img_1.jpeg" alt="BMW noire restaurée dans notre atelier à Lyon — vue de face, Rhône (69)" width="1536" height="2048" loading="lazy" decoding="async" class="size-full object-cover object-center" />
+            </div>
+            <figcaption class="px-4 py-3 text-sm text-zinc-400">BMW — restauration, atelier de Lyon (69)</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-zinc-900/80">
+            <div class="aspect-[4/5] bg-zinc-900/80">
+              <img src="{g}bmw_rest_img_2.jpeg" alt="BMW noire sur pont élévateur après restauration carrosserie à Lyon et sa métropole (69)" width="1536" height="2048" loading="lazy" decoding="async" class="size-full object-cover object-center" />
+            </div>
+            <figcaption class="px-4 py-3 text-sm text-zinc-400">BMW — vue latérale, Lyon (69)</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-zinc-900/80">
+            <div class="aspect-[4/5] bg-zinc-900/80">
+              <img src="{g}img_1.jpeg" alt="Véhicule en atelier à Lyon, capot ouvert sur le compartiment moteur — Rhône (69)" width="1536" height="2048" loading="lazy" decoding="async" class="size-full object-cover object-center" />
+            </div>
+            <figcaption class="px-4 py-3 text-sm text-zinc-400">Atelier Mecanoo Lyon — diagnostic &amp; mécanique</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-zinc-900/80">
+            <div class="aspect-[4/5] bg-zinc-900/80">
+              <img src="{g}img_2_golf_8.jpeg" alt="Volkswagen Golf 8 bleue en finition dans notre atelier à Lyon et sa métropole (69)" width="1152" height="2048" loading="lazy" decoding="async" class="size-full object-cover object-center" />
+            </div>
+            <figcaption class="px-4 py-3 text-sm text-zinc-400">Golf 8 — finition &amp; nettoyage, Lyon (69)</figcaption>
+          </figure>
+        </div>
+        <figure class="mt-6 max-w-2xl overflow-hidden rounded-2xl border border-white/10 bg-zinc-900/80">
+          <div class="aspect-[4/5] bg-zinc-900/80">
+            <video controls preload="none" playsinline poster="{g}img_2_golf_8.jpeg" aria-label="Vidéo d'une intervention carrosserie sur Volkswagen Golf 8 dans notre atelier de Lyon" class="size-full object-cover object-center">
+              <source src="{g}vid_1_golf_8.mp4" type="video/mp4" />
+              Votre navigateur ne prend pas en charge cette vidéo — contactez-nous au 06&nbsp;03&nbsp;43&nbsp;99&nbsp;54.
+            </video>
+          </div>
+          <figcaption class="px-4 py-3 text-sm text-zinc-400">Golf 8 — vidéo d'intervention carrosserie à Lyon (Rhône 69)</figcaption>
+        </figure>
+      </div>
+    </section>
+ """
+
+
+def contact_form_block(s):
+    """Formulaire de contact d'origine (sans pièce jointe) — activé par `contact_form`.
+
+    Les photos ne passent PAS par ce formulaire : elles sont transmises dans la
+    conversation WhatsApp pré-remplie (`wa_text` de la spec). Le script partagé
+    `assets/form.js` gère l'envoi Formspree et le feedback accessible.
+    """
+    if not s.get("contact_form"):
+        return ""
+    P = s.get("prefix", "")
+    wa = f"https://wa.me/33603439954?text={s['wa_text']}"
+    return f"""    <section id="photo-help" class="border-b border-white/5 bg-ink py-14 sm:py-20" aria-labelledby="photo-help-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <h2 id="photo-help-heading" class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Photographiez le dégât en 3 gestes pour un devis rapide</h2>
+        <p class="mt-4 max-w-3xl text-zinc-400">Une estimation fiable pour la peinture complète, les raccords ou la tôlerie commence par deux ou trois images claires — aucune photo n'est nécessaire dans le formulaire ci-dessous.</p>
+        <ol class="mt-10 grid gap-6 sm:grid-cols-3">
+          <li class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <span class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-racing/15 text-racing ring-1 ring-racing/30" aria-hidden="true"><svg class="h-6 w-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#camera"></use></svg></span>
+            <h3 class="text-lg font-bold text-white">1. Vue d'ensemble</h3>
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">Photographiez le véhicule entier, plaque visible, de face puis de trois quarts — Lyon et sa métropole (69).</p>
+          </li>
+          <li class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <span class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-racing/15 text-racing ring-1 ring-racing/30" aria-hidden="true"><svg class="h-6 w-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#sparkles"></use></svg></span>
+            <h3 class="text-lg font-bold text-white">2. Gros plan du dégât</h3>
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">Cadrez la rayure, la bosse ou le pare-chocs à la lumière du jour, sans flash, à distance moyenne.</p>
+          </li>
+          <li class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <span class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-racing/15 text-racing ring-1 ring-racing/30" aria-hidden="true"><svg class="h-6 w-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#send"></use></svg></span>
+            <h3 class="text-lg font-bold text-white">3. Envoi sur WhatsApp</h3>
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">Ouvrez le bouton WhatsApp, joignez vos images dans la conversation et indiquez marque, modèle, année et commune.</p>
+          </li>
+        </ol>
+        <p class="mt-8 flex flex-wrap items-start gap-x-6 gap-y-2 text-sm text-zinc-300"><svg class="mt-0.5 h-4 w-4 shrink-0 text-racing" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#info"></use></svg><span><strong class="font-semibold text-white">Le lien wa.me ouvre la conversation, il ne transmet aucune photo automatiquement&nbsp;:</strong> vous joignez vos images vous-même dans le chat, comme pour un message ordinaire. Le formulaire ne reçoit aucun fichier.</span></p>
+      </div>
+    </section>
+    <section id="devis" class="border-b border-white/5 bg-zinc-950 py-14 sm:py-20" aria-labelledby="devis-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="rounded-3xl border border-white/10 bg-gradient-to-br from-zinc-900/90 to-zinc-950 p-8 sm:p-12">
+          <h2 id="devis-heading" class="text-3xl font-bold tracking-tight text-white">Demander un devis carrosserie peinture</h2>
+          <p class="mt-2 max-w-2xl text-zinc-400">Décrivez votre véhicule et le dégât ci-dessous — peinture complète en cabine (four), portière, pare-chocs ou tôlerie. Pour les photos, utilisez le bouton WhatsApp&nbsp;: les images s'ajoutent directement dans la conversation au <strong class="font-semibold text-zinc-200">06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</strong>.</p>
+          <a href="{wa}" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>Envoyer mes photos sur WhatsApp</a>
+          <form data-formspree class="mt-8 grid gap-6 sm:grid-cols-2" action="https://formspree.io/f/xzdddyle" method="post" id="contact-form-carrosserie">
+            <input type="hidden" name="_next" value="{SITE}/thank-you.html" />
+            <input type="hidden" name="_subject" value="Nouveau devis carrosserie peinture — mecanolyon.fr" />
+            <input type="text" name="_gotcha" class="hidden" style="display:none !important;" tabindex="-1" autocomplete="off" />
+            <div class="sm:col-span-1">
+              <label for="carrosserie-name" class="mb-2 block text-sm font-medium text-zinc-400">Nom</label>
+              <input type="text" id="carrosserie-name" name="name" required minlength="2" maxlength="80" autocomplete="name" placeholder="Ex: Jean Dupont" class="w-full rounded-xl border border-zinc-600 bg-black/40 px-4 py-3 text-white outline-none focus:border-racing focus:ring-1 focus:ring-racing" />
+            </div>
+            <div class="sm:col-span-1">
+              <label for="carrosserie-phone" class="mb-2 block text-sm font-medium text-zinc-400">Téléphone</label>
+              <input type="tel" id="carrosserie-phone" name="phone" required minlength="10" maxlength="20" pattern="^(?:(?:\\+|00)33|0)[1-9](?:[\\s.-]?\\d{{2}}){{4}}$" autocomplete="tel" placeholder="Ex: 06 01 02 03 04" class="w-full rounded-xl border border-zinc-600 bg-black/40 px-4 py-3 text-white outline-none focus:border-racing focus:ring-1 focus:ring-racing" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="carrosserie-email" class="mb-2 block text-sm font-medium text-zinc-400">E-mail</label>
+              <input type="email" id="carrosserie-email" name="email" required maxlength="120" autocomplete="email" placeholder="Ex: contact@exemple.fr" class="w-full rounded-xl border border-zinc-600 bg-black/40 px-4 py-3 text-white outline-none focus:border-racing focus:ring-1 focus:ring-racing" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="carrosserie-message" class="mb-2 block text-sm font-medium text-zinc-400">Véhicule &amp; dégât</label>
+              <textarea id="carrosserie-message" name="message" rows="4" required minlength="10" maxlength="2000" placeholder="Marque, modèle, année, commune et description du dégât…" class="w-full resize-y rounded-xl border border-zinc-600 bg-black/40 px-4 py-3 text-white outline-none focus:border-racing focus:ring-1 focus:ring-racing"></textarea>
+            </div>
+            <div class="sm:col-span-2">
+              <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-racing px-6 py-3.5 font-semibold text-white transition hover:bg-racing/90 disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto"><span data-submit-text>Envoyer la demande de devis</span></button>
+              <p data-form-feedback class="mt-4 hidden text-sm" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <script src="{P}assets/form.js" defer></script>
+"""
+
+
 def build_page(s):
     P = s.get("prefix", "")  # "" à la racine, "/" depuis services/…
     canonical = f"{SITE}/{s.get('route', s['file'])}"
     nav = render_nav(s["active"], prefix=P)
+    hero_href = s.get("hero_cta_href", f"{P}index.html#contact")
 
     head = render_head({
         "prefix": P,
@@ -1742,7 +1940,7 @@ def build_page(s):
           <div class="mt-8 flex flex-wrap gap-4">
             <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
             <a href="https://wa.me/33603439954?text={s['wa_text']}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
-            <a href="{P}index.html#contact" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">{s.get('hero_cta_label', 'Demander un devis')}<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
+            <a href="{hero_href}" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">{s.get('hero_cta_label', 'Demander un devis')}<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
           </div>
         </div>
         <div class="mt-10 lg:col-span-2 lg:mt-0">
@@ -1766,7 +1964,8 @@ def build_page(s):
     </section>
 
 {solution_section(s)}{process_block(s)}
-{pillar_html}{related_block(s)}{faq_block(s)}{legal_block(s)}
+{gallery_block(s)}
+{pillar_html}{contact_form_block(s)}{related_block(s)}{faq_block(s)}{legal_block(s)}
 {final_cta(s)}
   </main>
 {sticky_cta(s)}{footer_html(s)}
@@ -1807,7 +2006,7 @@ def build_reprogrammation_hub():
     other_items = [
         ("service-ecu-clonage.html", "cpu", "Clonage ECU &amp; programmation ECU/BSI", "Copie firmware, codage VIN, immo off — calculateurs."),
         ("service-antipollution.html", "filter", "Anti-pollution — FAP, EGR, AdBlue", "Suppressions logicielles définitives FoxFlash."),
-        ("service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte, ABS, airbag."),
+        ("service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte et ABS."),
     ]
     for href, icon, title, desc in other_items:
         other.append(HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href))
@@ -1815,7 +2014,7 @@ def build_reprogrammation_hub():
     import json
     faqs = [
         ("Quelle est la différence entre Stage 1 et conversion E85 ?", "Le Stage 1 optimise la cartographie pour plus de puissance et de couple ; la conversion E85 (flexfuel) adapte la cartographie pour rouler à l'éthanol E85 ou à l'essence indifféremment, sans boîtier additif."),
-        ("La reprogrammation moteur est-elle disponible sur Lyon et l'Ain ?", "Oui : Mecanoo intervient sur Lyon, la métropole, le Rhône (69) et l'Ain (01) avec outils FoxFlash — devis après marque, modèle et motorisation."),
+        ("La reprogrammation moteur est-elle disponible sur Lyon et la métropole lyonnaise ?", "Oui : Mecanoo intervient sur Lyon et sa métropole (69) avec outils FoxFlash — devis après marque, modèle et motorisation."),
     ]
     faq_entities = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]
     schema = json.dumps({"@context": "https://schema.org", "@graph": [
@@ -1829,7 +2028,7 @@ def build_reprogrammation_hub():
          "name": "Reprogrammation moteur Stage 1 & Éthanol E85 Lyon",
          "description": "Reprogrammation moteur Lyon : Stage 1 gain de puissance/couple et conversion éthanol E85 flexfuel par FoxFlash — sans boîtier.",
          "provider": {"@id": f"{SITE}/#localbusiness"},
-         "areaServed": [{"@type": "AdministrativeArea", "name": "Rhône"}, {"@type": "AdministrativeArea", "name": "Ain"}, {"@type": "City", "name": "Lyon"}],
+         "areaServed": [{"@type": "AdministrativeArea", "name": "Rhône"}, {"@type": "AdministrativeArea", "name": "Métropole de Lyon"}, {"@type": "City", "name": "Lyon"}],
          "offers": offer_node(f"{SITE}/service-reprogrammation.html"),
          "url": f"{SITE}/service-reprogrammation.html"},
         {"@type": "FAQPage", "mainEntity": faq_entities},
@@ -1843,12 +2042,12 @@ def build_reprogrammation_hub():
     )
 
     head = render_head({
-        "description": "Reprogrammation moteur à Lyon : Stage 1 puissance/couple et conversion éthanol E85 sans boîtier, outils FoxFlash — Rhône (69) et Ain (01).",
+        "description": "Reprogrammation moteur à Lyon : Stage 1 puissance/couple et conversion éthanol E85 sans boîtier, outils FoxFlash — Lyon et sa métropole (69).",
         "keywords": "reprogrammation moteur Lyon, stage 1 Lyon, conversion E85 Lyon, flexfuel Lyon, reprog ECU 69, reprog moteur Rhône",
         "title": "Reprogrammation Moteur Lyon — Stage 1 &amp; E85 | Mecanoo",
         "canonical": f"{SITE}/service-reprogrammation.html",
         "og_title": "Reprogrammation moteur Lyon — Stage 1 & E85 | Mecanoo",
-        "og_description": "Stage 1 puissance/couple et conversion éthanol E85 flexfuel par FoxFlash — Lyon, Rhône (69) et Ain (01).",
+        "og_description": "Stage 1 puissance/couple et conversion éthanol E85 flexfuel par FoxFlash — Lyon et sa métropole (69).",
         "schema": schema,
     })
     nav = render_nav("reprog")
@@ -1867,7 +2066,7 @@ def build_reprogrammation_hub():
         <div class="lg:col-span-3">
           <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#zap"></use></svg>&nbsp;reprogrammation moteur Lyon — Stage 1 &amp; E85</p>
           <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Reprogrammation moteur — Stage 1 &amp; conversion Éthanol E85 à Lyon</h1>
-          <p class="text-lg text-zinc-400"><strong class="font-semibold text-zinc-200">Reprogrammation moteur Lyon</strong>&nbsp;: <strong class="font-semibold text-zinc-200">Stage 1</strong> (gain de puissance et couple) et <strong class="font-semibold text-zinc-200">conversion Éthanol E85</strong> (flexfuel) intégrée au calculateur — sans boîtier, outils <strong class="font-semibold text-zinc-200">FoxFlash</strong>, intervention sur Lyon, Rhône <strong class="font-semibold text-zinc-200">(69)</strong> et Ain <strong class="font-semibold text-zinc-200">(01)</strong>.</p>
+          <p class="text-lg text-zinc-400"><strong class="font-semibold text-zinc-200">Reprogrammation moteur Lyon</strong>&nbsp;: <strong class="font-semibold text-zinc-200">Stage 1</strong> (gain de puissance et couple) et <strong class="font-semibold text-zinc-200">conversion Éthanol E85</strong> (flexfuel) intégrée au calculateur — sans boîtier, outils <strong class="font-semibold text-zinc-200">FoxFlash</strong>, intervention sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
             <a href="https://wa.me/33603439954?text=Bonjour%2C%20reprog%20moteur%20Lyon%20(stage%201%20%2F%20E85)" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -1895,7 +2094,7 @@ def build_reprogrammation_hub():
     <section class="border-b border-white/5 bg-ink py-14 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Autres domaines d'intervention — électronique &amp; diagnostic</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le clonage calculateurs, l'anti-pollution et le diagnostic valise OBD sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le clonage calculateurs, l'anti-pollution et le diagnostic valise OBD sur Lyon et sa métropole (69).</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {chr(10).join(other)}
         </div>
@@ -1914,7 +2113,7 @@ def build_reprogrammation_hub():
     <section class="py-14 sm:py-20">
       <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
         <p class="text-lg font-medium text-white">Un devis Stage 1 ou E85 ?</p>
-        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation — réponse sous 24 h en général sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation — réponse sous 24 h en général sur Lyon et sa métropole (69).</p>
         <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-8 py-3.5 font-semibold text-white transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
           <a href="https://wa.me/33603439954?text=Bonjour%2C%20reprog%20moteur%20Lyon%20(stage%201%20%2F%20E85)" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-8 py-3.5 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -1942,7 +2141,7 @@ def build_antipollution_hub():
     other_items = [
         ("service-ecu-clonage.html", "cpu", "Clonage ECU &amp; programmation ECU/BSI", "Copie firmware, codage VIN, immo off — calculateurs."),
         ("service-reprogrammation.html", "zap", "Reprog moteur — Stage 1 &amp; E85", "Gain puissance/couple et conversion éthanol flexfuel."),
-        ("service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte, ABS, airbag."),
+        ("service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte et ABS."),
     ]
     for href, icon, title, desc in other_items:
         other.append(HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href))
@@ -1951,7 +2150,7 @@ def build_antipollution_hub():
     faqs = [
         ("La suppression FAP / EGR / AdBlue est-elle définitive ?", "Oui : la modification est gravée dans le calculateur via FoxFlash — ce n'est pas un simple effacement temporaire de voyants."),
         ("Quel est le prix d'une suppression anti-pollution à Lyon ?", "Selon le système (FAP, EGR ou AdBlue) et le véhicule — devis après diagnostic valise. Toujours bien plus économique que le remplacement en concession (souvent 1 200 à 4 000 €)."),
-        ("Intervenez-vous sur Lyon, le Rhône et l'Ain ?", "Oui : Lyon et métropole, Rhône (69) et Ain (01) — Bourg-en-Bresse, Ambérieu-en-Bugey, Nantua, Gex et environs."),
+        ("Intervenez-vous sur Lyon et sa métropole ?", "Oui : Lyon et sa métropole (69) — accueil au garage, devis gratuit avant intervention."),
     ]
     faq_entities = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]
     schema = json.dumps({"@context": "https://schema.org", "@graph": [
@@ -1965,7 +2164,7 @@ def build_antipollution_hub():
          "name": "Solutions anti-pollution FAP, EGR & AdBlue Lyon",
          "description": "Solutions anti-pollution Lyon : suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — fin des voyants et des régénérations.",
          "provider": {"@id": f"{SITE}/#localbusiness"},
-         "areaServed": [{"@type": "AdministrativeArea", "name": "Rhône"}, {"@type": "AdministrativeArea", "name": "Ain"}, {"@type": "City", "name": "Lyon"}],
+         "areaServed": [{"@type": "AdministrativeArea", "name": "Rhône"}, {"@type": "AdministrativeArea", "name": "Métropole de Lyon"}, {"@type": "City", "name": "Lyon"}],
          "offers": offer_node(f"{SITE}/service-antipollution.html"),
          "url": f"{SITE}/service-antipollution.html"},
         {"@type": "FAQPage", "mainEntity": faq_entities},
@@ -1979,12 +2178,12 @@ def build_antipollution_hub():
     )
 
     head = render_head({
-        "description": "Solutions anti-pollution à Lyon : suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — fin des voyants. Rhône (69), Ain (01).",
+        "description": "Solutions anti-pollution à Lyon : suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — fin des voyants. Lyon et sa métropole (69).",
         "keywords": "suppression FAP EGR AdBlue Lyon, anti-pollution Lyon, FAP DPF 69, vanne EGR Lyon, problème AdBlue Rhône",
         "title": "Anti-Pollution Lyon — FAP, EGR &amp; AdBlue | Mecanoo",
         "canonical": f"{SITE}/service-antipollution.html",
         "og_title": "Solutions anti-pollution Lyon — FAP, EGR, AdBlue | Mecanoo",
-        "og_description": "Suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — Lyon, Rhône (69) et Ain (01).",
+        "og_description": "Suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — Lyon et sa métropole (69).",
         "schema": schema,
     })
     nav = render_nav("antipollution")
@@ -2003,7 +2202,7 @@ def build_antipollution_hub():
         <div class="lg:col-span-3">
           <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#filter"></use></svg>&nbsp;solutions anti-pollution Lyon — FAP · EGR · AdBlue</p>
           <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Solutions anti-pollution — FAP, EGR &amp; AdBlue à Lyon</h1>
-          <p class="text-lg text-zinc-400"><strong class="font-semibold text-zinc-200">Solutions anti-pollution Lyon</strong>&nbsp;: <strong class="font-semibold text-zinc-200">suppression définitive FAP, EGR et AdBlue</strong> par reprogrammation logicielle <strong class="font-semibold text-zinc-200">FoxFlash</strong> — fin des voyants, des régénérations et des frais de concession sur Lyon, Rhône <strong class="font-semibold text-zinc-200">(69)</strong> et Ain <strong class="font-semibold text-zinc-200">(01)</strong>.</p>
+          <p class="text-lg text-zinc-400"><strong class="font-semibold text-zinc-200">Solutions anti-pollution Lyon</strong>&nbsp;: <strong class="font-semibold text-zinc-200">suppression définitive FAP, EGR et AdBlue</strong> par reprogrammation logicielle <strong class="font-semibold text-zinc-200">FoxFlash</strong> — fin des voyants, des régénérations et des frais de concession sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
             <a href="https://wa.me/33603439954?text=Bonjour%2C%20suppression%20FAP%2FEGR%2FAdBlue%20Lyon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -2031,7 +2230,7 @@ def build_antipollution_hub():
     <section class="border-b border-white/5 bg-ink py-14 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Autres domaines d'intervention — électronique &amp; diagnostic</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le clonage calculateurs, la reprogrammation moteur et le diagnostic valise OBD sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le clonage calculateurs, la reprogrammation moteur et le diagnostic valise OBD sur Lyon et sa métropole (69).</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {chr(10).join(other)}
         </div>
@@ -2050,7 +2249,7 @@ def build_antipollution_hub():
     <section class="py-14 sm:py-20">
       <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
         <p class="text-lg font-medium text-white">Un devis suppression FAP, EGR ou AdBlue ?</p>
-        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation, symptômes — réponse sous 24 h en général sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation, symptômes — réponse sous 24 h en général sur Lyon et sa métropole (69).</p>
         <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-8 py-3.5 font-semibold text-white transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
           <a href="https://wa.me/33603439954?text=Bonjour%2C%20suppression%20FAP%2FEGR%2FAdBlue%20Lyon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-8 py-3.5 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -2072,15 +2271,15 @@ def build_services_hub():
     P = "/"
 
     hub_items = [
-        ("/services/reproduction-cles-auto/", "key", "Reproduction de clés &amp; télécommandes", "Doubles de clés, télécommandes, réfection de cartes et boîtiers — décodage, transpondeur et programmation à domicile."),
-        ("/services/perte-totale-cles-lyon/", "key-round", "Perte totale de clés", "Création de clé sur place quand plus aucun exemplaire n'existe — immobiliseur reprogrammé, véhicule redémarrable."),
+        ("/services/reproduction-cles-auto/", "key", "Reproduction de clés &amp; télécommandes", "Doubles de clés, télécommandes, réfection de cartes et boîtiers — décodage, transpondeur et programmation au garage."),
+        ("/services/perte-totale-cles-lyon/", "key-round", "Perte totale de clés", "Création de clé au garage quand plus aucun exemplaire n'existe — immobiliseur reprogrammé, véhicule redémarrable."),
         ("/services/ouverture-vehicule-sans-cle/", "unlock", "Ouverture de véhicule sans clé", "Dépannage d'urgence, ouverture non destructive — carrosserie, joint et serrure préservés."),
         ("/services/programmation-electronique-ecu/", "circuit-board", "Programmation électronique ECU", "Clonage de calculateurs, réinitialisation de boîtiers (BSI, compteur) et réparation électronique sur table."),
     ]
     cards = [HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href) for href, icon, title, desc in hub_items]
 
     other_items = [
-        ("/service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte, ABS, airbag."),
+        ("/service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte et ABS."),
         ("/service-ecu-clonage.html", "cpu", "Clonage ECU &amp; programmation ECU/BSI", "Copie firmware, codage VIN, synchronisation immo."),
         ("/service-cle-voiture.html", "key-round", "Clé de voiture — programmation", "Clé de rechange, appairage avec l'immobiliseur."),
     ]
@@ -2088,8 +2287,8 @@ def build_services_hub():
 
     import json
     faqs = [
-        ("Quels services pour les clés de voiture proposez-vous à Lyon ?", "Quatre prestations complémentaires : reproduction de clés et de télécommandes (doubles, réfection de cartes), création de clé sur place en cas de perte totale, ouverture de véhicule sans clé non destructive, et programmation électronique ECU (clonage, réinitialisation de boîtiers, réparation sur table)."),
-        ("Pouvez-vous intervenir quand toutes les clés sont perdues ?", "Oui : lecture ou reprogrammation de l'immobiliseur, décodage mécanique et création d'une clé neuve sur place — Lyon, Rhône (69) et Ain (01), devis avant intervention."),
+        ("Quels services pour les clés de voiture proposez-vous à Lyon ?", "Quatre prestations complémentaires : reproduction de clés et de télécommandes (doubles, réfection de cartes), création de clé au garage en cas de perte totale, ouverture de véhicule sans clé non destructive, et programmation électronique ECU (clonage, réinitialisation de boîtiers, réparation sur table)."),
+        ("Pouvez-vous intervenir quand toutes les clés sont perdues ?", "Oui : lecture ou reprogrammation de l'immobiliseur, décodage mécanique et création d'une clé neuve au garage — Lyon et sa métropole (69), devis avant intervention."),
         ("L'ouverture de véhicule sans clé abîme-t-elle la voiture ?", "Non : l'ouverture non destructive préserve la carrosserie, le joint et la serrure, sans percement ni déformation. Le verrouillage est recontrôlé avec vous avant le départ."),
         ("Clonage ECU et programmation électronique, c'est la même chose ?", "Le clonage copie les données d'un calculateur vers un autre ; la réinitialisation remet un boîtier codé à un état recodable ; la réparation sur table traite la panne matérielle. La bonne approche est choisie après diagnostic."),
     ]
@@ -2103,7 +2302,7 @@ def build_services_hub():
         {"@type": ["WebPage", "CollectionPage"], "@id": f"{SITE}/services/#webpage",
          "url": f"{SITE}/services/", "name": "Services clés auto & électronique — Mecanoo Lyon",
          "inLanguage": "fr-FR", "isPartOf": {"@id": f"{SITE}/#website"},
-         "description": "Reproduction de clés, perte totale de clés, ouverture de véhicule sans clé et programmation électronique ECU à Lyon, Rhône (69) et Ain (01)."},
+         "description": "Reproduction de clés, perte totale de clés, ouverture de véhicule sans clé et programmation électronique ECU à Lyon et sa métropole (69)."},
         {"@type": "FAQPage", "mainEntity": faq_entities},
     ]}, ensure_ascii=False)
 
@@ -2118,12 +2317,12 @@ def build_services_hub():
 
     head = render_head({
         "prefix": P,
-        "description": "Services clés auto à Lyon : reproduction de clés et télécommandes, création de clé sur place (perte totale), ouverture de véhicule non destructive, programmation électronique ECU — Rhône (69) et Ain (01).",
+        "description": "Services clés auto à Lyon : reproduction de clés et télécommandes, création de clé au garage (perte totale), ouverture de véhicule non destructive, programmation électronique ECU — Lyon et sa métropole (69).",
         "keywords": "services clés auto Lyon, reproduction clé voiture 69, perte totale clé Lyon, ouverture véhicule sans clé, programmation ECU Rhône",
         "title": "Services clés auto &amp; électronique Lyon — clés, ouverture, ECU | Mecanoo",
         "canonical": f"{SITE}/services/",
         "og_title": "Services clés auto & électronique — Lyon | Mecanoo",
-        "og_description": "Reproduction de clés, perte totale, ouverture de véhicule et programmation ECU à Lyon, Rhône (69) et Ain (01).",
+        "og_description": "Reproduction de clés, perte totale, ouverture de véhicule et programmation ECU à Lyon et sa métropole (69).",
         "schema": schema,
     })
     nav = render_nav("keys", prefix=P)
@@ -2140,9 +2339,9 @@ def build_services_hub():
       <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-racing/15 to-transparent blur-3xl" aria-hidden="true"></div>
       <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:grid lg:grid-cols-5 lg:items-center lg:gap-12">
         <div class="lg:col-span-3">
-          <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#key-round"></use></svg>&nbsp;services clés auto &amp; électronique — Lyon 69 / Ain 01</p>
+          <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#key-round"></use></svg>&nbsp;services clés auto &amp; électronique — Lyon 69 / métropole</p>
           <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Services clés auto &amp; électronique à Lyon</h1>
-          <p class="text-lg text-zinc-400">Quatre prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé sur place</strong> en cas de perte totale, <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> et <strong class="font-semibold text-zinc-200">programmation électronique ECU</strong> — intervention à domicile sur Lyon, Rhône <strong class="font-semibold text-zinc-200">(69)</strong> et Ain <strong class="font-semibold text-zinc-200">(01)</strong>.</p>
+          <p class="text-lg text-zinc-400">Quatre prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé au garage</strong> en cas de perte totale, <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> et <strong class="font-semibold text-zinc-200">programmation électronique ECU</strong> — accueil au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
             <a href="{wa}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -2173,7 +2372,7 @@ def build_services_hub():
     <section class="border-b border-white/5 bg-ink py-14 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Autres domaines d'intervention — électronique &amp; diagnostic</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le diagnostic valise OBD, le clonage de calculateurs et la programmation de clé de voiture sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le diagnostic valise OBD, le clonage de calculateurs et la programmation de clé de voiture sur Lyon et sa métropole (69).</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {chr(10).join(other)}
         </div>
@@ -2191,7 +2390,7 @@ def build_services_hub():
     <section class="py-14 sm:py-20">
       <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
         <p class="text-lg font-medium text-white">Une clé bloquante, un calculateur en panne&nbsp;?</p>
-        <p class="mt-3 text-zinc-400">Marque, modèle, année et symptôme — réponse rapide sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-3 text-zinc-400">Marque, modèle, année et symptôme — réponse rapide sur Lyon et sa métropole (69).</p>
         <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a href="tel:+33603439954" class="inline-flex items-center justify-center gap-2 rounded-xl bg-racing-strong px-8 py-3.5 font-semibold text-white transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
           <a href="{wa}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-8 py-3.5 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -2213,8 +2412,8 @@ def build_actualites():
     import json
 
     guides = [
-        ("service-cle-voiture.html", "key-round", "Clé de voiture perdue ou cassée", "Duplication, clé de rechange et appairage avec l'immobiliseur — Lyon 69 / Ain 01."),
-        ("service-airbag.html", "shield-check", "Voyant airbag allumé", "Contacteur rotatif, connecteur sous siège, prétensionneur — diagnostic SRS."),
+        ("service-cle-voiture.html", "key-round", "Clé de voiture perdue ou cassée", "Duplication, clé de rechange et appairage avec l'immobiliseur — Lyon 69 / métropole."),
+        ("service-carrosserie-devis-photo.html", "sparkles", "Carrosserie &amp; peinture en cabine", "Peinture complète (four), portières, pare-chocs et devis photo WhatsApp — atelier à Lyon."),
         ("service-abs.html", "shield-alert", "Voyant ABS allumé", "Capteur de roue ou bloc hydraulique : lire les codes C0xxx avant de remplacer."),
         ("service-diagnostic.html", "scan-line", "Lire les codes défaut sans se tromper", "Ce que la valise OBD révèle — et pourquoi ne rien effacer à l'aveugle."),
         ("service-suppression-options.html", "sliders-horizontal", "Limiteur &amp; start/stop : ce qui se code", "Options désactivables dans la BSI / ECU, configuration d'origine sauvegardée."),
@@ -2226,7 +2425,6 @@ def build_actualites():
     )
 
     news = [
-        ("service-airbag.html", "Réparation airbag (SRS) — nouvelle prestation"),
         ("service-cle-voiture.html", "Duplication &amp; programmation de clé de voiture"),
         ("service-suppression-options.html", "Suppression d'options — codage BSI / ECU"),
         ("service-abs.html", "Bloc ABS — capteurs de roue, pompe hydraulique"),
@@ -2248,16 +2446,16 @@ def build_actualites():
         {"@type": ["WebPage", "CollectionPage"], "@id": f"{SITE}/actualites.html#webpage",
          "url": f"{SITE}/actualites.html", "name": "Actualités & guides — Mecanoo Lyon",
          "inLanguage": "fr-FR", "isPartOf": {"@id": f"{SITE}/#website"},
-         "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, voyant airbag, bloc ABS, suppression FAP et codage d'options — Rhône (69) et Ain (01)."},
+         "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, bloc ABS, suppression FAP et codage d'options — Lyon et sa métropole (69)."},
     ]}, ensure_ascii=False)
 
     head = render_head({
-        "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, voyant airbag, bloc ABS, suppression FAP et codage d'options — Rhône (69) et Ain (01).",
-        "keywords": "actualités auto Lyon, guides diagnostic automobile, conseils entretien 69, électronique automobile Ain 01",
+        "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, bloc ABS, suppression FAP et codage d'options — Lyon et sa métropole (69).",
+        "keywords": "actualités auto Lyon, guides diagnostic automobile, conseils entretien 69, électronique automobile Lyon 69",
         "title": "Actualités &amp; guides auto Lyon | Mecanoo",
         "canonical": f"{SITE}/actualites.html",
         "og_title": "Actualités & guides auto Lyon | Mecanoo",
-        "og_description": "Guides, conseils et nouveautés de Mecanoo Lyon — clé de voiture, airbag, ABS, FAP, codage options. Rhône (69) et Ain (01).",
+        "og_description": "Guides, conseils et nouveautés de Mecanoo Lyon — clé de voiture, ABS, FAP, codage options. Lyon et sa métropole (69).",
         "schema": schema,
     })
     nav = render_nav(None)
@@ -2280,7 +2478,7 @@ def build_actualites():
       <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
         <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#newspaper"></use></svg>&nbsp;guides &amp; nouveautés</p>
         <h1 class="mb-6 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Actualités &amp; guides — électronique automobile à Lyon</h1>
-        <p class="max-w-3xl text-lg text-zinc-400">Conseils de diagnostic, explications de pannes et nouveautés de nos prestations&nbsp;: de quoi comprendre le problème avant d'ouvrir le capot — <strong class="font-semibold text-zinc-200">Mecanoo</strong> intervient à domicile sur Lyon, Rhône <strong class="font-semibold text-zinc-200">(69)</strong> et Ain <strong class="font-semibold text-zinc-200">(01)</strong>.</p>
+        <p class="max-w-3xl text-lg text-zinc-400">Conseils de diagnostic, explications de pannes et nouveautés de nos prestations&nbsp;: de quoi comprendre le problème avant d'ouvrir le capot — <strong class="font-semibold text-zinc-200">Mecanoo</strong> intervient au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
         <div class="mt-8 flex flex-wrap gap-4">
           <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
           <a href="index.html#services" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">Toutes nos prestations<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
@@ -2311,7 +2509,7 @@ def build_actualites():
     <section class="py-14 sm:py-20">
       <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
         <p class="text-lg font-medium text-white">Une question sur votre véhicule ?</p>
-        <p class="mt-3 text-zinc-400">Marque, modèle, année, symptôme — réponse sous 24 h en général sur Lyon, Rhône (69) et Ain (01).</p>
+        <p class="mt-3 text-zinc-400">Marque, modèle, année, symptôme — réponse sous 24 h en général sur Lyon et sa métropole (69).</p>
         <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a href="tel:+33603439954" class="inline-flex items-center justify-center gap-2 rounded-xl bg-racing-strong px-8 py-3.5 font-semibold text-white transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
           <a href="https://wa.me/33603439954?text=Bonjour%2C%20%C3%A9lectronique%20automobile%20Lyon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-8 py-3.5 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>

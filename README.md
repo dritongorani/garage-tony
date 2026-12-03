@@ -3,7 +3,7 @@
 Site **100 % statique** (HTML / CSS / JS) pour *Mecanoo Lyon*, électronique automobile
 et diagnostic à Lyon : diagnostic valise OBD, clonage ECU/BSI, reprogrammation Stage 1
 & Éthanol E85, solutions anti-pollution (FAP / EGR / AdBlue), réparation de bloc ABS,
-réparation airbag, duplication de clé, suppression d'options et hub de guides.
+mécanique & entretien, carrosserie &amp; peinture en cabine (four), devis photo WhatsApp, duplication de clé, suppression d'options et hub de guides.
 
 > **Pas de backend.** Aucun Node.js, Express, Python à l'exécution, ni base de données.
 > Le site est composé de fichiers statiques servis tels quels.
@@ -16,7 +16,7 @@ réparation airbag, duplication de clé, suppression d'options et hub de guides.
 |---|---|
 | Front | HTML statique, CSS, JavaScript (vanilla) |
 | CSS | **Tailwind compilé en statique** (`assets/tailwind.css`) — plus de CDN JIT |
-| Icônes | **Sprite SVG local** (`assets/icons.svg`, 69 icônes Lucide) — sans JS |
+| Icônes | **Sprite SVG local** (`assets/icons.svg`, 70 icônes Lucide) — sans JS |
 | Hébergement | **GitHub Pages** |
 | Domaine | `mecanolyon.fr` — déclaré par le fichier `CNAME` |
 | Générateur | `generate-services.py` — Python 3, **stdlib seule**, aucune dépendance |
@@ -30,7 +30,8 @@ réparation airbag, duplication de clé, suppression d'options et hub de guides.
 mecanolyon/
 ├── index.html                    # Accueil
 ├── service-abs.html              # Réparation bloc ABS
-├── service-airbag.html           # Réparation airbag (SRS / voyant airbag)
+├── service-mecanique-entretien.html  # Mécanique & entretien (Lyon / 69 / 01)
+├── service-carrosserie-devis-photo.html  # Carrosserie & peinture en cabine (four), devis photo WhatsApp
 ├── service-diagnostic.html       # Diagnostic électronique (pilier)
 ├── service-ecu-clonage.html      # Clonage / programmation ECU-BSI
 ├── service-reprogrammation.html  # Reprog Stage 1 & Éthanol E85 (hub)
@@ -44,7 +45,7 @@ mecanolyon/
 ├── service-cle-voiture.html      # Duplication / programmation de clé
 ├── service-suppression-options.html  # Codage & désactivation d'options
 ├── actualites.html               # Guides & nouveautés (hub éditorial)
-├── zone-intervention.html        # Zone d'intervention (Rhône / Ain)
+├── zone-intervention.html        # Zone d'intervention (Rhône / métropole lyonnaise)
 ├── thank-you.html                # Page de remerciement (noindex)
 ├── services/                     # Section « Clés & électronique » (URL propres)
 │   ├── index.html                # Hub « Services clés auto & électronique »
@@ -53,7 +54,7 @@ mecanolyon/
 │   ├── ouverture-vehicule-sans-cle/index.html
 │   └── programmation-electronique-ecu/index.html
 │
-├── sitemap.xml                   # Sitemap (22 URL indexables)
+├── sitemap.xml                   # Sitemap (23 URL indexables)
 ├── robots.txt                    # + directive Sitemap
 ├── CNAME                         # Domaine personnalisé GitHub Pages
 │
@@ -189,10 +190,11 @@ la génération dans **toutes** les pages :
 
 - Liens de premier niveau : `Accueil` · `Nos services` ▾ · `Clés &amp; électronique` ▾ ·
   `Actualités` · `Contact`.
-- Le déroulant « Nos services » liste **exactement 6 prestations** : Clé de
-  voiture, Diagnostic auto, Réparation Airbag *(badge « Nouveau »)*,
-  Suppression d'options, Suppression AdBlue, Clonage Calculateur Moteur —
-  plus un lien de pied « Voir toutes les prestations » (`{services_href}`).
+- Le déroulant « Nos services » liste **exactement 7 prestations** : Clé de
+  voiture, Mécanique &amp; Entretien, Carrosserie &amp; Devis Photo,
+  Diagnostic auto, Suppression d'options, Suppression AdBlue, Clonage
+  Calculateur Moteur — plus un lien de pied « Voir toutes les prestations »
+  (`{services_href}`). Aucun badge « Nouveau ».
 - Le déroulant **« Clés &amp; électronique »** (`#nav-keys`) liste **4 prestations**
   vers les URL propres de `services/` : Reproduction de clés auto, Perte totale
   de clés, Ouverture de véhicule *(badge « Urgence »)*, Programmation
@@ -242,7 +244,7 @@ python3 generate-services.py          # 1. Régénérer (idempotent)
 Vérifications à passer avant commit :
 
 - [ ] **Liens internes** — aucun lien mort, ancres `#...` résolues
-- [ ] **JSON-LD** — parsé sur les 22 pages qui en déclarent (`@graph` : LocalBusiness, Breadcrumb, Service/WebPage, FAQPage — `thank-you.html` est `noindex`)
+- [ ] **JSON-LD** — parsé sur les 23 pages qui en déclarent (`@graph` : LocalBusiness, Breadcrumb, Service/WebPage, FAQPage — `thank-you.html` est `noindex`)
 - [ ] **1 seul `<h1>`** par page
 - [ ] **Méta** — title 30–60 car., description 120–160 car.
 - [ ] **`sitemap.xml`** — XML valide, toutes les URL existent, couvre les pages indexables
