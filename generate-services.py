@@ -193,6 +193,38 @@ LEGAL = """
 """
 
 # ---------------------------------------------------------------------------
+# Visuels de héros — une image dédiée par famille de prestation
+# ---------------------------------------------------------------------------
+
+# Source unique des visuels : chaque page affiche l'image de SA famille au lieu
+# de la photo générique répétée sur tout le site. Clé = "slug" de la spec.
+# Les fichiers sont en .jpg ASCII : nginx n'expose pas l'extension .jfif et
+# l'en-tête X-Content-Type-Options: nosniff bloque son affichage.
+# Chaque entrée : slug -> (fichier, largeur, hauteur)
+HERO_IMAGES = {
+    # --- Pôle mécanique & entretien --------------------------------------
+    "service-mecanique-entretien": ("images/service_mecanique.jpg", 1344, 756),
+    # --- Pôle carrosserie -------------------------------------------------
+    "service-carrosserie-devis-photo": ("images/service_carrosserie.jpg", 1344, 756),
+    # --- Pôle clés auto ---------------------------------------------------
+    "service-cle-voiture": ("images/service_cles.jpg", 1344, 756),
+    "reproduction-cles-auto": ("images/service_cles.jpg", 1344, 756),
+    "perte-totale-cles-lyon": ("images/service_cles.jpg", 1344, 756),
+    "ouverture-vehicule-sans-cle": ("images/service_cles.jpg", 1344, 756),
+    # --- Pôle électronique & calculateurs ---------------------------------
+    "service-ecu-clonage": ("images/service_electronique.jpg", 1344, 756),
+    "service-virginisation-calculateur": ("images/service_electronique.jpg", 1344, 756),
+    "service-reset-airbag-crash": ("images/service_electronique.jpg", 1344, 756),
+    "service-modules-electroniques": ("images/service_electronique.jpg", 1344, 756),
+    "service-suppression-options": ("images/service_electronique.jpg", 1344, 756),
+    "service-adblue": ("images/service_electronique.jpg", 1344, 756),
+    "programmation-electronique-ecu": ("images/service_electronique.jpg", 1344, 756),
+}
+
+# Repli : photo générique du garage (diagnostic, ABS, reprog, zone, accueil…).
+DEFAULT_HERO_IMAGE = ("images/seo-reparation-voiture-lyon_1.jpg", 1264, 848)
+
+# ---------------------------------------------------------------------------
 # Catalogue des services (feuilles) — chacun dispose d'une page dédiée SEO
 # ---------------------------------------------------------------------------
 
@@ -368,9 +400,6 @@ SERVICES = [
         ],
         "wa_text": "Bonjour%2C%20m%C3%A9canique%20et%20entretien%20Lyon",
         "img_alt": "Mécanique auto Lyon — vidange, révision, disques et plaquettes, suspension et pneus en garage",
-        "hero_image": "images/carrosserie/img_1.jpeg",
-        "hero_img_w": "1536",
-        "hero_img_h": "2048",
         "related_links": [
             ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
             ("service-carrosserie-devis-photo.html", "Carrosserie &amp; peinture en cabine à Lyon"),
@@ -445,10 +474,7 @@ SERVICES = [
             ("Comment obtenir un devis carrosserie rapide ?", "Envoyez vos photos sur WhatsApp au 06 03 43 99 54 (le lien ouvre la conversation, vous joignez les images vous-même) ou utilisez le formulaire en ligne. Prévoyez une vue d'ensemble et un gros plan du dégât — estimation sous 24 h en général, puis prise en charge en atelier, sans déplacement."),
         ],
         "wa_text": "Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20%C3%A0%20Lyon.%20Voici%20les%20photos%20de%20mon%20v%C3%A9hicule%20%3A",
-        "hero_image": "images/carrosserie/bmw_rest_Img_1.jpeg",
-        "hero_img_w": "1536",
-        "hero_img_h": "2048",
-        "img_alt": "Carrosserie et cabine de peinture à Lyon — peinture complète voiture, réparation portière et pare-chocs, devis photo WhatsApp",
+        "img_alt": "Cabine de peinture automobile à Lyon — carrosserie et peinture complète, pare-chocs en cours de raccord, devis photo WhatsApp",
         "hero_cta_label": "Envoyer vos photos",
         "hero_cta_href": "https://wa.me/33603439954?text=Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20%C3%A0%20Lyon.%20Voici%20les%20photos%20de%20mon%20v%C3%A9hicule%20%3A",
         "hero_cta_whatsapp": True,
@@ -824,7 +850,7 @@ SERVICES = [
             ("Proposez-vous une suppression AdBlue définitive sur Lyon et le 69 ?", "Oui : reprogrammation définitive via FoxFlash, intervention métropole lyonnaise. Devis après diagnostic."),
         ],
         "wa_text": "Bonjour%2C%20probl%C3%A8me%20AdBlue%20Lyon",
-        "img_alt": "Problème AdBlue Lyon — diagnostic SCR Rhône 69",
+        "img_alt": "Diagnostic AdBlue à Lyon — calculateur SCR et électronique moteur sur l'établi, Rhône 69",
     },
     {
         "file": "service-cle-voiture.html",
@@ -1421,7 +1447,7 @@ KEY_SERVICES = [
             ("Que faire si ma télécommande de clé ne répond plus ?", "Contrôlez d'abord la pile et essayez la seconde clé. Si le verrouillage reste impossible, l'ouverture du véhicule puis la réparation de la télécommande (ou une clé de rechange) se font au garage — Lyon et sa métropole (69)."),
         ],
         "wa_text": "Bonjour%2C%20ouverture%20de%20v%C3%A9hicule%20sans%20cl%C3%A9%20Lyon",
-        "img_alt": "Ouverture de véhicule sans clé à Lyon — dépannage d'urgence non destructif Rhône 69",
+        "img_alt": "Ouverture de véhicule sans clé à Lyon — clé auto et valise de programmation sur l'établi, dépannage non destructif Rhône 69",
         "related_links": [
             ("services/perte-totale-cles-lyon/", "Perte totale de clés — création au garage"),
             ("services/reproduction-cles-auto/", "Reproduction de clés &amp; télécommandes"),
@@ -2192,9 +2218,10 @@ def build_page(s):
         f'\n          <p class="mt-4 max-w-xl text-sm leading-relaxed text-emerald-300/85">{s["hero_cta_note"]}</p>'
         if s.get("hero_cta_note") else ""
     )
-    hero_img = s.get("hero_image", f"{P}images/seo-reparation-voiture-lyon_1.jpg")
-    hero_img_w = s.get("hero_img_w", "1264")
-    hero_img_h = s.get("hero_img_h", "848")
+    hero_file, hero_w, hero_h = HERO_IMAGES.get(s["slug"], DEFAULT_HERO_IMAGE)
+    hero_img = f"{P}{hero_file}"
+    hero_img_w = str(hero_w)
+    hero_img_h = str(hero_h)
 
     head = render_head({
         "prefix": P,
@@ -2569,7 +2596,6 @@ def build_services_hub():
         ("/services/reproduction-cles-auto/", "key", "Reproduction de clés &amp; télécommandes", "Doubles de clés, télécommandes, réfection de cartes et boîtiers — décodage, transpondeur et programmation au garage."),
         ("/services/perte-totale-cles-lyon/", "key-round", "Perte totale de clés", "Création de clé au garage quand plus aucun exemplaire n'existe — immobiliseur reprogrammé, véhicule redémarrable."),
         ("/services/ouverture-vehicule-sans-cle/", "unlock", "Ouverture de véhicule sans clé", "Dépannage d'urgence, ouverture non destructive — carrosserie, joint et serrure préservés."),
-        ("/services/programmation-electronique-ecu/", "circuit-board", "Programmation électronique ECU", "Clonage de calculateurs, réinitialisation de boîtiers (BSI, compteur) et réparation électronique sur table."),
     ]
     cards = [HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href) for href, icon, title, desc in hub_items]
 
@@ -2580,6 +2606,7 @@ def build_services_hub():
         ("/service-modules-electroniques.html", "microchip", "Modules électroniques", "Compteurs, FRM BMW et EZS Mercedes — réparation et clonage sur table."),
         ("/service-suppression-options.html", "sliders-horizontal", "Suppression d'options", "Limiteur, start/stop, feux de jour, menu — codage BSI / ECU."),
         ("/service-adblue.html", "droplet", "Suppression AdBlue", "Défaut SCR et dosage — diagnostic et solution."),
+        ("/services/programmation-electronique-ecu/", "circuit-board", "Programmation électronique ECU", "Clonage de calculateurs, réinitialisation de boîtiers (BSI, compteur) et réparation sur table — sur place ou par colis."),
     ]
     electronics = [HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href) for href, icon, title, desc in electronics_items]
 
@@ -2594,7 +2621,7 @@ def build_services_hub():
 
     import json
     faqs = [
-        ("Quels services pour les clés de voiture proposez-vous à Lyon ?", "Quatre prestations complémentaires : reproduction de clés et de télécommandes (doubles, réfection de cartes), création de clé au garage en cas de perte totale, ouverture de véhicule sans clé non destructive, et programmation électronique ECU (clonage, réinitialisation de boîtiers, réparation sur table)."),
+        ("Quels services pour les clés de voiture proposez-vous à Lyon ?", "Trois prestations clés : reproduction de clés et de télécommandes (doubles, réfection de cartes), création de clé au garage en cas de perte totale et ouverture de véhicule sans clé non destructive. Le pôle Électronique & calculateurs complète l'offre avec sept prestations : clonage ECU/TCU, virginisation, reset Crash Data, réparation de modules, suppression d'options, AdBlue et programmation électronique ECU."),
         ("Pouvez-vous intervenir quand toutes les clés sont perdues ?", "Oui : lecture ou reprogrammation de l'immobiliseur, décodage mécanique et création d'une clé neuve au garage — Lyon et sa métropole (69), devis avant intervention."),
         ("L'ouverture de véhicule sans clé abîme-t-elle la voiture ?", "Non : l'ouverture non destructive préserve la carrosserie, le joint et la serrure, sans percement ni déformation. Le verrouillage est recontrôlé avec vous avant le départ."),
         ("Clonage ECU et programmation électronique, c'est la même chose ?", "Le clonage copie les données d'un calculateur vers un autre ; la réinitialisation remet un boîtier codé à un état recodable ; la réparation sur table traite la panne matérielle. La bonne approche est choisie après diagnostic."),
@@ -2609,7 +2636,7 @@ def build_services_hub():
         {"@type": ["WebPage", "CollectionPage"], "@id": f"{SITE}/services/#webpage",
          "url": f"{SITE}/services/", "name": "Services clés auto & électronique — Mecanoo Lyon",
          "inLanguage": "fr-FR", "isPartOf": {"@id": f"{SITE}/#website"},
-         "description": "Reproduction de clés, perte totale de clés, ouverture de véhicule sans clé et programmation électronique ECU à Lyon et sa métropole (69)."},
+         "description": "Reproduction de clés, perte totale de clés et ouverture de véhicule sans clé, plus le pôle électronique & calculateurs (clonage, virginisation, reset, modules) à Lyon et sa métropole (69)."},
         {"@type": "FAQPage", "mainEntity": faq_entities},
     ]}, ensure_ascii=False)
 
@@ -2648,7 +2675,7 @@ def build_services_hub():
         <div class="lg:col-span-3">
           <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#key-round"></use></svg>&nbsp;services clés auto &amp; électronique — Lyon 69 / métropole</p>
           <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Services clés auto &amp; électronique à Lyon</h1>
-          <p class="text-lg text-zinc-400">Quatre prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé au garage</strong> en cas de perte totale, <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> et <strong class="font-semibold text-zinc-200">programmation électronique ECU</strong> — accueil au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>. Le pôle <strong class="font-semibold text-zinc-200">Électronique &amp; calculateurs</strong> complète ces prestations&nbsp;: clonage ECU/TCU, virginisation, reset Crash Data et réparation de modules.</p>
+          <p class="text-lg text-zinc-400">Trois prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé au garage</strong> en cas de perte totale et <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> — accueil au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>. Le pôle <strong class="font-semibold text-zinc-200">Électronique &amp; calculateurs</strong> regroupe sept prestations&nbsp;: clonage ECU/TCU, virginisation, reset Crash Data, réparation de modules, suppression d'options, AdBlue et programmation électronique ECU — sur place ou par colis sécurisé.</p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
             <a href="{wa}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -2658,7 +2685,7 @@ def build_services_hub():
         <div class="mt-10 lg:col-span-2 lg:mt-0">
           <figure class="overflow-hidden rounded-2xl border border-white/10">
             <div class="aspect-[4/5] max-h-[520px] bg-zinc-900/80 sm:aspect-video sm:max-h-none">
-              <img src="{P}images/seo-reparation-voiture-lyon_1.jpg" alt="Services clés auto et électronique à Lyon — reproduction de clés, ouverture de véhicule, programmation ECU Rhône 69" width="1264" height="848" loading="eager" decoding="async" class="size-full object-cover object-center" />
+              <img src="{P}images/service_cles.jpg" alt="Reproduction de clés auto et programmation au garage à Lyon — télécommandes et valise sur l'établi, Rhône 69" width="1344" height="756" loading="eager" decoding="async" class="size-full object-cover object-center" />
             </div>
           </figure>
         </div>
@@ -2666,9 +2693,9 @@ def build_services_hub():
     </section>
     <section class="border-y border-white/5 bg-zinc-950 py-14 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Nos 4 services clés auto</h2>
+        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Nos 3 services clés auto</h2>
         <p class="mt-4 max-w-2xl text-zinc-400">Chaque prestation dispose de sa page dédiée — cliquez pour le détail, les prix se confirment après marque et modèle.</p>
-        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {chr(10).join(cards)}
         </div>
       </div>
@@ -2676,7 +2703,7 @@ def build_services_hub():
     <section class="border-y border-white/5 bg-zinc-950 py-14 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Électronique &amp; calculateurs</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Le pôle électronique automobile de Mecanoo&nbsp;: six prestations dédiées, chacune avec sa page — sur place à Lyon et dans le Rhône (69) ou par envoi du boîtier en colis sécurisé partout en France.</p>
+        <p class="mt-4 max-w-2xl text-zinc-400">Le pôle électronique automobile de Mecanoo&nbsp;: sept prestations dédiées, chacune avec sa page — sur place à Lyon et dans le Rhône (69) ou par envoi du boîtier en colis sécurisé partout en France.</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {chr(10).join(electronics)}
         </div>

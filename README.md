@@ -62,7 +62,12 @@ mecanolyon/
 │   └── navbar.html               # ⚠️ Source unique de la nav — éditez ICI
 │
 ├── images/                       # Images référencées par les balises <img> / og:image
-│   └── seo-reparation-voiture-lyon_1.jpg
+│   ├── seo-reparation-voiture-lyon_1.jpg   # générique (diagnostic / zone / accueil)
+│   ├── service_mecanique.jpg               # pôle mécanique   (1344×756)
+│   ├── service_carrosserie.jpg             # pôle carrosserie (cabine de peinture)
+│   ├── service_cles.jpg                    # pôle clés auto
+│   ├── service_electronique.jpg            # pôle électronique & calculateurs
+│   └── carrosserie/                        # galerie de réalisations + vidéo
 ├── assets/                       # Scripts et assets partagés
 │   ├── canonical-host.js         # Redirige www → domaine canonique
 │   ├── nav.js                    # Dropdown « Nos services » + menu mobile
@@ -116,6 +121,12 @@ python3 generate-services.py
 - Modifiez les données / textes dans la table `SERVICES` (pages `service-*.html`),
   `KEY_SERVICES` (4 pages `services/<slug>/`) et `HUB` (hub `services/index.html`).
 - Le script est **idempotent** : relancer ne change rien si les données n'ont pas bougé.
+- **Visuels de héros** : le dictionnaire `HERO_IMAGES` (`slug → (fichier,
+  largeur, hauteur)`) associe chaque page à l'image de **sa** famille
+  (mécanique / carrosserie / clés / électronique) ; `DEFAULT_HERO_IMAGE` est le
+  repli générique. Source unique → plus la même photo répétée sur tout le site.
+  Les fichiers sont en `.jpg` **ASCII** : nginx n'expose pas l'extension
+  `.jfif` et l'en-tête `X-Content-Type-Options: nosniff` en bloque l'affichage.
 - **Routage** : les pages `services/<slug>/index.html` permettent des URL propres
   (`https://mecanolyon.fr/services/…`) compatibles GitHub Pages **et** nginx
   (`try_files $uri $uri/ $uri.html`). Les liens internes de ces pages sont
@@ -196,18 +207,28 @@ la génération dans **toutes** les pages :
   Diagnostic auto, Reprogrammation &amp; Antipollution — plus un lien de pied
   « Voir toutes les prestations » (`{services_href}`). Aucun badge « Nouveau ».
 - Le déroulant **« Clés auto »** (`#nav-keys`, anciennement « Clés &amp;
-  électronique ») liste **4 prestations** vers les URL propres de `services/` :
+  électronique ») liste **3 prestations** vers les URL propres de `services/` :
   Reproduction de clés auto, Perte totale de clés, Ouverture de véhicule
-  *(badge « Urgence »)*, Programmation électronique ECU — plus un lien de pied
-  « Les 4 services clés auto » (`{keys_hub_href}` → `services/`).
+  *(badge « Urgence »)* — plus un lien de pied « Les 3 services clés auto »
+  (`{keys_hub_href}` → `services/`). **Programmation électronique ECU a été
+  déplacée dans le pôle Électronique** pour séparer nettement clés et
+  calculateurs.
 - Le déroulant **« Électronique &amp; calculateurs »** (`#nav-ecu`, classe
-  `{ecu_class}`) regroupe **6 prestations** sans duplication : Clonage
+  `{ecu_class}`) regroupe **7 prestations** sans duplication : Clonage
   calculateur moteur &amp; boîte (Plug &amp; Play), Virginisation BSI / UCH /
   BCM / ECU, Reset Crash Data après choc, Réparation de modules électroniques
   (compteurs, FRM BMW, EZS Mercedes), Suppression d'options, Suppression
-  AdBlue — plus un lien de pied « Toutes nos prestations »
-  (`{services_href}`). Le même contenu est décliné dans l'accordéon mobile
-  (`#m-ecu-item`, classe `{mobile_ecu_class}`).
+  AdBlue, Programmation électronique ECU — plus un lien de pied « Toutes nos
+  prestations » (`{services_href}`). Le même contenu est décliné dans
+  l'accordéon mobile (`#m-ecu-item`, classe `{mobile_ecu_class}`).
+- **Lisibilité** : chaque panneau porte son propre surtitre (miroir du libellé
+  du bouton : `Nos services` / `Clés auto` / `Électronique &amp; calculateurs`)
+  suivi du compteur, puis une note de prise en charge (`En garage à Lyon ·
+  diagnostic avec déplacement`, `Accueil au garage à Lyon (69)`, `Sur place à
+  Lyon ou colis sécurisé en France`) présente en desktop **et** en mobile.
+  Les sous-titres sont raccourcis à ≤ 33 caractères et les panneaux sont en
+  `whitespace-normal` (plus aucun `truncate`) : **zéro libellé ni description
+  coupé** à1024 px comme en mobile.
 - Le comportement (survol/clic/`Échap`/clic extérieur, accordéon mobile,
   icône burger `menu` ⇄ `x`) est porté par **`assets/nav.js`**, chargé en fin
   de partial (`defer`). `nav.js` supporte **N déroulants / N accordéons** via
