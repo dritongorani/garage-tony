@@ -54,7 +54,7 @@ mecanolyon/
 │   ├── ouverture-vehicule-sans-cle/index.html
 │   └── programmation-electronique-ecu/index.html
 │
-├── sitemap.xml                   # Sitemap (23 URL indexables)
+├── sitemap.xml                   # Sitemap (26 URL indexables)
 ├── robots.txt                    # + directive Sitemap
 ├── CNAME                         # Domaine personnalisé GitHub Pages
 │
@@ -180,7 +180,8 @@ la génération dans **toutes** les pages :
 - Le partial utilise des tokens `str.format` : **aucune accolade littérale**
   (`{` `}`) autorisée hors tokens (`{diag_class}`, `{abs_class}`, `{zone_class}`,
   `{mobile_*}`, `{home_href}`, `{services_href}`, `{faq_href}`, `{contact_href}`,
-  `{prefix}`, `{keys_class}`, `{mobile_keys_class}`, `{keys_hub_href}`).
+  `{prefix}`, `{keys_class}`, `{mobile_keys_class}`, `{keys_hub_href}`,
+  `{ecu_class}`, `{mobile_ecu_class}`).
   `{prefix}` est `""` à la racine et `"/"` pour les pages sous `services/`.
   Un token manquant → le générateur s'arrête sur `KeyError`.
 - Si les marqueurs `nav:begin` / `nav:end` sont supprimés d'une page, le
@@ -188,18 +189,25 @@ la génération dans **toutes** les pages :
 
 **Structure actuelle du menu** (Mobile-First, `lg:` pour le desktop) :
 
-- Liens de premier niveau : `Accueil` · `Nos services` ▾ · `Clés &amp; électronique` ▾ ·
-  `Actualités` · `Contact`.
-- Le déroulant « Nos services » liste **exactement 7 prestations** : Clé de
+- Liens de premier niveau : `Accueil` · `Nos services` ▾ · `Clés auto` ▾ ·
+  `Électronique &amp; calculateurs` ▾ · `Actualités` · `Contact`.
+- Le déroulant « Nos services » liste **exactement 5 prestations** : Clé de
   voiture, Mécanique &amp; Entretien, Carrosserie &amp; Devis Photo,
-  Diagnostic auto, Suppression d'options, Suppression AdBlue, Clonage
-  Calculateur Moteur — plus un lien de pied « Voir toutes les prestations »
-  (`{services_href}`). Aucun badge « Nouveau ».
-- Le déroulant **« Clés &amp; électronique »** (`#nav-keys`) liste **4 prestations**
-  vers les URL propres de `services/` : Reproduction de clés auto, Perte totale
-  de clés, Ouverture de véhicule *(badge « Urgence »)*, Programmation
-  électronique ECU — plus un lien de pied « Les 4 services clés auto »
-  (`{keys_hub_href}` → `services/`).
+  Diagnostic auto, Reprogrammation &amp; Antipollution — plus un lien de pied
+  « Voir toutes les prestations » (`{services_href}`). Aucun badge « Nouveau ».
+- Le déroulant **« Clés auto »** (`#nav-keys`, anciennement « Clés &amp;
+  électronique ») liste **4 prestations** vers les URL propres de `services/` :
+  Reproduction de clés auto, Perte totale de clés, Ouverture de véhicule
+  *(badge « Urgence »)*, Programmation électronique ECU — plus un lien de pied
+  « Les 4 services clés auto » (`{keys_hub_href}` → `services/`).
+- Le déroulant **« Électronique &amp; calculateurs »** (`#nav-ecu`, classe
+  `{ecu_class}`) regroupe **6 prestations** sans duplication : Clonage
+  calculateur moteur &amp; boîte (Plug &amp; Play), Virginisation BSI / UCH /
+  BCM / ECU, Reset Crash Data après choc, Réparation de modules électroniques
+  (compteurs, FRM BMW, EZS Mercedes), Suppression d'options, Suppression
+  AdBlue — plus un lien de pied « Toutes nos prestations »
+  (`{services_href}`). Le même contenu est décliné dans l'accordéon mobile
+  (`#m-ecu-item`, classe `{mobile_ecu_class}`).
 - Le comportement (survol/clic/`Échap`/clic extérieur, accordéon mobile,
   icône burger `menu` ⇄ `x`) est porté par **`assets/nav.js`**, chargé en fin
   de partial (`defer`). `nav.js` supporte **N déroulants / N accordéons** via
@@ -244,7 +252,7 @@ python3 generate-services.py          # 1. Régénérer (idempotent)
 Vérifications à passer avant commit :
 
 - [ ] **Liens internes** — aucun lien mort, ancres `#...` résolues
-- [ ] **JSON-LD** — parsé sur les 23 pages qui en déclarent (`@graph` : LocalBusiness, Breadcrumb, Service/WebPage, FAQPage — `thank-you.html` est `noindex`)
+- [ ] **JSON-LD** — parsé sur les 25 pages qui en déclarent (`@graph` : LocalBusiness, Breadcrumb, Service/WebPage, FAQPage — `thank-you.html` est `noindex`)
 - [ ] **1 seul `<h1>`** par page
 - [ ] **Méta** — title 30–60 car., description 120–160 car.
 - [ ] **`sitemap.xml`** — XML valide, toutes les URL existent, couvre les pages indexables

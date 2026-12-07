@@ -105,13 +105,13 @@ def nav_tokens(active=None, on_home=False, prefix=""):
     return {
         "diag_class": cls("diagnostic"),
         "abs_class": cls("abs"),
-        "ecu_class": cls("ecu"),
+        "ecu_class": ACTIVE_CLASS if active == "ecu" else "font-medium text-zinc-300",
         "reprog_class": cls("reprog"),
         "anti_class": cls("antipollution"),
         "zone_class": cls("zone"),
         "mobile_diag_class": mcls("diagnostic"),
         "mobile_abs_class": mcls("abs"),
-        "mobile_ecu_class": mcls("ecu"),
+        "mobile_ecu_class": MOBILE_ACTIVE_CLASS if active == "ecu" else "text-zinc-300",
         "mobile_reprog_class": mcls("reprog"),
         "mobile_anti_class": mcls("antipollution"),
         "mobile_zone_class": mcls("zone"),
@@ -444,13 +444,15 @@ SERVICES = [
             ("Réparez-vous portières, ailes et pare-chocs ?", "Oui : remplacement et réparation des portières, ailes, capots, pare-chocs avant et arrière, bas de caisse, ainsi que tôlerie, redressage et débosselage des rayures profondes et impacts — exclusivement en garage à Lyon."),
             ("Comment obtenir un devis carrosserie rapide ?", "Envoyez vos photos sur WhatsApp au 06 03 43 99 54 (le lien ouvre la conversation, vous joignez les images vous-même) ou utilisez le formulaire en ligne. Prévoyez une vue d'ensemble et un gros plan du dégât — estimation sous 24 h en général, puis prise en charge en atelier, sans déplacement."),
         ],
-        "wa_text": "Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20par%20photo%20Lyon.%20Je%20joints%20les%20photos%20dans%20cette%20conversation.%20V%C3%A9hicule%20%3A%20marque%2C%20mod%C3%A8le%2C%20ann%C3%A9e%20et%20commune.",
+        "wa_text": "Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20%C3%A0%20Lyon.%20Voici%20les%20photos%20de%20mon%20v%C3%A9hicule%20%3A",
         "hero_image": "images/carrosserie/bmw_rest_Img_1.jpeg",
         "hero_img_w": "1536",
         "hero_img_h": "2048",
         "img_alt": "Carrosserie et cabine de peinture à Lyon — peinture complète voiture, réparation portière et pare-chocs, devis photo WhatsApp",
-        "hero_cta_label": "Demander un devis",
-        "hero_cta_href": "#devis",
+        "hero_cta_label": "Envoyer vos photos",
+        "hero_cta_href": "https://wa.me/33603439954?text=Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20%C3%A0%20Lyon.%20Voici%20les%20photos%20de%20mon%20v%C3%A9hicule%20%3A",
+        "hero_cta_whatsapp": True,
+        "hero_cta_note": "Cliquez pour ouvrir WhatsApp et joindre 2 à 3 photos des dégâts — réponse rapide.",
         "contact_form": True,
         "gallery": True,
         "related_links": [
@@ -494,13 +496,15 @@ SERVICES = [
         "badge": "clonage ECU Lyon — calculateur ECU/BSI 69",
         "icon": "cpu",
         "h1": "Clonage ECU &amp; programmation calculateurs ECU/BSI à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Clonage ECU Lyon</strong>, calculateur HS, ECU noyé ou véhicule ne démarre plus&nbsp;? Copie intégrale du firmware sur un calculateur neuf ou d'occasion avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — codage VIN et synchronisation immobiliseur sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Clonage ECU Lyon</strong>, calculateur HS, ECU noyé ou véhicule ne démarre plus&nbsp;? Copie intégrale du firmware sur un calculateur neuf ou d'occasion avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — codage VIN et synchronisation immobiliseur sur place à Lyon et dans le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> ou par envoi du boîtier en colis sécurisé partout en France.",
         "title": "Clonage ECU Lyon — Programmation ECU/BSI | Mecanoo",
-        "description": "Clonage ECU/BSI à Lyon : copie du firmware, codage VIN, synchronisation immo. Calculateur HS ou noyé — Lyon et sa métropole (69), outils FoxFlash.",
+        "description": "Clonage ECU/BSI à Lyon : copie du firmware, codage VIN, synchronisation immo — sur place ou par colis sécurisé, outils FoxFlash.",
         "keywords": "clonage ECU Lyon, programmation calculateur ECU BSI Lyon, copie calculateur Lyon, ECU cloning 69, reprogrammation calculateur Rhône",
         "og_title": "Clonage ECU &amp; programmation ECU/BSI Lyon | Mecanoo",
-        "og_description": "Copie calculateur moteur, clonage ECU/BSI et codage VIN sur Lyon et le Rhône (69).",
+        "og_description": "Copie calculateur moteur, clonage ECU/BSI et codage VIN sur Lyon et le Rhône (69) ou par colis sécurisé.",
         "service_name": "Clonage ECU Lyon",
+        "service_type": "Clonage de calculateurs ECU/BSI, codage VIN et synchronisation immobiliseur",
+        "step3": "Codage VIN et synchronisation immobiliseur si nécessaire, puis contrôle et essai avant restitution.",
         "problem_title": "Quand faut-il cloner un calculateur ?",
         "problem_intro": "ECU endommagé par l'eau, surtension, panne électronique ou remplacement nécessaire sans reprogrammation concession — le clonage évite le codage onéreux en concession.",
         "problems": [
@@ -515,21 +519,48 @@ SERVICES = [
             "Lecture complète ECU d'origine (Flash, EEPROM, OTP)",
             "Transfert sur calculateur neuf ou d'occasion compatible",
             "Codage VIN, immo, kilométrage selon besoin",
-            "Peugeot, Citroën, Renault, VW, BMW, Mercedes… Lyon, 69 et Lyon 69",
+            "Sur place à Lyon / Rhône ou envoi du boîtier en colis sécurisé (France)",
         ],
         "faq_intro": "« clonage ECU Lyon », « programmation calculateur ECU BSI Lyon », « ECU cloning 69 »",
         "faqs": [
             ("Qu'est-ce que le clonage ECU et dans quels cas l'utiliser à Lyon ?", "Copie intégrale du firmware d'un calculateur HS vers un ECU de remplacement. Indispensable si l'ECU d'origine est irréparable ou lors d'un remplacement par un calculateur d'occasion."),
             ("Peut-on cloner un calculateur Peugeot ou Citroën sans aller en concession ?", "Oui, avec outils FoxFlash sur Lyon et sa métropole (69) — lecture, copie et codage au garage selon modèle."),
+            ("Puis-je envoyer le calculateur par colis ?", "Oui : intervention sur place à Lyon et dans le Rhône (69), ou envoi du boîtier en colis sécurisé partout en France — il vous est renvoyé une fois le clonage terminé."),
             ("Combien de temps dure un clonage ECU chez Mecanoo ?", "Selon marque et accès calculateur : généralement quelques heures. Devis après marque, modèle et motorisation."),
         ],
         "wa_text": "Bonjour%2C%20clonage%20ECU%20Lyon",
-        "img_alt": "Clonage ECU Lyon — programmation calculateur ECU/BSI Rhône 69",
+        "img_alt": "Clonage ECU Lyon — programmation calculateur ECU/BSI Rhône 69, sur place ou par colis",
         "related_links": [
             ("service-cle-voiture.html", "Clé de voiture — duplication &amp; programmation"),
             ("service-suppression-options.html", "Suppression d'options — codage BSI / ECU"),
+            ("service-virginisation-calculateur.html", "Virginisation BSI / UCH / BCM / ECU"),
+            ("service-modules-electroniques.html", "Réparation de modules électroniques"),
+            ("service-reset-airbag-crash.html", "Reset Crash Data après choc"),
             ("services/programmation-electronique-ecu/", "Programmation électronique ECU — clonage &amp; réparation"),
         ],
+        "cards_modern": True,
+        "sticky_cta": True,
+        "reassurance": [
+            ("cpu", "Clonage &amp; réinitialisation", "ECU, BSI, compteur et module immobiliseur."),
+            ("box", "Colis sécurisé", "Envoi du boîtier partout en France, ou passage au garage à Lyon."),
+            ("file-text", "Devis gratuit", "Tarif annoncé avant toute lecture ou écriture."),
+            ("map-pin", "Accueil au garage", "Lyon et sa métropole (69) — rendez-vous au garage à Lyon."),
+        ],
+        "process_kicker": "Notre méthode",
+        "process_title": "Cloner un calculateur en 4 étapes",
+        "process_intro": "Aucun calculateur n'est écrit sans lecture préalable&nbsp;: la sauvegarde des données d'origine précède toujours la modification.",
+        "process": [
+            ("Diagnostic &amp; identification", "scan-line", "Connexion au véhicule ou réception du boîtier&nbsp;: le type de calculateur et la faisabilité sont établis avant toute écriture."),
+            ("Lecture &amp; sauvegarde", "shield-check", "Extraction complète du firmware (Flash, EEPROM) et sauvegarde des données d'origine — la base d'un retour en arrière."),
+            ("Clonage", "cpu", "Copie du firmware vers le calculateur neuf ou d'occasion compatible, synchronisation immo et codage VIN si nécessaire."),
+            ("Contrôle &amp; restitution", "activity", "Essai complet sur véhicule puis restitution — sur place à Lyon ou renvoi en colis sécurisé."),
+        ],
+        "cta": {
+            "kicker": "Calculateur en panne&nbsp;? Appelez maintenant",
+            "title": "Un calculateur se diagnostique avant de s'écrire — un appel suffit pour cadrer la réparation.",
+            "text": "Marque, modèle et symptôme (ne démarre plus, boîtier remplacé, voyant)&nbsp;: nous donnons une première orientation, puis passage au <strong class=\"font-semibold text-zinc-200\">garage à Lyon</strong> ou envoi du boîtier en colis sécurisé — <strong class=\"font-semibold text-zinc-200\">devis express avant toute écriture</strong>.",
+            "points": ["Devis gratuit", "FoxFlash", "Colis sécurisé", "Lyon &amp; Rhône"],
+        },
     },
     {
         "file": "service-immo-off.html",
@@ -943,6 +974,231 @@ SERVICES = [
             "title": "Dites-nous quelle option bloquée — nous confirmons sa désactivation en quelques minutes.",
             "text": "Marque, modèle, année et option concernée (limiteur, start/stop, feux, menu)&nbsp;: nous vérifions la faisabilité puis fixons un créneau — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute intervention</strong>.",
             "points": ["Devis gratuit", "Configuration sauvegardée", "Rapidité d'intervention", "Au garage Lyon &amp; 69"],
+        },
+    },
+    {
+        "file": "service-reset-airbag-crash.html",
+        "slug": "service-reset-airbag-crash",
+        "active": "ecu",
+        "parent_label": None,
+        "parent_url": None,
+        "hub_url": "service-ecu-clonage.html",
+        "hub_label": "Électronique &amp; calculateurs",
+        "breadcrumb": "Reset calculateur après choc — Lyon",
+        "badge": "reset crash data Lyon — calculateur après choc 69",
+        "icon": "shield-alert",
+        "h1": "Reset calculateur Airbag après choc (Crash Data) à Lyon",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Reset crash data Lyon</strong>&nbsp;: après un choc, le calculateur mémorise les <strong class=\"font-semibold text-zinc-200\">données de collision (Crash Data)</strong> qui le verrouillent. Effacement et remise à zéro du calculateur <strong class=\"font-semibold text-zinc-200\">airbag après déclenchement</strong> — sur place à Lyon et dans le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> ou par envoi du boîtier en colis sécurisé partout en France.",
+        "title": "Reset airbag crash data Lyon — calculateur | Mecanoo",
+        "description": "Reset crash data à Lyon : effacement des données de collision sur calculateur airbag après choc — sur place à Lyon ou par colis sécurisé partout en France.",
+        "keywords": "reset crash data Lyon, effacement données collision calculateur 69, remise à zéro airbag après choc Lyon, réinitialisation calculateur choc Rhône",
+        "og_title": "Reset crash data airbag après choc — Lyon | Mecanoo",
+        "og_description": "Effacement des Crash Data sur calculateur airbag après un choc — sur place à Lyon ou par colis sécurisé en France.",
+        "service_name": "Reset calculateur airbag après choc Lyon",
+        "service_type": "Effacement des données de collision (Crash Data) sur calculateur après déclenchement",
+        "step3": "Relecture du calculateur : plus aucun code de collision en mémoire, voyants éteints avant restitution.",
+        "problem_title": "Après un choc, que mémorise le calculateur ?",
+        "problem_intro": "Déclenchement des airbags ou simple collision : le calculateur enregistre des données de collision qui restent en mémoire même après réparation de la carrosserie. Tant qu'elles ne sont pas effacées, les voyants restent allumés et le véhicule est difficilement revendable.",
+        "problems": [
+            ("Voyants allumés après le choc", "Témoin airbag, pré-tensionneurs et contacteurs de ceinture passent en défaut après déclenchement.", "alert-triangle"),
+            ("Calculateur verrouillé", "Les Crash Data restent gravées : le calculateur refuse une remise en service normale.", "lock"),
+            ("Révision technique bloquée", "Un calculateur en défaut fait échouer le contrôle technique et pénalise la revente.", "euro"),
+            ("Remplacement inutile", "Acheter un calculateur neuf alors que l'effacement des données de collision suffit souvent.", "shield-alert"),
+        ],
+        "solution_title": "Effacement des Crash Data sur calculateur",
+        "solution_intro": "Connexion au calculateur, lecture des données de collision, effacement des codes de choc et remise à zéro des paramètres — puis relecture complète pour confirmer qu'aucune trace de collision ne subsiste.",
+        "solution_points": [
+            "Lecture et effacement des Crash Data (données de choc)",
+            "Remise à zéro des voyants airbag et pré-tensionneurs",
+            "Contrôle des connecteurs et capteurs avant restitution",
+            "Sur place à Lyon / Rhône ou envoi du boîtier en colis sécurisé (France)",
+        ],
+        "faq_intro": "« reset crash data Lyon », « effacement données collision calculateur 69 », « remise à zéro airbag après choc Lyon »",
+        "faqs": [
+            ("Qu'est-ce que le crash data dans un calculateur ?", "Ce sont les données de collision enregistrées par le calculateur lors d'un choc : intensité, déclenchement des éléments pyrotechniques, défauts associés. Elles restent gravées même après réparation de la carrosserie."),
+            ("Peut-on réinitialiser un calculateur airbag après déclenchement ?", "Oui : les données de collision sont effacées et le calculateur est remis à zéro, ce qui éteint les voyants et permet une remise en service — après vérification des connecteurs et des capteurs."),
+            ("Puis-je envoyer le calculateur par colis ?", "Oui : intervention sur place à Lyon et dans le Rhône (69), ou envoi du boîtier en colis sécurisé partout en France — le calculateur vous est renvoyé une fois les Crash Data effacés."),
+            ("Le voyant airbag s'allume après un choc, que faire ?", "Ne pas effacer le code à l'aveugle : un diagnostic confirme la présence de données de collision. Nous vous indiquons ensuite le passage au garage à Lyon ou l'envoi du boîtier."),
+        ],
+        "wa_text": "Bonjour%2C%20reset%20crash%20data%20calculateur%20Lyon",
+        "img_alt": "Reset crash data à Lyon — effacement des données de collision sur calculateur airbag après choc, Rhône 69",
+        "related_links": [
+            ("service-ecu-clonage.html", "Clonage ECU &amp; programmation calculateurs"),
+            ("service-virginisation-calculateur.html", "Virginisation BSI / UCH / BCM / ECU"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+        ],
+        "cards_modern": True,
+        "sticky_cta": True,
+        "reassurance": [
+            ("shield-check", "Crash Data effacés", "Aucune trace de collision ne subsiste en mémoire après intervention."),
+            ("timer", "Réponse sous 24 h", "Devis après marque, modèle et photo ou numéro du calculateur."),
+            ("box", "Colis sécurisé", "Envoi du boîtier partout en France, ou passage au garage à Lyon."),
+            ("map-pin", "Garage à Lyon", "Accueil sur place à Lyon et dans le Rhône — déplacement possible pour le diagnostic."),
+        ],
+        "process_kicker": "De la lecture à la restitution",
+        "process_title": "Le reset Crash Data en 4 étapes",
+        "process_intro": "Le calculateur n'est jamais modifié sans lecture préalable : chaque étape est validée avant de passer à la suivante, sur place ou à distance.",
+        "process": [
+            ("Diagnostic", "scan-line", "Lecture du calculateur et des codes défaut pour confirmer la présence de données de collision et l'état des capteurs."),
+            ("Effacement", "refresh-cw", "Suppression des Crash Data et remise à zéro des paramètres de choc enregistrés dans le calculateur."),
+            ("Vérification", "shield-check", "Relecture complète : plus aucun code de collision en mémoire et voyants éteints."),
+            ("Restitution", "box", "Boîtier rendu sur place à Lyon ou renvoyé en colis sécurisé, puis montage et test du système."),
+        ],
+        "cta": {
+            "kicker": "Voyant airbag allumé après un choc&nbsp;?",
+            "title": "Un calculateur bloqué par les Crash Data se remet à zéro — sans le remplacer.",
+            "text": "Marque, modèle et nature du choc&nbsp;: nous confirmons la faisabilité et vous indiquons soit un passage au <strong class=\"font-semibold text-zinc-200\">garage à Lyon</strong>, soit l'envoi du boîtier en colis sécurisé — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute intervention</strong>.",
+            "points": ["Devis gratuit", "Crash Data effacés", "Envoi par colis", "Lyon &amp; Rhône"],
+        },
+    },
+    {
+        "file": "service-virginisation-calculateur.html",
+        "slug": "service-virginisation-calculateur",
+        "active": "ecu",
+        "parent_label": None,
+        "parent_url": None,
+        "hub_url": "service-ecu-clonage.html",
+        "hub_label": "Électronique &amp; calculateurs",
+        "breadcrumb": "Virginisation calculateurs — Lyon",
+        "badge": "virginisation BSI / UCH / BCM Lyon 69",
+        "icon": "refresh-cw",
+        "h1": "Remise à vierge (Virginisation) BSI / UCH / BCM / ECU à Lyon",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Virginisation calculateurs Lyon</strong>&nbsp;: un boîtier d'occasion garde la configuration du véhicule d'origine. Remise à l'état <strong class=\"font-semibold text-zinc-200\">vierge</strong> de la <strong class=\"font-semibold text-zinc-200\">BSI, de l'UCH, du BCM et de l'ECU</strong> pour permettre le réappairage — sur place à Lyon et dans le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> ou par envoi en colis sécurisé partout en France.",
+        "title": "Virginisation BSI / UCH / BCM / ECU Lyon | Mecanoo",
+        "description": "Remise à vierge (virginisation) de BSI, UCH, BCM et ECU d'occasion à Lyon : boîtier remis à l'état d'origine pour réappairage — sur place ou par colis.",
+        "keywords": "virginisation BSI Lyon, remise à vierge calculateur 69, virginisation UCH BCM ECU Lyon, boîtier occasion réappairage Rhône",
+        "og_title": "Virginisation BSI / UCH / BCM / ECU — Lyon | Mecanoo",
+        "og_description": "Remise à vierge des boîtiers et calculateurs d'occasion (BSI, UCH, BCM, ECU) à Lyon ou par colis sécurisé.",
+        "service_name": "Virginisation calculateurs à Lyon",
+        "service_type": "Remise à l'état vierge de boîtiers et calculateurs d'occasion pour réappairage",
+        "step3": "Contrôle du boîtier remis à vierge et validation du réappairage avant restitution du véhicule.",
+        "problem_title": "Pourquoi un boîtier d'occasion ne s'appaire pas ?",
+        "problem_intro": "Un calculateur d'occasion provient d'un autre véhicule : il conserve les identifiants et la configuration de l'ancien propriétaire. Tant qu'il n'est pas remis à vierge, le véhicule ne peut pas l'accepter.",
+        "problems": [
+            ("Boîtier codé à un autre véhicule", "BSI, UCH, BCM ou ECU d'occasion qui garde les données du véhicule d'origine.", "cpu"),
+            ("Échec d'appairage", "Le calculateur refuse l'appairage et le véhicule ne redémarre pas.", "alert-triangle"),
+            ("Immobiliseur bloqué", "Identifiants de l'ancien véhicule encore présents : démarrage impossible.", "lock"),
+            ("Neuf trop cher", "Un boîtier neuf codé coûte cher — la virginisation permet de réutiliser un modèle d'occasion.", "euro"),
+        ],
+        "solution_title": "Remise à l'état d'origine des boîtiers",
+        "solution_intro": "Lecture du boîtier, effacement de la configuration du véhicule d'origine, remise à l'état vierge puis préparation au réappairage avec votre véhicule.",
+        "solution_points": [
+            "Effacement de la configuration du véhicule d'origine",
+            "BSI, UCH, BCM, ECU et compteurs remis à l'état vierge",
+            "Boîtier prêt pour le réappairage et le codage VIN",
+            "Sur place à Lyon / Rhône ou colis sécurisé partout en France",
+        ],
+        "faq_intro": "« virginisation BSI Lyon », « remise à vierge calculateur 69 », « boîtier occasion réappairage Lyon »",
+        "faqs": [
+            ("Qu'est-ce que la virginisation d'un calculateur ?", "C'est la remise à l'état vierge d'un boîtier : les données et identifiants du véhicule d'origine sont effacés pour qu'il puisse être appairé à un autre véhicule."),
+            ("Quels boîtiers peuvent être remis à vierge ?", "Notamment la BSI, l'UCH, le BCM, l'ECU et certains compteurs — la faisabilité dépend de la marque et de la version du calculateur, confirmée après lecture."),
+            ("Puis-je envoyer le boîtier par colis ?", "Oui : intervention sur place à Lyon et dans le Rhône (69), ou envoi du boîtier en colis sécurisé partout en France — il vous est renvoyé après remise à vierge."),
+            ("La remise à vierge est-elle définitive ?", "Le boîtier repart d'un état propre : il devra ensuite être codé et appairé à votre véhicule. L'opération est réalisée après lecture et confirmation de la faisabilité."),
+        ],
+        "wa_text": "Bonjour%2C%20virginisation%20calculateur%20Lyon",
+        "img_alt": "Virginisation BSI UCH BCM ECU à Lyon — remise à vierge de calculateurs d'occasion, Rhône 69",
+        "related_links": [
+            ("service-ecu-clonage.html", "Clonage ECU &amp; programmation calculateurs"),
+            ("service-modules-electroniques.html", "Réparation de modules électroniques"),
+            ("service-reset-airbag-crash.html", "Reset Crash Data après choc"),
+        ],
+        "cards_modern": True,
+        "sticky_cta": True,
+        "reassurance": [
+            ("shield-check", "Boîtier remis à vierge", "Configuration d'origine effacée avant réappairage."),
+            ("timer", "Réponse sous 24 h", "Devis après marque, modèle et référence du boîtier."),
+            ("box", "Colis sécurisé", "Envoi du boîtier partout en France, ou passage au garage à Lyon."),
+            ("map-pin", "Garage à Lyon", "Accueil sur place à Lyon et dans le Rhône — déplacement possible pour le diagnostic."),
+        ],
+        "process_kicker": "Notre méthode",
+        "process_title": "La virginisation en 4 étapes",
+        "process_intro": "Aucun boîtier n'est effacé sans lecture préalable : la faisabilité est confirmée avec vous avant toute modification.",
+        "process": [
+            ("Réception & lecture", "scan-line", "Boîtier reçu au garage ou par colis sécurisé, puis lecture complète pour identifier sa version et son état."),
+            ("Remise à vierge", "refresh-cw", "Effacement de la configuration et des identifiants du véhicule d'origine : le boîtier repart d'un état propre."),
+            ("Contrôle", "shield-check", "Vérification du boîtier remis à vierge et préparation des paramètres nécessaires au réappairage."),
+            ("Retour", "box", "Restitution sur place à Lyon ou renvoi en colis, puis appairage et codage avec votre véhicule."),
+        ],
+        "cta": {
+            "kicker": "Un boîtier d'occasion ne s'appaire pas&nbsp;?",
+            "title": "Dites-nous la marque et la référence du boîtier — nous confirmons la remise à vierge.",
+            "text": "Marque, modèle et référence du calculateur&nbsp;: nous vérifions la faisabilité, puis vous indiquons un passage au <strong class=\"font-semibold text-zinc-200\">garage à Lyon</strong> ou l'envoi en colis sécurisé — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute intervention</strong>.",
+            "points": ["Devis gratuit", "Boîtier remis à vierge", "Envoi par colis", "Lyon &amp; Rhône"],
+        },
+    },
+    {
+        "file": "service-modules-electroniques.html",
+        "slug": "service-modules-electroniques",
+        "active": "ecu",
+        "parent_label": None,
+        "parent_url": None,
+        "hub_url": "service-ecu-clonage.html",
+        "hub_label": "Électronique &amp; calculateurs",
+        "breadcrumb": "Modules électroniques — Lyon",
+        "badge": "modules électroniques Lyon — compteurs, FRM, EZS 69",
+        "icon": "microchip",
+        "h1": "Réparation &amp; clonage de modules électroniques à Lyon",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Modules électroniques Lyon</strong>&nbsp;: compteur qui ne s'allume plus, module <strong class=\"font-semibold text-zinc-200\">FRM BMW</strong> ou <strong class=\"font-semibold text-zinc-200\">EZS Mercedes</strong> en panne — remise en état, lecture, écriture et clonage de modules sur table. Sur place à Lyon et dans le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> ou par envoi du boîtier en colis sécurisé partout en France.",
+        "title": "Modules électroniques Lyon — compteurs, FRM, EZS | Mecanoo",
+        "description": "Réparation et clonage de modules électroniques à Lyon : compteurs, FRM BMW, EZS Mercedes — remise en état sur table, sur place ou par colis sécurisé en France.",
+        "keywords": "réparation module électronique Lyon, clonage compteurs 69, FRM BMW Lyon, EZS Mercedes Lyon, réparation boîtier électronique Rhône",
+        "og_title": "Modules électroniques — compteurs, FRM, EZS à Lyon | Mecanoo",
+        "og_description": "Réparation, lecture et clonage de compteurs, modules FRM BMW et EZS Mercedes à Lyon ou par colis sécurisé.",
+        "service_name": "Réparation de modules électroniques à Lyon",
+        "service_type": "Remise en état, lecture, écriture et clonage de modules électroniques (compteurs, FRM, EZS)",
+        "step3": "Test du module remis en état sur banc puis restitution — sur place à Lyon ou renvoi en colis.",
+        "problem_title": "Quand un module électronique lâche ?",
+        "problem_intro": "Infiltration d'eau, court-circuit, composant grillé ou données corrompues : un module défaillant paralyse une fonction entière du véhicule. Avant de le remplacer, la réparation ou le clonage sur table sont souvent possibles.",
+        "problems": [
+            ("Compteur mort ou figé", "Affichage absent, cadrans bloqués ou voyants allumés en permanence.", "monitor"),
+            ("Module FRM BMW en panne", "Module de porte qui ne répond plus : vitres, rétroviseurs et éclairage hors service.", "cpu"),
+            ("EZS Mercedes bloqué", "Contact marche/arrêt défaillant : véhicule impossible à démarrer.", "key-round"),
+            ("Remplacement trop coûteux", "Un module neuf codé coûte cher alors qu'il peut être réparé ou cloné.", "euro"),
+        ],
+        "solution_title": "Réparation et clonage de modules sur table",
+        "solution_intro": "Diagnostic du module hors véhicule, remise en état des composants, lecture et écriture mémoire puis clonage si nécessaire — le module est testé avant d'être restitué.",
+        "solution_points": [
+            "Diagnostic électronique du module sur table",
+            "Réparation de composants, lecture et écriture mémoire",
+            "Clonage de compteurs, FRM BMW et EZS Mercedes",
+            "Sur place à Lyon / Rhône ou colis sécurisé partout en France",
+        ],
+        "faq_intro": "« réparation module électronique Lyon », « clonage compteurs 69 », « FRM BMW EZS Mercedes Lyon »",
+        "faqs": [
+            ("Quels modules électroniques réparez-vous ?", "Notamment les compteurs, les modules FRM BMW, les EZS Mercedes et une grande partie des boîtiers électroniques de confort — la faisabilité est confirmée après lecture du module."),
+            ("Peut-on clonner un compteur ou un module FRM ?", "Oui : lecture du module d'origine, clonage des données sur le module de remplacement puis contrôle — le véhicule retrouve ses fonctions sans achat d'un module neuf codé."),
+            ("Puis-je envoyer le module par colis ?", "Oui : intervention sur place à Lyon et dans le Rhône (69), ou envoi du module en colis sécurisé partout en France — il vous est renvoyé après réparation et test."),
+            ("Combien coûte la réparation d'un module ?", "Tarif selon le type de module et la panne constatée — devis après marque, modèle et description du défaut, avant toute intervention."),
+        ],
+        "wa_text": "Bonjour%2C%20r%C3%A9paration%20module%20%C3%A9lectronique%20Lyon",
+        "img_alt": "Réparation de modules électroniques à Lyon — compteurs, FRM BMW, EZS Mercedes, Rhône 69",
+        "related_links": [
+            ("service-ecu-clonage.html", "Clonage ECU &amp; programmation calculateurs"),
+            ("service-virginisation-calculateur.html", "Virginisation BSI / UCH / BCM / ECU"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+        ],
+        "cards_modern": True,
+        "sticky_cta": True,
+        "reassurance": [
+            ("shield-check", "Testé avant restitution", "Chaque module est contrôlé sur banc avant renvoi."),
+            ("timer", "Réponse sous 24 h", "Devis après marque, modèle et description de la panne."),
+            ("box", "Colis sécurisé", "Envoi du module partout en France, ou passage au garage à Lyon."),
+            ("map-pin", "Garage à Lyon", "Accueil sur place à Lyon et dans le Rhône — déplacement possible pour le diagnostic."),
+        ],
+        "process_kicker": "Sur la table de travail",
+        "process_title": "La réparation d'un module en 4 étapes",
+        "process_intro": "Le module est traité hors véhicule : diagnostic précis, intervention mémoire ou matérielle, puis test complet avant restitution.",
+        "process": [
+            ("Réception & diagnostic", "scan-line", "Module reçu au garage ou par colis, puis test et lecture pour localiser la panne exacte."),
+            ("Réparation / clonage", "cpu", "Remise en état des composants, lecture et écriture mémoire, ou clonage des données sur le module de remplacement."),
+            ("Test sur banc", "activity", "Vérification complète du module : fonctions, mémoire et communication contrôlées avant restitution."),
+            ("Retour", "box", "Restitution sur place à Lyon ou renvoi en colis sécurisé, puis montage et essai sur le véhicule."),
+        ],
+        "cta": {
+            "kicker": "Un module électronique est en panne&nbsp;?",
+            "title": "Compteur, FRM ou EZS : décrivez la panne, nous confirmons la réparation.",
+            "text": "Marque, modèle et symptôme&nbsp;: nous vérifions la faisabilité puis vous indiquons un passage au <strong class=\"font-semibold text-zinc-200\">garage à Lyon</strong> ou l'envoi du module en colis sécurisé — <strong class=\"font-semibold text-zinc-200\">devis gratuit avant toute intervention</strong>.",
+            "points": ["Devis gratuit", "Testé avant retour", "Envoi par colis", "Lyon &amp; Rhône"],
         },
     },
 ]
@@ -1906,6 +2162,36 @@ def build_page(s):
     canonical = f"{SITE}/{s.get('route', s['file'])}"
     nav = render_nav(s["active"], prefix=P)
     hero_href = s.get("hero_cta_href", f"{P}index.html#contact")
+    # CTA principal : style WhatsApp optionnel (`hero_cta_whatsapp`), ouverture
+    # dans un nouvel onglet (`hero_cta_external` / WhatsApp) + mention rassurante
+    # sous le bouton (`hero_cta_note`). Si le CTA est déjà WhatsApp, le bouton
+    # WhatsApp générique du hero est retiré pour éviter la doublure.
+    hero_is_wa = bool(s.get("hero_cta_whatsapp"))
+    hero_cta_attrs = ' target="_blank" rel="noopener noreferrer"' if (hero_is_wa or s.get("hero_cta_external")) else ""
+    hero_cta_cls = (
+        "inline-flex items-center gap-2 rounded-xl border border-[#25D366]/45 bg-[#25D366]/15 px-6 py-3 font-semibold text-emerald-300 transition hover:border-[#25D366]/60 hover:bg-[#25D366]/25"
+        if hero_is_wa else
+        "inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10"
+    )
+    hero_cta_icon = "message-circle" if hero_is_wa else "arrow-right"
+    hero_cta_svg = (
+        '<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">'
+        '<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198-.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 5.122 1.03 6.988 2.898a9.825 9.825 0 002.893 6.994c-.003 5.45-4.435 9.884-9.883 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>'
+        if hero_is_wa else
+        '<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg>'
+    )
+    hero_wa_html = ""
+    if not hero_is_wa:
+        wa_url = f"https://wa.me/33603439954?text={s['wa_text']}"
+        hero_wa_html = (
+            f'            <a href="{wa_url}" target="_blank" rel="noopener noreferrer" '
+            'class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18">'
+            '<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>\n'
+        )
+    hero_note_html = (
+        f'\n          <p class="mt-4 max-w-xl text-sm leading-relaxed text-emerald-300/85">{s["hero_cta_note"]}</p>'
+        if s.get("hero_cta_note") else ""
+    )
     hero_img = s.get("hero_image", f"{P}images/seo-reparation-voiture-lyon_1.jpg")
     hero_img_w = s.get("hero_img_w", "1264")
     hero_img_h = s.get("hero_img_h", "848")
@@ -1949,9 +2235,8 @@ def build_page(s):
           <p class="text-lg text-zinc-400">{s['hero']}</p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
-            <a href="https://wa.me/33603439954?text={s['wa_text']}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
-            <a href="{hero_href}" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">{s.get('hero_cta_label', 'Demander un devis')}<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
-          </div>
+{hero_wa_html}            <a href="{hero_href}"{hero_cta_attrs} class="{hero_cta_cls}">{s.get('hero_cta_label', 'Demander un devis')}{hero_cta_svg}</a>
+          </div>{hero_note_html}
         </div>
         <div class="mt-10 lg:col-span-2 lg:mt-0">
           <figure class="overflow-hidden rounded-2xl border border-white/10">
@@ -2288,6 +2573,16 @@ def build_services_hub():
     ]
     cards = [HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href) for href, icon, title, desc in hub_items]
 
+    electronics_items = [
+        ("/service-ecu-clonage.html", "cpu", "Clonage calculateur moteur &amp; boîte", "Lecture/écriture complète, clonage ECU moteur et TCU boîte auto — Plug &amp; Play."),
+        ("/service-virginisation-calculateur.html", "refresh-cw", "Virginisation BSI / UCH / BCM / ECU", "Remise à vierge de boîtiers d'occasion pour réappairage."),
+        ("/service-reset-airbag-crash.html", "shield-alert", "Reset Crash Data après choc", "Effacement des données de collision sur calculateur après déclenchement."),
+        ("/service-modules-electroniques.html", "microchip", "Modules électroniques", "Compteurs, FRM BMW et EZS Mercedes — réparation et clonage sur table."),
+        ("/service-suppression-options.html", "sliders-horizontal", "Suppression d'options", "Limiteur, start/stop, feux de jour, menu — codage BSI / ECU."),
+        ("/service-adblue.html", "droplet", "Suppression AdBlue", "Défaut SCR et dosage — diagnostic et solution."),
+    ]
+    electronics = [HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href) for href, icon, title, desc in electronics_items]
+
     other_items = [
         ("/service-mecanique-entretien.html", "wrench", "Mécanique &amp; entretien à Lyon", "Vidange, révision, freins, suspension et pneus en garage à Lyon."),
         ("/service-carrosserie-devis-photo.html", "sparkles", "Carrosserie &amp; peinture à Lyon", "Cabine de peinture (four), tous travaux et devis photo WhatsApp."),
@@ -2353,7 +2648,7 @@ def build_services_hub():
         <div class="lg:col-span-3">
           <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#key-round"></use></svg>&nbsp;services clés auto &amp; électronique — Lyon 69 / métropole</p>
           <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Services clés auto &amp; électronique à Lyon</h1>
-          <p class="text-lg text-zinc-400">Quatre prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé au garage</strong> en cas de perte totale, <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> et <strong class="font-semibold text-zinc-200">programmation électronique ECU</strong> — accueil au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
+          <p class="text-lg text-zinc-400">Quatre prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé au garage</strong> en cas de perte totale, <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> et <strong class="font-semibold text-zinc-200">programmation électronique ECU</strong> — accueil au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>. Le pôle <strong class="font-semibold text-zinc-200">Électronique &amp; calculateurs</strong> complète ces prestations&nbsp;: clonage ECU/TCU, virginisation, reset Crash Data et réparation de modules.</p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
             <a href="{wa}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
@@ -2375,6 +2670,15 @@ def build_services_hub():
         <p class="mt-4 max-w-2xl text-zinc-400">Chaque prestation dispose de sa page dédiée — cliquez pour le détail, les prix se confirment après marque et modèle.</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
 {chr(10).join(cards)}
+        </div>
+      </div>
+    </section>
+    <section class="border-y border-white/5 bg-zinc-950 py-14 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Électronique &amp; calculateurs</h2>
+        <p class="mt-4 max-w-2xl text-zinc-400">Le pôle électronique automobile de Mecanoo&nbsp;: six prestations dédiées, chacune avec sa page — sur place à Lyon et dans le Rhône (69) ou par envoi du boîtier en colis sécurisé partout en France.</p>
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+{chr(10).join(electronics)}
         </div>
       </div>
     </section>
