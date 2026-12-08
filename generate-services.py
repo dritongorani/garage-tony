@@ -233,27 +233,27 @@ SERVICES = [
         "breadcrumb": "Diagnostic électronique — Lyon",
         "badge": "diagnostic valise Lyon — OBD 69 / Lyon",
         "icon": "scan-line",
-        "h1": "Diagnostic électronique &amp; valise OBD à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Diagnostic électronique Lyon</strong>&nbsp;: lecture des codes défaut moteur, boîte et ABS avec <strong class=\"font-semibold text-zinc-200\">valise OBD multimarque</strong> — accueil au garage ou <strong class=\"font-semibold text-zinc-200\">déplacement possible si nécessaire</strong> sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>, rapport complet et devis avant intervention.",
-        "title": "Diagnostic Électronique Lyon — Valise OBD | Mecanoo",
-        "description": "Diagnostic auto à Lyon : valise OBD multimarque, lecture des codes défaut — accueil au garage ou déplacement possible, rapport et devis à Lyon (69).",
+        "h1": "Diagnostic électronique &amp; lecture électronique à Lyon",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Diagnostic électronique Lyon</strong>&nbsp;: lecture des codes défaut moteur, boîte et ABS avec <strong class=\"font-semibold text-zinc-200\">lecture électronique multimarque</strong> — accueil au garage ou <strong class=\"font-semibold text-zinc-200\">déplacement possible si nécessaire</strong> sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>, rapport complet et devis avant intervention.",
+        "title": "Diagnostic Électronique Lyon — Lecture électronique | Mecanoo",
+        "description": "Diagnostic auto à Lyon : lecture électronique multimarque, lecture des codes défaut — accueil au garage ou déplacement possible, rapport et devis à Lyon (69).",
         "keywords": "diagnostic électronique Lyon, diagnostic valise Lyon, lecture codes défaut Lyon, diagnostic auto OBD 69, diagnostic automobile Lyon 69",
-        "og_title": "Diagnostic électronique Lyon — Valise OBD | Mecanoo",
-        "og_description": "Diagnostic valise OBD multimarque à Lyon et sa métropole (69) — codes défaut moteur, boîte et ABS.",
+        "og_title": "Diagnostic électronique Lyon — Lecture électronique | Mecanoo",
+        "og_description": "Diagnostic lecture électronique multimarque à Lyon et sa métropole (69) — codes défaut moteur, boîte et ABS.",
         "service_name": "Diagnostic électronique Lyon",
         "step3": "Rapport détaillé des codes défaut et proposition de réparation chiffrée.",
         "problem_title": "Quand faire un diagnostic électronique automobile ?",
-        "problem_intro": "Voyant moteur, mode dégradé, consommation anormale ou bruit suspect — la valise OBD identifie l'origine électronique avant toute réparation, évitant les devis à l'aveugle.",
+        "problem_intro": "Voyant moteur, mode dégradé, consommation anormale ou bruit suspect — la lecture électronique identifie l'origine électronique avant toute réparation, évitant les devis à l'aveugle.",
         "problems": [
             ("Voyant moteur allumé", "Code défaut moteur (P0xxx) à lire et interpréter avant toute réparation.", "alert-triangle"),
             ("Mode dégradé", "Véhicule bridé, puissance limitée — origine électronique à identifier rapidement.", "gauge"),
             ("Voyants ABS / ESP", "Calculateurs annexes à diagnostiquer (freinage et stabilité).", "shield-alert"),
             ("Devis aveugle", "Sans diagnostic valise, les réparations se font à l'aveugle et coûtent cher.", "euro"),
         ],
-        "solution_title": "Diagnostic valise OBD multimarque",
+        "solution_title": "Diagnostic lecture électronique multimarque",
         "solution_intro": "Lecture et interprétation de tous les calculateurs du véhicule, rapport détaillé avec préconisations et devis transparent avant toute intervention.",
         "solution_points": [
-            "Valise OBD multimarque — essence, diesel, hybride",
+            "Lecture électronique multimarque — essence, diesel, hybride",
             "Lecture et effacement codes défaut moteur, boîte et ABS",
             "Rapport écrit avec préconisations et devis",
             "Accueil au garage sur Lyon et sa métropole (69)",
@@ -261,12 +261,12 @@ SERVICES = [
         ],
         "faq_intro": "« diagnostic valise Lyon », « voyant ABS allumé Lyon », « lecture codes défaut Lyon »",
         "faqs": [
-            ("Que fait un diagnostic électronique automobile ?", "La valise OBD se connecte au calculateur, lit les codes défaut enregistrés (moteur, boîte et ABS), permet de cibler la panne puis d'effacer les codes après réparation."),
+            ("Que fait un diagnostic électronique automobile ?", "La lecture électronique se connecte au calculateur, lit les codes défaut enregistrés (moteur, boîte et ABS), permet de cibler la panne puis d'effacer les codes après réparation."),
             ("Combien coûte un diagnostic valise à Lyon ?", "Tarif selon véhicule et périmètre (moteur seul ou diagnostic complet) — devis après marque et modèle. Souvent déduit du montant de la réparation."),
             ("Le diagnostic auto peut-il se faire à domicile à Lyon ?", "Oui : c'est le seul service avec déplacement possible si nécessaire sur Lyon et sa métropole (69). Sinon, nous vous accueillons au garage. Valise multimarque essence, diesel et hybride."),
         ],
         "wa_text": "Bonjour%2C%20diagnostic%20%C3%A9lectronique%20Lyon",
-        "img_alt": "Diagnostic électronique automobile à Lyon — valise OBD Rhône 69 — Lyon et métropole",
+        "img_alt": "Diagnostic électronique automobile à Lyon — lecture électronique Rhône 69 — Lyon et métropole",
         "related_links": [
             ("service-abs.html", "Réparation bloc ABS — voyant ABS allumé"),
             ("service-ecu-clonage.html", "Calculateurs ECU/BSI"),
@@ -318,7 +318,7 @@ SERVICES = [
         "wa_text": "Bonjour%2C%20voyant%20ABS%20allum%C3%A9%20Lyon",
         "img_alt": "Réparation bloc ABS à Lyon — voyant ABS allumé, diagnostic freinage Rhône 69",
         "related_links": [
-            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; lecture électronique"),
             ("zone-intervention.html", "Zone d'intervention — Lyon et métropole"),
         ],
         # --- Habillage UI spécifique à la page ABS (sections optionnelles) ---
@@ -394,7 +394,7 @@ SERVICES = [
         "wa_text": "Bonjour%2C%20m%C3%A9canique%20et%20entretien%20Lyon",
         "img_alt": "Mécanique auto Lyon — vidange, révision, disques et plaquettes, suspension et pneus en garage",
         "related_links": [
-            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; lecture électronique"),
             ("service-carrosserie-devis-photo.html", "Carrosserie &amp; peinture en cabine à Lyon"),
             ("zone-intervention.html", "Zone d'intervention — Lyon et métropole"),
         ],
@@ -476,7 +476,7 @@ SERVICES = [
         "gallery": True,
         "related_links": [
             ("service-mecanique-entretien.html", "Mécanique &amp; entretien à Lyon"),
-            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; lecture électronique"),
             ("zone-intervention.html", "Zone d'intervention — Lyon et métropole"),
         ],
         "cards_modern": True,
@@ -515,24 +515,24 @@ SERVICES = [
         "badge": "clonage ECU Lyon — calculateur ECU/BSI 69",
         "icon": "cpu",
         "h1": "Clonage ECU &amp; programmation calculateurs ECU/BSI à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Clonage ECU Lyon</strong>, calculateur HS, ECU noyé ou véhicule ne démarre plus&nbsp;? Copie intégrale du firmware sur un calculateur neuf ou d'occasion avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — codage VIN et synchronisation immobiliseur sur place à Lyon et dans le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> ou par envoi du boîtier en colis sécurisé partout en France.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Clonage ECU Lyon</strong>, calculateur HS, ECU noyé ou véhicule ne démarre plus&nbsp;? Copie intégrale du firmware sur un calculateur neuf ou d'occasion avec outils <strong class=\"font-semibold text-zinc-200\">matériel dédié</strong> — codage VIN et synchronisation immobiliseur sur place à Lyon et dans le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong> ou par envoi du boîtier en colis sécurisé partout en France.",
         "title": "Clonage ECU Lyon — Programmation ECU/BSI | Mecanoo",
-        "description": "Clonage ECU/BSI à Lyon : copie du firmware, codage VIN, synchronisation immo — sur place ou par colis sécurisé, outils FoxFlash.",
-        "keywords": "clonage ECU Lyon, programmation calculateur ECU BSI Lyon, copie calculateur Lyon, ECU cloning 69, reprogrammation calculateur Rhône",
+        "description": "Clonage ECU/BSI à Lyon : copie du firmware, codage VIN, synchronisation immo — sur place ou par colis sécurisé, outils matériel dédié.",
+        "keywords": "clonage ECU Lyon, programmation calculateur ECU BSI Lyon, copie calculateur Lyon, ECU cloning 69, reconfiguration calculateur Rhône",
         "og_title": "Clonage ECU &amp; programmation ECU/BSI Lyon | Mecanoo",
         "og_description": "Copie calculateur moteur, clonage ECU/BSI et codage VIN sur Lyon et le Rhône (69) ou par colis sécurisé.",
         "service_name": "Clonage ECU Lyon",
         "service_type": "Clonage de calculateurs ECU/BSI, codage VIN et synchronisation immobiliseur",
         "step3": "Codage VIN et synchronisation immobiliseur si nécessaire, puis contrôle et essai avant restitution.",
         "problem_title": "Quand faut-il cloner un calculateur ?",
-        "problem_intro": "ECU endommagé par l'eau, surtension, panne électronique ou remplacement nécessaire sans reprogrammation concession — le clonage évite le codage onéreux en concession.",
+        "problem_intro": "ECU endommagé par l'eau, surtension, panne électronique ou remplacement nécessaire sans reconfiguration concession — le clonage évite le codage onéreux en concession.",
         "problems": [
             ("Calculateur moteur HS", "ECU noyé, court-circuit, composants grillés — véhicule ne démarre plus.", "cpu"),
             ("Remplacement ECU d'occasion", "Calculateur d'occasion non codé à votre véhicule — immobilisation ou défauts persistants.", "refresh-cw"),
             ("Perte données origine", "Effacement accidentel, mise à jour ratée, ECU vierge après panne.", "hard-drive"),
             ("Devis concession élevé", "Codage + main-d'œuvre concession souvent très coûteux et délais longs.", "euro"),
         ],
-        "solution_title": "Clonage ECU avec FoxFlash",
+        "solution_title": "Clonage ECU avec matériel dédié",
         "solution_intro": "Lecture du calculateur d'origine, copie complète du firmware (Flash + EEPROM) sur ECU de remplacement, synchronisation immo et codage VIN si nécessaire.",
         "solution_points": [
             "Lecture complète ECU d'origine (Flash, EEPROM, OTP)",
@@ -543,7 +543,7 @@ SERVICES = [
         "faq_intro": "« clonage ECU Lyon », « programmation calculateur ECU BSI Lyon », « ECU cloning 69 »",
         "faqs": [
             ("Qu'est-ce que le clonage ECU et dans quels cas l'utiliser à Lyon ?", "Copie intégrale du firmware d'un calculateur HS vers un ECU de remplacement. Indispensable si l'ECU d'origine est irréparable ou lors d'un remplacement par un calculateur d'occasion."),
-            ("Peut-on cloner un calculateur Peugeot ou Citroën sans aller en concession ?", "Oui, avec outils FoxFlash sur Lyon et sa métropole (69) — lecture, copie et codage au garage selon modèle."),
+            ("Peut-on cloner un calculateur Peugeot ou Citroën sans aller en concession ?", "Oui, avec outils matériel dédié sur Lyon et sa métropole (69) — lecture, copie et codage au garage selon modèle."),
             ("Puis-je envoyer le calculateur par colis ?", "Oui : intervention sur place à Lyon et dans le Rhône (69), ou envoi du boîtier en colis sécurisé partout en France — il vous est renvoyé une fois le clonage terminé."),
             ("Combien de temps dure un clonage ECU chez Mecanoo ?", "Selon marque et accès calculateur : généralement quelques heures. Devis après marque, modèle et motorisation."),
         ],
@@ -578,7 +578,7 @@ SERVICES = [
             "kicker": "Calculateur en panne&nbsp;? Appelez maintenant",
             "title": "Un calculateur se diagnostique avant de s'écrire — un appel suffit pour cadrer la réparation.",
             "text": "Marque, modèle et symptôme (ne démarre plus, boîtier remplacé, voyant)&nbsp;: nous donnons une première orientation, puis passage au <strong class=\"font-semibold text-zinc-200\">garage à Lyon</strong> ou envoi du boîtier en colis sécurisé — <strong class=\"font-semibold text-zinc-200\">devis express avant toute écriture</strong>.",
-            "points": ["Devis gratuit", "FoxFlash", "Colis sécurisé", "Lyon &amp; Rhône"],
+            "points": ["Devis gratuit", "matériel dédié", "Colis sécurisé", "Lyon &amp; Rhône"],
         },
     },
     {
@@ -778,7 +778,7 @@ SERVICES = [
         "related_links": [
             ("service-ecu-clonage.html", "Clonage ECU &amp; programmation calculateurs"),
             ("service-virginisation-calculateur.html", "Virginisation BSI / UCH / BCM / ECU"),
-            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; lecture électronique"),
         ],
         "cards_modern": True,
         "sticky_cta": True,
@@ -928,7 +928,7 @@ SERVICES = [
         "related_links": [
             ("service-ecu-clonage.html", "Clonage ECU &amp; programmation calculateurs"),
             ("service-virginisation-calculateur.html", "Virginisation BSI / UCH / BCM / ECU"),
-            ("service-diagnostic.html", "Diagnostic électronique &amp; valise OBD"),
+            ("service-diagnostic.html", "Diagnostic électronique &amp; lecture électronique"),
         ],
         "cards_modern": True,
         "sticky_cta": True,
@@ -963,7 +963,7 @@ SERVICES = [
 # sous-dossier : `prefix = "/"` (liens internes racine) et `route` (URL
 # publique sans .html, compatible GitHub Pages via <dossier>/index.html).
 # `legal = False` : la mention « hors voie publique » porte sur la reprog
-# moteur / l'antipollution, sans objet sur ces prestations.
+# moteur / l'traitement moteur, sans objet sur ces prestations.
 # ---------------------------------------------------------------------------
 
 KEY_SERVICES = [
@@ -1063,14 +1063,14 @@ KEY_SERVICES = [
         "badge": "perte totale de clés Lyon — création de clé au garage 69 / Lyon",
         "icon": "key-round",
         "h1": "Perte totale de clés — création de clé au garage à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Toutes vos clés sont perdues</strong>&nbsp;? Nous créons une clé neuve <strong class=\"font-semibold text-zinc-200\">au garage</strong>, même sans aucun exemplaire restant&nbsp;: lecture ou reprogrammation de l'immobiliseur, décodage mécanique et appairage au garage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Toutes vos clés sont perdues</strong>&nbsp;? Nous créons une clé neuve <strong class=\"font-semibold text-zinc-200\">au garage</strong>, même sans aucun exemplaire restant&nbsp;: lecture ou reconfiguration de l'immobiliseur, décodage mécanique et appairage au garage sur Lyon et sa métropole <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
         "title": "Perte totale clé Lyon — refaire clé sans double | Mecanoo",
-        "description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reprogrammation de l'immobiliseur au garage — devis gratuit, Rhône (69).",
+        "description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reconfiguration de l'immobiliseur au garage — devis gratuit, Rhône (69).",
         "keywords": "perte totale clé voiture Lyon, créer clé sans exemplaire 69, clé perdue toutes Lyon, programme clé perdue immobiliseur Lyon 69",
         "og_title": "Perte totale clé Lyon — refaire clé sans double | Mecanoo",
-        "og_description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reprogrammation de l'immobiliseur au garage — devis gratuit.",
+        "og_description": "Perte totale de clé de voiture à Lyon : refaire une clé sans aucun double, reconfiguration de l'immobiliseur au garage — devis gratuit.",
         "service_name": "Création de clé au garage — perte totale Lyon",
-        "service_type": "Création de clé automobile quand toutes les clés sont perdues — reprogrammation immobiliseur & décodage mécanique",
+        "service_type": "Création de clé automobile quand toutes les clés sont perdues — reconfiguration immobiliseur & décodage mécanique",
         "step3": "Appairage de la clé créée avec l'immobiliseur et test complet de démarrage et de verrouillage.",
         "problem_title": "Quand plus aucune clé n'existe",
         "problem_intro": "Perte des deux clés, clé unique égarée ou volée&nbsp;: le véhicule ne redémarre pas et la concession n'est pas la seule issue. La faisabilité se vérifie par marque, modèle et niveau de sécurité avant tout déplacement.",
@@ -1084,7 +1084,7 @@ KEY_SERVICES = [
         "solution_intro": "Connexion au calculateur d'immobiliseur pour lire ou reprogrammer les autorisations, décodage du tracé mécanique au garage puis appairage&nbsp;: la clé créée démarre le véhicule avant notre départ.",
         "solution_points": [
             "Création d'une clé neuve quand plus aucune clé n'existe",
-            "Lecture ou reprogrammation du calculateur d'immobiliseur",
+            "Lecture ou reconfiguration du calculateur d'immobiliseur",
             "Décodage du tracé mécanique au garage — pas d'aller-retour concession",
             "Accueil au garage sur Lyon et sa métropole (69)",
         ],
@@ -1602,9 +1602,9 @@ def solution_section(s):
     deroulement = "" if has_process else """        <div class="rounded-2xl border border-racing/20 bg-racing/5 p-6">
           <h3 class="flex items-center gap-2 font-semibold text-white"><svg class="h-5 w-5 text-racing" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#wrench"></use></svg>Déroulement</h3>
           <ol class="mt-4 space-y-3 text-sm text-zinc-400">
-            <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-racing/20 text-xs font-bold text-racing">1</span><span>Diagnostic valise OBD — marque, modèle, motorisation, codes défaut.</span></li>
+            <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-racing/20 text-xs font-bold text-racing">1</span><span>Diagnostic lecture électronique — marque, modèle, motorisation, codes défaut.</span></li>
             <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-racing/20 text-xs font-bold text-racing">2</span><span>Devis transparent avant intervention.</span></li>
-            <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-racing/20 text-xs font-bold text-racing">3</span><span>""" + s.get("step3", "Reprogrammation / clonage FoxFlash — modification définitive.") + """</span></li>
+            <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-racing/20 text-xs font-bold text-racing">3</span><span>""" + s.get("step3", "Reconfiguration / clonage matériel dédié — modification définitive.") + """</span></li>
             <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-racing/20 text-xs font-bold text-racing">4</span><span>Contrôle et essai — véhicule opérationnel.</span></li>
           </ol>
         </div>
@@ -1781,7 +1781,7 @@ def breadcrumb_html(s, prefix=""):
 
 def legal_block(s):
     """Mention légale hors piste — pertinente uniquement pour ce qui touche à la
-    reprogrammation moteur / aux suppressions antipollution (spec `legal`).
+    reconfiguration moteur / aux suppressions traitement moteur (spec `legal`).
     Le "\n" de tête préserve la mise en page historique (ligne vide avant)."""
     return "\n" + LEGAL if s.get("legal", True) else ""
 
@@ -2068,7 +2068,7 @@ def build_services_hub():
     other_items = [
         ("/service-mecanique-entretien.html", "wrench", "Mécanique &amp; entretien à Lyon", "Vidange, révision, freins, suspension et pneus en garage à Lyon."),
         ("/service-carrosserie-devis-photo.html", "sparkles", "Carrosserie &amp; peinture à Lyon", "Cabine de peinture (four), tous travaux et devis photo WhatsApp."),
-        ("/service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte et ABS."),
+        ("/service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; lecture électronique", "Lecture codes défaut moteur, boîte et ABS."),
         ("/service-ecu-clonage.html", "cpu", "Clonage ECU &amp; programmation ECU/BSI", "Copie firmware, codage VIN, synchronisation immo."),
         ("/service-cle-voiture.html", "key-round", "Clé de voiture — programmation", "Clé de rechange, appairage avec l'immobiliseur."),
     ]
@@ -2077,7 +2077,7 @@ def build_services_hub():
     import json
     faqs = [
         ("Quels services pour les clés de voiture proposez-vous à Lyon ?", "Trois prestations clés : reproduction de clés et de télécommandes (doubles, réfection de cartes), création de clé au garage en cas de perte totale et ouverture de véhicule sans clé non destructive. Le pôle Électronique & calculateurs complète l'offre avec quatre prestations : clonage ECU/TCU, virginisation, reset Crash Data et réparation de modules électroniques."),
-        ("Pouvez-vous intervenir quand toutes les clés sont perdues ?", "Oui : lecture ou reprogrammation de l'immobiliseur, décodage mécanique et création d'une clé neuve au garage — Lyon et sa métropole (69), devis avant intervention."),
+        ("Pouvez-vous intervenir quand toutes les clés sont perdues ?", "Oui : lecture ou reconfiguration de l'immobiliseur, décodage mécanique et création d'une clé neuve au garage — Lyon et sa métropole (69), devis avant intervention."),
         ("L'ouverture de véhicule sans clé abîme-t-elle la voiture ?", "Non : l'ouverture non destructive préserve la carrosserie, le joint et la serrure, sans percement ni déformation. Le verrouillage est recontrôlé avec vous avant le départ."),
         ("Clonage ECU et programmation électronique, c'est la même chose ?", "Le clonage copie les données d'un calculateur vers un autre ; la réinitialisation remet un boîtier codé à un état recodable ; la réparation sur table traite la panne matérielle. La bonne approche est choisie après diagnostic."),
     ]
@@ -2170,7 +2170,7 @@ def build_services_hub():
     <section class="border-b border-white/5 bg-ink py-14 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Autres domaines d'intervention — électronique &amp; diagnostic</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le diagnostic valise OBD, le clonage de calculateurs et la programmation de clé de voiture sur Lyon et sa métropole (69).</p>
+        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le diagnostic lecture électronique, le clonage de calculateurs et la programmation de clé de voiture sur Lyon et sa métropole (69).</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {chr(10).join(other)}
         </div>
@@ -2213,7 +2213,7 @@ def build_actualites():
         ("service-cle-voiture.html", "key-round", "Clé de voiture perdue ou cassée", "Duplication, clé de rechange et appairage avec l'immobiliseur — Lyon 69 / métropole."),
         ("service-carrosserie-devis-photo.html", "sparkles", "Carrosserie &amp; peinture en cabine", "Peinture complète (four), portières, pare-chocs et devis photo WhatsApp — atelier à Lyon."),
         ("service-abs.html", "shield-alert", "Voyant ABS allumé", "Capteur de roue ou bloc hydraulique : lire les codes C0xxx avant de remplacer."),
-        ("service-diagnostic.html", "scan-line", "Lire les codes défaut sans se tromper", "Ce que la valise OBD révèle — et pourquoi ne rien effacer à l'aveugle."),
+        ("service-diagnostic.html", "scan-line", "Lire les codes défaut sans se tromper", "Ce que la lecture électronique révèle — et pourquoi ne rien effacer à l'aveugle."),
         ("service-suppression-options.html", "sliders-horizontal", "Limiteur &amp; start/stop : ce qui se code", "Options désactivables dans la BSI / ECU, configuration d'origine sauvegardée."),
     ]
     guides_html = "\n".join(
@@ -2243,16 +2243,16 @@ def build_actualites():
         {"@type": ["WebPage", "CollectionPage"], "@id": f"{SITE}/actualites.html#webpage",
          "url": f"{SITE}/actualites.html", "name": "Actualités & guides — Mecanoo Lyon",
          "inLanguage": "fr-FR", "isPartOf": {"@id": f"{SITE}/#website"},
-         "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, bloc ABS, suppression FAP et codage d'options — Lyon et sa métropole (69)."},
+         "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, bloc ABS, et codage d'options — Lyon et sa métropole (69)."},
     ]}, ensure_ascii=False)
 
     head = render_head({
-        "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, bloc ABS, suppression FAP et codage d'options — Lyon et sa métropole (69).",
+        "description": "Guides, conseils et nouveautés de Mecanoo Lyon : clé de voiture, bloc ABS, et codage d'options — Lyon et sa métropole (69).",
         "keywords": "actualités auto Lyon, guides diagnostic automobile, conseils entretien 69, électronique automobile Lyon 69",
         "title": "Actualités &amp; guides auto Lyon | Mecanoo",
         "canonical": f"{SITE}/actualites.html",
         "og_title": "Actualités & guides auto Lyon | Mecanoo",
-        "og_description": "Guides, conseils et nouveautés de Mecanoo Lyon — clé de voiture, ABS, FAP, codage options. Lyon et sa métropole (69).",
+        "og_description": "Guides, conseils et nouveautés de Mecanoo Lyon — clé de voiture, ABS et codage options. Lyon et sa métropole (69).",
         "schema": schema,
     })
     nav = render_nav(None)
