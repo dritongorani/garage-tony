@@ -78,53 +78,47 @@ NAV_END = "<!-- nav:end -->"
 # `on_home=True` bascule les ancres vers la page courante (#faq au lieu de index.html#faq).
 NAV_PAGES = {
     "index.html": {"active": None, "on_home": True},
-    "zone-intervention.html": {"active": "zone", "on_home": False},
+    "zone-intervention.html": {"active": None, "on_home": False},
 }
 
 
 def nav_tokens(active=None, on_home=False, prefix=""):
     """Tokens du partial navbar.html : lien surligné par pilier + ancres de page.
 
-    active   : pilier courant — "diagnostic" | "abs" | "ecu" | "reprog"
-               | "antipollution" | "keys" | "zone" | None (aucun).
-    on_home  : True sur index.html — les liens #services/#faq/#contact restent
-               sur la page courante au lieu de rebondir vers index.html.
+    active   : pilier courant — "mc" (Nos services: Carrosserie & Mécanique)
+               | "ecu" (Électronique & calculateurs) | "keys" (Clés auto)
+               | None (aucun).
+    on_home  : True sur index.html — les liens #services/#contact restent sur
+               la page courante au lieu de rebondir vers index.html.
     prefix   : préfixe des liens internes — "" à la racine, "/" depuis un
                sous-dossier (services/…). Les pages d'un sous-dossier ne
                peuvent pas porter de liens relatifs (assets/, images/…).
     """
-    def cls(key):
-        return ACTIVE_CLASS if active == key else BASE_CLASS
+    def top(key):
+        """Entrée de pôle en top-level : la classe porte l'état actif, la
+        couleur statique du <ul> parent ne s'applique pas (pas de conflit)."""
+        return ACTIVE_CLASS if active == key else "font-medium text-zinc-300"
 
-    def mcls(key):
-        return MOBILE_ACTIVE_CLASS if active == key else MOBILE_BASE_CLASS
+    def mtop(key):
+        return MOBILE_ACTIVE_CLASS if active == key else "text-zinc-300"
 
     home_href = prefix + ("index.html#hero" if on_home else "index.html")
     anchor = "" if on_home else prefix + "index.html"
 
     return {
-        "diag_class": cls("diagnostic"),
-        "abs_class": cls("abs"),
-        "ecu_class": ACTIVE_CLASS if active == "ecu" else "font-medium text-zinc-300",
-        "reprog_class": cls("reprog"),
-        "anti_class": cls("antipollution"),
-        "zone_class": cls("zone"),
-        "mobile_diag_class": mcls("diagnostic"),
-        "mobile_abs_class": mcls("abs"),
-        "mobile_ecu_class": MOBILE_ACTIVE_CLASS if active == "ecu" else "text-zinc-300",
-        "mobile_reprog_class": mcls("reprog"),
-        "mobile_anti_class": mcls("antipollution"),
-        "mobile_zone_class": mcls("zone"),
-        # Pilier « Clés & électronique » : classe de remplacement (pas de
-        # conflit de précédence avec la couleur statique du bouton).
-        "keys_class": ACTIVE_CLASS if active == "keys" else "font-medium text-zinc-300",
-        "mobile_keys_class": MOBILE_ACTIVE_CLASS if active == "keys" else "text-zinc-300",
+        # Les 3 pôles, dans l'ordre strict du menu :
+        # Nos services (Carrosserie + Mécanique) → Électronique → Clés auto.
+        "mc_class": top("mc"),
+        "ecu_class": top("ecu"),
+        "keys_class": top("keys"),
+        "mobile_mc_class": mtop("mc"),
+        "mobile_ecu_class": mtop("ecu"),
+        "mobile_keys_class": mtop("keys"),
         "keys_hub_href": f"{prefix}services/",
-        "prefix": prefix,
-        "home_href": home_href,
         "services_href": f"{anchor}#services",
-        "faq_href": f"{anchor}#faq",
         "contact_href": f"{anchor}#contact",
+        "home_href": home_href,
+        "prefix": prefix,
     }
 
 
@@ -164,7 +158,7 @@ FOOTER = """
     <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-start sm:px-6">
       <div>
         <p class="text-sm text-zinc-400">© <span id="year"></span> Mecanoo Lyon. Tous droits réservés.</p>
-        <p class="mt-2 text-sm text-zinc-400"><a href="{prefix}service-diagnostic.html" class="text-racing hover:underline">Diagnostic</a> · <a href="{prefix}service-abs.html" class="hover:text-zinc-300 hover:underline">Bloc ABS</a> · <a href="{prefix}service-mecanique-entretien.html" class="hover:text-zinc-300 hover:underline">Mécanique &amp; Entretien</a> · <a href="{prefix}service-carrosserie-devis-photo.html" class="hover:text-zinc-300 hover:underline">Carrosserie &amp; Devis Photo</a> · <a href="{prefix}service-ecu-clonage.html" class="hover:text-zinc-300 hover:underline">Calculateurs ECU/BSI</a> · <a href="{prefix}service-reprogrammation.html" class="hover:text-zinc-300 hover:underline">Reprog moteur</a> · <a href="{prefix}service-antipollution.html" class="hover:text-zinc-300 hover:underline">Anti-pollution</a> · <a href="{prefix}zone-intervention.html" class="hover:text-zinc-300 hover:underline">Zone Lyon &amp; métropole</a> · <a href="{prefix}index.html#contact" class="hover:text-zinc-300 hover:underline">Contact</a>.</p>
+        <p class="mt-2 text-sm text-zinc-400"><a href="{prefix}service-diagnostic.html" class="text-racing hover:underline">Diagnostic</a> · <a href="{prefix}service-abs.html" class="hover:text-zinc-300 hover:underline">Bloc ABS</a> · <a href="{prefix}service-mecanique-entretien.html" class="hover:text-zinc-300 hover:underline">Mécanique &amp; Entretien</a> · <a href="{prefix}service-carrosserie-devis-photo.html" class="hover:text-zinc-300 hover:underline">Carrosserie &amp; Devis Photo</a> · <a href="{prefix}service-ecu-clonage.html" class="hover:text-zinc-300 hover:underline">Calculateurs ECU/BSI</a> · <a href="{prefix}zone-intervention.html" class="hover:text-zinc-300 hover:underline">Zone Lyon &amp; métropole</a> · <a href="{prefix}index.html#contact" class="hover:text-zinc-300 hover:underline">Contact</a>.</p>
         <p class="mt-2 text-sm text-zinc-400"><span class="font-medium text-zinc-300">Services clés auto &amp; électronique&nbsp;:</span> <a href="{prefix}services/reproduction-cles-auto/" class="hover:text-zinc-300 hover:underline">Reproduction de clés</a> · <a href="{prefix}services/perte-totale-cles-lyon/" class="hover:text-zinc-300 hover:underline">Perte totale de clés</a> · <a href="{prefix}services/ouverture-vehicule-sans-cle/" class="hover:text-zinc-300 hover:underline">Ouverture de véhicule</a> · <a href="{prefix}services/programmation-electronique-ecu/" class="hover:text-zinc-300 hover:underline">Programmation ECU</a> · <a href="{prefix}services/" class="hover:text-zinc-300 hover:underline">Tous les services clés</a>.</p>
       </div>
       <div class="flex flex-col items-start gap-3 sm:items-end">
@@ -186,7 +180,7 @@ LEGAL = """
     <section class="border-b border-white/5 bg-zinc-950 py-10 sm:py-12" aria-label="Mention légale">
       <div class="mx-auto max-w-3xl px-4 sm:px-6">
         <p class="text-xs leading-relaxed text-zinc-400">
-          <strong class="font-medium text-zinc-300">Mention légale&nbsp;:</strong> la modification ou la désactivation de systèmes antipollution (AdBlue, SCR, FAP, EGR…) et toute reprogrammation moteur (stage, flexfuel) est strictement réservée à un usage <strong class="font-medium text-zinc-300">hors voie publique</strong> — circuit, piste privée ou usage professionnel hors route ouverte à la circulation. L'utilisation d'un véhicule modifié sur la voie publique est interdite par la réglementation en vigueur. Mecanoo informe ses clients de ces contraintes légales avant toute intervention.
+          <strong class="font-medium text-zinc-300">Mention légale&nbsp;:</strong> toute intervention sur un véhicule est réalisée dans le respect de la réglementation en vigueur. Mecanoo informe ses clients des contraintes légales applicables avant chaque prestation.
         </p>
       </div>
     </section>
@@ -217,11 +211,10 @@ HERO_IMAGES = {
     "service-reset-airbag-crash": ("images/service_electronique.jpg", 1344, 756),
     "service-modules-electroniques": ("images/service_electronique.jpg", 1344, 756),
     "service-suppression-options": ("images/service_electronique.jpg", 1344, 756),
-    "service-adblue": ("images/service_electronique.jpg", 1344, 756),
     "programmation-electronique-ecu": ("images/service_electronique.jpg", 1344, 756),
 }
 
-# Repli : photo générique du garage (diagnostic, ABS, reprog, zone, accueil…).
+# Repli : photo générique du garage (diagnostic, ABS, zone, accueil…).
 DEFAULT_HERO_IMAGE = ("images/seo-reparation-voiture-lyon_1.jpg", 1264, 848)
 
 # ---------------------------------------------------------------------------
@@ -282,7 +275,7 @@ SERVICES = [
     {
         "file": "service-abs.html",
         "slug": "service-abs",
-        "active": "abs",
+        "active": "diagnostic",
         "parent_label": "Diagnostic électronique",
         "parent_url": "service-diagnostic.html",
         "hub_url": "service-diagnostic.html",
@@ -356,7 +349,7 @@ SERVICES = [
     {
         "file": "service-mecanique-entretien.html",
         "slug": "service-mecanique-entretien",
-        "active": None,
+        "active": "mc",
         "legal": False,
         "parent_label": None,
         "parent_url": None,
@@ -432,7 +425,7 @@ SERVICES = [
     {
         "file": "service-carrosserie-devis-photo.html",
         "slug": "service-carrosserie-devis-photo",
-        "active": None,
+        "active": "mc",
         "legal": False,
         "parent_label": None,
         "parent_url": None,
@@ -442,12 +435,12 @@ SERVICES = [
         "badge": "carrosserie peinture Lyon — cabine de peinture &amp; four, devis photo WhatsApp",
         "icon": "sparkles",
         "h1": "Carrosserie &amp; peinture à Lyon — cabine de peinture &amp; devis photo",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Carrosserie peinture Lyon</strong>&nbsp;: tous les travaux en atelier à Lyon grâce à notre <strong class=\"font-semibold text-zinc-200\">cabine de peinture professionnelle (four)</strong> — peinture complète et raccords teinte constructeur, portières, ailes, capots, pare-chocs avant/arrière et bas de caisse, tôlerie, redressage et débosselage. <strong class=\"font-semibold text-zinc-200\">Devis rapide par photo sur WhatsApp au 06 03 43 99 54</strong> ou via le formulaire, puis prise en charge exclusivement en garage à Lyon, sans déplacement.",
+        "hero": "<strong class=\"font-semibold text-zinc-200\">Carrosserie peinture Lyon</strong>&nbsp;: tous les travaux en atelier à Lyon grâce à notre <strong class=\"font-semibold text-zinc-200\">cabine de peinture professionnelle (four)</strong> — peinture complète et raccords teinte constructeur, portières, ailes, capots, pare-chocs avant/arrière et bas de caisse, tôlerie, redressage et débosselage. <strong class=\"font-semibold text-zinc-200\">Devis rapide par photo sur WhatsApp</strong> ou via le formulaire, puis prise en charge exclusivement en garage à Lyon, sans déplacement.",
         "title": "Carrosserie Peinture Lyon — cabine &amp; devis photo | Mecanoo",
         "description": "Carrosserie peinture Lyon : cabine de peinture (four), peinture complète, réparation portière et pare-chocs, tôlerie — devis WhatsApp rapide par photo.",
         "keywords": "carrosserie Lyon, carrosserie peinture Lyon, cabine de peinture Lyon, peinture complète voiture Lyon, réparation portière et pare-chocs Lyon, carrosserie par photo WhatsApp, devis WhatsApp rapide",
         "og_title": "Carrosserie peinture Lyon — cabine de peinture &amp; devis photo | Mecanoo",
-        "og_description": "Cabine de peinture à Lyon : peinture complète, portières, pare-chocs, tôlerie. Devis carrosserie par photo sur WhatsApp au 06 03 43 99 54 — atelier à Lyon uniquement.",
+        "og_description": "Cabine de peinture à Lyon : peinture complète, portières, pare-chocs, tôlerie. Devis carrosserie par photo sur WhatsApp — atelier à Lyon uniquement.",
         "service_name": "Carrosserie, peinture &amp; devis photo Lyon",
         "service_type": "Carrosserie et peinture en cabine (four), tôlerie, redressage, débosselage, remplacement d'éléments et devis par photo — atelier à Lyon",
         "step3": "Devis validé puis prise en charge exclusivement en garage à Lyon : préparation, peinture en cabine (four), tôlerie et remontage.",
@@ -457,7 +450,7 @@ SERVICES = [
             ("Peinture complète &amp; raccords", "Peinture générale du véhicule en cabine (four) et raccords à la teinte constructeur.", "sparkles"),
             ("Portières, ailes &amp; capots", "Remplacement et réparation des éléments : portières, ailes, capots, pare-chocs avant/arrière et bas de caisse.", "car"),
             ("Tôlerie &amp; débosselage", "Redressage, débosselage, rayures profondes, impacts et chocs — remise en état esthétique complète.", "tool"),
-            ("Devis photo WhatsApp", "Envoyez vos images au 06 03 43 99 54 ou utilisez le formulaire — estimation rapide avant prise en charge au garage.", "message-circle"),
+            ("Devis photo WhatsApp", "Envoyez vos images par WhatsApp ou utilisez le formulaire — estimation rapide avant prise en charge au garage.", "message-circle"),
         ],
         "solution_title": "Carrosserie &amp; peinture en cabine à Lyon",
         "solution_intro": "Notre atelier lyonnais réalise <strong class=\"font-semibold text-zinc-200\">tous les travaux de carrosserie et peinture</strong> : cabine de peinture (four) pour la peinture complète et les raccords, tôlerie, redressage, débosselage, remplacement de portières, ailes, capots, pare-chocs et bas de caisse. Prise en charge exclusivement en garage, sans déplacement.",
@@ -469,9 +462,9 @@ SERVICES = [
         ],
         "faq_intro": "« carrosserie peinture Lyon », « cabine de peinture Lyon », « peinture complète voiture Lyon », « devis carrosserie photo WhatsApp »",
         "faqs": [
-            ("Faites-vous la peinture complète d'un véhicule à Lyon ?", "Oui : peinture complète et raccords à la teinte constructeur réalisés en cabine de peinture professionnelle (four) dans notre atelier à Lyon. Devis rapide par photo sur WhatsApp au 06 03 43 99 54 ou via le formulaire."),
+            ("Faites-vous la peinture complète d'un véhicule à Lyon ?", "Oui : peinture complète et raccords à la teinte constructeur réalisés en cabine de peinture professionnelle (four) dans notre atelier à Lyon. Devis rapide par photo sur WhatsApp ou via le formulaire."),
             ("Réparez-vous portières, ailes et pare-chocs ?", "Oui : remplacement et réparation des portières, ailes, capots, pare-chocs avant et arrière, bas de caisse, ainsi que tôlerie, redressage et débosselage des rayures profondes et impacts — exclusivement en garage à Lyon."),
-            ("Comment obtenir un devis carrosserie rapide ?", "Envoyez vos photos sur WhatsApp au 06 03 43 99 54 (le lien ouvre la conversation, vous joignez les images vous-même) ou utilisez le formulaire en ligne. Prévoyez une vue d'ensemble et un gros plan du dégât — estimation sous 24 h en général, puis prise en charge en atelier, sans déplacement."),
+            ("Comment obtenir un devis carrosserie rapide ?", "Envoyez vos photos sur WhatsApp (le lien ouvre la conversation, vous joignez les images vous-même) ou utilisez le formulaire en ligne. Prévoyez une vue d'ensemble et un gros plan du dégât — estimation sous 24 h en général, puis prise en charge en atelier, sans déplacement."),
         ],
         "wa_text": "Bonjour%2C%20je%20souhaite%20un%20devis%20carrosserie%20%C3%A0%20Lyon.%20Voici%20les%20photos%20de%20mon%20v%C3%A9hicule%20%3A",
         "img_alt": "Cabine de peinture automobile à Lyon — carrosserie et peinture complète, pare-chocs en cours de raccord, devis photo WhatsApp",
@@ -491,7 +484,7 @@ SERVICES = [
         "reassurance": [
             ("sparkles", "Cabine de peinture (four)", "Peinture complète et raccords à la teinte constructeur en atelier à Lyon."),
             ("tool", "Tôlerie &amp; débosselage", "Redressage, impacts, rayures profondes et remise en état esthétique."),
-            ("timer", "Devis WhatsApp rapide", "Photos au 06 03 43 99 54 ou formulaire — réponse sous 24 h en général."),
+            ("timer", "Devis WhatsApp rapide", "Photos par WhatsApp ou formulaire — réponse sous 24 h en général."),
             ("map-pin", "Garage à Lyon uniquement", "Vous venez à l'atelier ; aucun déplacement pour la carrosserie."),
         ],
         "process_kicker": "Du devis à la réparation",
@@ -499,14 +492,14 @@ SERVICES = [
         "process_intro": "Les photos se transmettent dans la conversation WhatsApp (ou via le formulaire pour la demande écrite), puis la réparation se fait intégralement en cabine et en atelier à Lyon.",
         "process": [
             ("Photographier", "sparkles", "Vue d'ensemble du véhicule avec la plaque, puis gros plan du dégât à la lumière du jour."),
-            ("Devis WhatsApp", "message-circle", "Ouvrez le bouton pré-rempli et joignez vos images au 06 03 43 99 54 — estimation rapide, sans engagement."),
+            ("Devis WhatsApp", "message-circle", "Ouvrez le bouton pré-rempli et joignez vos images sur WhatsApp — estimation rapide, sans engagement."),
             ("Prise en charge au garage", "car", "Vous amenez le véhicule à notre atelier à Lyon : tôlerie, redressage, débosselage et préparation."),
             ("Peinture en cabine (four)", "sparkles", "Peinture complète ou raccords teinte constructeur en cabine, remontage et contrôle final avant restitution."),
         ],
         "cta": {
             "kicker": "Un dégât ou une peinture à refaire&nbsp;? Envoyez vos photos",
             "title": "Carrosserie peinture Lyon : cabine de peinture et tous travaux en atelier.",
-            "text": "Portière, aile, capot, pare-chocs, bas de caisse, rayure profonde ou peinture complète — <strong class=\"font-semibold text-zinc-200\">devis rapide par photo sur WhatsApp au 06 03 43 99 54</strong> ou via le formulaire, puis réparation exclusivement en garage à Lyon.",
+            "text": "Portière, aile, capot, pare-chocs, bas de caisse, rayure profonde ou peinture complète — <strong class=\"font-semibold text-zinc-200\">devis rapide par photo sur WhatsApp</strong> ou via le formulaire, puis réparation exclusivement en garage à Lyon.",
             "points": ["Cabine de peinture (four)", "Peinture complète &amp; raccords", "Devis WhatsApp rapide", "Atelier à Lyon — sans déplacement"],
         },
     },
@@ -589,273 +582,9 @@ SERVICES = [
         },
     },
     {
-        "file": "service-immo-off.html",
-        "slug": "service-immo-off",
-        "active": "ecu",
-        "parent_label": "Calculateurs ECU/BSI",
-        "parent_url": "service-ecu-clonage.html",
-        "hub_url": "service-ecu-clonage.html",
-        "hub_label": "Programmation calculateurs",
-        "breadcrumb": "Immo Off — Lyon",
-        "badge": "immo off Lyon — antidémarrage ECU/BSI 69",
-        "icon": "lock",
-        "h1": "Immo Off &amp; suppression antidémarrage à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Immo off Lyon</strong>, problème antidémarrage, ECU ou BSI verrouillé&nbsp;? Suppression immobiliseur par reprogrammation avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — dépannage électronique sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
-        "title": "Immo Off Lyon — Suppression antidémarrage | Mecanoo",
-        "description": "Immo off à Lyon : suppression antidémarrage et reprogrammation immobiliseur ECU/BSI. Véhicule ne démarre plus — Lyon et sa métropole (69).",
-        "keywords": "immo off Lyon, suppression antidémarrage Lyon, reprogrammation immo 69, dépannage immobiliseur ECU BSI Rhône",
-        "og_title": "Immo Off Lyon | Mecanoo",
-        "og_description": "Suppression antidémarrage et immo off ECU/BSI sur Lyon et le 69.",
-        "service_name": "Immo Off Lyon",
-        "problem_title": "Les problèmes d'antidémarrage (immo)",
-        "problem_intro": "Véhicule qui ne démarre plus, clé non reconnue, ECU/BSI remplacé sans codage ou panne circuit immobiliseur — le diagnostic valise identifie le calculateur fautif.",
-        "problems": [
-            ("Véhicule ne démarre plus", "Clé reconnue mais moteur coupé immédiatement — voyant immo.", "lock"),
-            ("ECU / BSI remplacé", "Calculateur neuf non synchronisé avec clés et immobiliseur.", "cpu"),
-            ("Panne circuit immo", "Transpondeur, antenne, câblage ou BSI défaillant.", "alert-triangle"),
-            ("Codage concession", "Devis élevé et délais pour simple synchronisation immo.", "euro"),
-        ],
-        "solution_title": "Immo Off par reprogrammation FoxFlash",
-        "solution_intro": "Suppression logicielle de l'immobiliseur dans ECU/BSI — démarrage sans blocage immo, solution définitive.",
-        "solution_points": [
-            "Immo off ECU et/ou BSI selon architecture",
-            "Dépannage après remplacement calculateur",
-            "Peugeot, Citroën, Renault, VAG, BMW…",
-            "Intervention Lyon, métropole, Rhône (69)",
-        ],
-        "faq_intro": "« immo off Lyon », « suppression antidémarrage Lyon », « reprogrammation immo 69 »",
-        "faqs": [
-            ("Mon véhicule ne démarre plus à cause de l'immo : que faire à Lyon ?", "Diagnostic valise d'abord. Si immo HS ou ECU remplacé, immo off par reprogrammation est souvent la solution la plus rapide."),
-            ("L'immo off est-il définitif ?", "Oui : suppression gravée dans le calculateur — le véhicule démarre sans vérification immobiliseur."),
-            ("Faites-vous l'immo off sur Peugeot et Citroën dans le 69 ?", "Oui : PSA (ECU + BSI), Renault, VAG et autres — sur Lyon et métropole."),
-        ],
-        "wa_text": "Bonjour%2C%20immo%20off%20Lyon",
-        "img_alt": "Immo off Lyon — suppression antidémarrage ECU/BSI Rhône 69",
-    },
-    {
-        "file": "service-stage1.html",
-        "slug": "service-stage1",
-        "active": "reprog",
-        "parent_label": "Reprogrammation moteur",
-        "parent_url": "service-reprogrammation.html",
-        "hub_url": "service-reprogrammation.html",
-        "hub_label": "Reprogrammation moteur",
-        "breadcrumb": "Reprogrammation Stage 1 — Lyon",
-        "badge": "stage 1 Lyon — reprog moteur 69",
-        "icon": "zap",
-        "h1": "Reprogrammation Stage 1 &amp; gain de puissance à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Reprogrammation stage 1 Lyon</strong>, reprog moteur ou gain de puissance/couple&nbsp;? Cartographie optimisée avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — diesel et essence sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
-        "title": "Stage 1 Lyon — Reprogrammation moteur | Mecanoo",
-        "description": "Stage 1 à Lyon : reprogrammation moteur sur mesure, +20 à +40 ch, +40 à +80 Nm. Cartographie FoxFlash — Lyon et sa métropole (69).",
-        "keywords": "reprogrammation stage 1 Lyon, reprog moteur Lyon, gain puissance 69, tuning automobile Rhône",
-        "og_title": "Reprogrammation Stage 1 Lyon | Mecanoo",
-        "og_description": "Stage 1 : gain de puissance et couple sur Lyon et le 69 avec FoxFlash.",
-        "service_name": "Reprogrammation Stage 1 Lyon",
-        "problem_title": "Pourquoi une reprogrammation Stage 1 ?",
-        "problem_intro": "Les constructeurs laissent une marge dans la cartographie d'origine — exploitable en toute sécurité avec les bons outils.",
-        "problems": [
-            ("Manque de reprise", "Accélération fade, manque de couple à bas régime en usage quotidien.", "gauge"),
-            ("Consommation élevée", "Moteur sous-exploité — consommation non optimale en conduite normale.", "fuel"),
-            ("Marge constructeur", "Carto d'origine volontairement bridée pour normes et fiabilité marketing.", "cpu"),
-            ("Reprog générique risquée", "Fichiers bas de gamme = risque moteur. FoxFlash = cartographies fiables.", "shield-alert"),
-        ],
-        "solution_title": "Stage 1 FoxFlash — puissance &amp; couple optimisés",
-        "solution_intro": "Modification cartographie injection, turbo, couple — gains typiques +20 à +40 ch selon motorisation.",
-        "solution_points": [
-            "Stage 1 sur mesure — pas de fichier générique",
-            "Gains puissance ET couple, meilleure réponse",
-            "Essence et diesel : PSA, VAG, BMW, Mercedes, Renault…",
-            "Lyon, métropole, Rhône (69) — devis après modèle",
-        ],
-        "faq_intro": "« reprogrammation stage 1 Lyon », « reprog moteur Lyon », « gain puissance 69 »",
-        "faqs": [
-            ("Combien de chevaux gagne-t-on avec un stage 1 à Lyon ?", "Typiquement +20 à +40 ch et +40 à +80 Nm selon motorisation. Devis personnalisé après modèle."),
-            ("La reprogrammation stage 1 est-elle fiable ?", "Oui avec FoxFlash et cartographies adaptées — paramètres dans les limites mécaniques du moteur."),
-            ("Proposez-vous stage 1 sur diesel Peugeot / Citroën dans le 69 ?", "Oui : BlueHDi, HDi, TDI, dCi… intervention sur Lyon et métropole."),
-        ],
-        "wa_text": "Bonjour%2C%20stage%201%20Lyon",
-        "img_alt": "Reprogrammation stage 1 Lyon — gain puissance moteur Rhône 69",
-    },
-    {
-        "file": "service-flexfuel.html",
-        "slug": "service-flexfuel",
-        "active": "reprog",
-        "parent_label": "Reprogrammation moteur",
-        "parent_url": "service-reprogrammation.html",
-        "hub_url": "service-reprogrammation.html",
-        "hub_label": "Reprogrammation moteur",
-        "breadcrumb": "Conversion Éthanol E85 — Lyon",
-        "badge": "flexfuel E85 Lyon — conversion éthanol 69",
-        "icon": "fuel",
-        "h1": "Reprogrammation Flexfuel E85 &amp; conversion Éthanol à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Reprogrammation E85 Lyon</strong>, conversion flexfuel ou passage à l'éthanol&nbsp;? Cartographie Flex Fuel avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — roulez SP95/E85 indifféremment, économies à la pompe sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
-        "title": "Conversion E85 Lyon — Flexfuel sans boîtier | Mecanoo",
-        "description": "Conversion éthanol E85 à Lyon : cartographie Flex Fuel intégrée au calculateur, sans boîtier. Roulez E85 et SP95 — Lyon et sa métropole (69).",
-        "keywords": "reprogrammation E85 Lyon, flexfuel Lyon, conversion éthanol 69, passage E85 Rhône",
-        "og_title": "Reprogrammation Flexfuel E85 Lyon | Mecanoo",
-        "og_description": "Flexfuel E85 : conversion éthanol par reprogrammation sur Lyon et le 69.",
-        "service_name": "Reprogrammation Flexfuel E85 Lyon",
-        "problem_title": "Pourquoi passer en Flexfuel E85 ?",
-        "problem_intro": "L'E85 coûte ~40 % moins cher que le SP95-10 — la reprogrammation Flex Fuel permet de rouler indifféremment E85 ou essence.",
-        "problems": [
-            ("Carburant cher", "SP95/SP98 en hausse constante — E85 ~0,85 €/L en station.", "euro"),
-            ("Kit flexfuel classique", "Boîtier additif = coût pièce + pose + parfois défauts sonde.", "box"),
-            ("Compatibilité moteur", "Tous moteurs essence ne supportent pas l'E85 sans reprogrammation.", "cpu"),
-            ("Reprog nécessaire", "Cartographie adaptée pour démarrage à froid et mélange optimal E85/SP95.", "settings"),
-        ],
-        "solution_title": "Flex Fuel FoxFlash — E85 + essence sans boîtier",
-        "solution_intro": "Reprogrammation calculateur pour détection automatique E85/essence — pas de boîtier additif, solution intégrée.",
-        "solution_points": [
-            "Reprog Flex Fuel intégrée au calculateur",
-            "Roulez E85, SP95 ou mélange indifféremment",
-            "Économies significatives à la pompe",
-            "Essence turbo et atmo : PSA, VAG, BMW, Ford… Lyon 69",
-        ],
-        "faq_intro": "« reprogrammation E85 Lyon », « flexfuel Lyon », « conversion éthanol 69 »",
-        "faqs": [
-            ("Mon véhicule peut-il passer en E85 à Lyon ?", "La plupart des essence turbo et certains atmo — faisabilité après marque, modèle, année. Devis gratuit."),
-            ("Faut-il un boîtier flexfuel en plus de la reprogrammation ?", "Non : la reprog FoxFlash intègre la gestion Flex Fuel directement dans le calculateur."),
-            ("Quelle économie avec l'E85 dans le Rhône (69) ?", "E85 ~40 % moins cher que SP95. Surconsommation ~15-25 % — économie nette significative."),
-        ],
-        "wa_text": "Bonjour%2C%20flexfuel%20E85%20Lyon",
-        "img_alt": "Reprogrammation flexfuel E85 Lyon — conversion éthanol Rhône 69",
-    },
-    {
-        "file": "service-fap.html",
-        "slug": "service-fap",
-        "active": "antipollution",
-        "parent_label": "Solutions anti-pollution",
-        "parent_url": "service-antipollution.html",
-        "hub_url": "service-antipollution.html",
-        "hub_label": "Solutions anti-pollution",
-        "breadcrumb": "Suppression FAP — Lyon",
-        "badge": "suppression FAP Lyon — FAP 69",
-        "icon": "filter",
-        "h1": "Suppression FAP &amp; solution filtre à particules à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Suppression FAP Lyon</strong>, filtre à particules saturé ou régénération impossible&nbsp;? Reprogrammation logicielle définitive du FAP / DPF avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — évitez le remplacement à 1 500 €+ en concession sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
-        "title": "Suppression FAP Lyon — Filtre à particules | Mecanoo",
-        "description": "Suppression FAP à Lyon : filtre à particules saturé, régénérations ratées, voyant allumé. Reprogrammation définitive — Lyon et sa métropole (69).",
-        "keywords": "suppression FAP Lyon, filtre à particules Lyon, décalaminage FAP 69, reprogrammation DPF Rhône",
-        "og_title": "Suppression FAP Lyon | Mecanoo",
-        "og_description": "Filtre à particules saturé ? Solution électronique FAP / DPF sur Lyon et le 69.",
-        "service_name": "Suppression FAP Lyon",
-        "problem_title": "Les problèmes de filtre à particules (FAP / DPF)",
-        "problem_intro": "Voyant FAP, perte de puissance, régénération ratée ou conduite urbaine qui colmate le filtre rapidement.",
-        "problems": [
-            ("FAP saturé / colmaté", "Régénération impossible, mode dégradé, perte de puissance importante.", "filter"),
-            ("Voyant FAP allumé", "Défaut antipollution récurrent malgré nettoyage ou décalaminage.", "alert-triangle"),
-            ("Conduite urbaine", "Trajets courts empêchent la régénération — colmatage rapide du DPF.", "map-pin"),
-            ("Remplacement coûteux", "Nouveau FAP + capteurs : 1 200 à 2 500 € en concession.", "euro"),
-        ],
-        "solution_title": "Suppression FAP par reprogrammation FoxFlash",
-        "solution_intro": "Désactivation logicielle définitive du FAP dans le calculateur — plus de régénération, plus de voyant, conduite normale.",
-        "solution_points": [
-            "Suppression FAP 69 par reprogrammation calculateur",
-            "Fin des cycles de régénération et voyants récurrents",
-            "Diesel Peugeot, Citroën, Renault, VW, BMW, Mercedes…",
-            "Intervention Lyon, métropole et Rhône sur rendez-vous",
-        ],
-        "faq_intro": "« suppression FAP Lyon », « filtre à particules saturé 69 », « décalaminage FAP Lyon »",
-        "faqs": [
-            ("Mon voyant FAP est allumé sur Lyon : que faire ?", "Diagnostic valise d'abord. Si FAP colmaté ou HS, reprogrammation définitive souvent plus économique que remplacement."),
-            ("La suppression FAP est-elle définitive ?", "Oui : modification gravée dans le calculateur via FoxFlash — pas un simple effacement temporaire."),
-            ("Intervenez-vous sur diesel Peugeot et Citroën pour le FAP dans le 69 ?", "Oui : BlueHDi, HDi, et autres motorisations diesel courantes sur Lyon et métropole."),
-        ],
-        "wa_text": "Bonjour%2C%20suppression%20FAP%20Lyon",
-        "img_alt": "Suppression FAP Lyon — filtre à particules diesel Rhône 69",
-    },
-    {
-        "file": "service-egr.html",
-        "slug": "service-egr",
-        "active": "antipollution",
-        "parent_label": "Solutions anti-pollution",
-        "parent_url": "service-antipollution.html",
-        "hub_url": "service-antipollution.html",
-        "hub_label": "Solutions anti-pollution",
-        "breadcrumb": "Suppression EGR — Lyon",
-        "badge": "suppression EGR Lyon — vanne EGR 69",
-        "icon": "wind",
-        "h1": "Suppression EGR &amp; vanne EGR bloquée à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Suppression EGR Lyon</strong>, vanne EGR bloquée ou encrassée&nbsp;? Reprogrammation logicielle définitive + option démontage vanne — solution durable avec <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> sur Lyon et le Rhône <strong class=\"font-semibold text-zinc-200\">(69)</strong>.",
-        "title": "Suppression EGR Lyon — Vanne EGR bloquée | Mecanoo",
-        "description": "Suppression EGR à Lyon : vanne EGR bloquée, encrassement, codes défaut. Reprogrammation logicielle définitive — Lyon et sa métropole (69).",
-        "keywords": "suppression EGR Lyon, vanne EGR bloquée Lyon, reprogrammation EGR 69, dépannage EGR Rhône",
-        "og_title": "Suppression EGR Lyon | Mecanoo",
-        "og_description": "Vanne EGR bloquée ? Suppression EGR par reprogrammation sur Lyon et le 69.",
-        "service_name": "Suppression EGR Lyon",
-        "problem_title": "Les problèmes de vanne EGR",
-        "problem_intro": "Encrassement, blocage en position ouverte/fermée, perte de puissance et surconsommation sur diesel.",
-        "problems": [
-            ("Vanne EGR bloquée", "Encrassement carbone, vanne grippée — perte de puissance et fumée noire.", "wind"),
-            ("Voyant antipollution", "Défaut EGR récurrent, mode dégradé, ratés à l'accélération.", "alert-triangle"),
-            ("Nettoyage temporaire", "Démontage/nettoyage vanne — problème revient en quelques mois.", "refresh-cw"),
-            ("Remplacement vanne EGR", "Pièce + main-d'œuvre : 400 à 900 €, sans traiter la cause.", "euro"),
-        ],
-        "solution_title": "Suppression EGR par reprogrammation FoxFlash",
-        "solution_intro": "Désactivation logicielle de la vanne EGR dans le calculateur — plus de défauts, plus d'encrassement EGR.",
-        "solution_points": [
-            "Suppression EGR 69 — reprogrammation définitive calculateur",
-            "Option démontage / obturation vanne EGR",
-            "Diesel toutes marques : PSA, Renault, VAG, BMW…",
-            "Intervention Lyon, Villeurbanne, Vénissieux, Rhône",
-        ],
-        "faq_intro": "« suppression EGR Lyon », « vanne EGR bloquée Lyon », « reprogrammation EGR 69 »",
-        "faqs": [
-            ("Ma vanne EGR est bloquée : reprogrammation ou remplacement à Lyon ?", "La reprogrammation définitive traite la cause logicielle. Souvent plus durable et économique que remplacer la vanne."),
-            ("La suppression EGR améliore-t-elle les performances ?", "Oui : moins d'encrassement admission, meilleure réponse moteur — surtout sur diesel encrassés."),
-            ("Intervenez-vous sur Peugeot 308 / Citroën C4 EGR dans le 69 ?", "Oui : HDi, BlueHDi et autres diesel PSA très courants sur Lyon et métropole."),
-        ],
-        "wa_text": "Bonjour%2C%20suppression%20EGR%20Lyon",
-        "img_alt": "Suppression EGR Lyon — vanne EGR bloquée Rhône 69",
-    },
-    {
-        "file": "service-adblue.html",
-        "slug": "service-adblue",
-        "active": "antipollution",
-        "parent_label": "Solutions anti-pollution",
-        "parent_url": "service-antipollution.html",
-        "hub_url": "service-antipollution.html",
-        "hub_label": "Solutions anti-pollution",
-        "breadcrumb": "AdBlue / SCR — Lyon",
-        "badge": "problème AdBlue Lyon — Rhône 69",
-        "icon": "alert-triangle",
-        "h1": "Dépannage &amp; solution électronique AdBlue / SCR à Lyon",
-        "hero": "<strong class=\"font-semibold text-zinc-200\">Problème AdBlue Lyon</strong>, <strong class=\"font-semibold text-zinc-200\">défaut antipollution Peugeot Citroën</strong> ou voyant SCR récurrent&nbsp;? Reprogrammation logicielle définitive avec outils <strong class=\"font-semibold text-zinc-200\">FoxFlash</strong> — alternative aux devis exorbitants en concession sur Lyon et le <strong class=\"font-semibold text-zinc-200\">69</strong>.",
-        "title": "Dépannage AdBlue Lyon — Défaut SCR | Mecanoo",
-        "description": "Problème AdBlue à Lyon : défaut SCR, voyant antipollution, pompe et injecteur. Suppression logicielle AdBlue — Lyon et sa métropole (69).",
-        "keywords": "problème AdBlue Lyon, défaut antipollution Peugeot Citroën Lyon, suppression AdBlue 69, dépannage SCR Lyon",
-        "og_title": "Dépannage AdBlue / SCR Lyon | Mecanoo",
-        "og_description": "Problème AdBlue Lyon, défaut antipollution Peugeot Citroën, solution SCR sur le Rhône (69).",
-        "service_name": "Dépannage AdBlue / SCR Lyon",
-        "problem_title": "Le problème AdBlue / SCR",
-        "problem_intro": "Compteur bloqué, réservoir déformé, injecteur bouché ou devis concession à plusieurs milliers d'euros — le système SCR touche surtout les diesel récents.",
-        "problems": [
-            ("Compteur kilométrique bloqué", "Message « démarrage impossible dans X km », mode dégradé, véhicule immobilisé.", "gauge"),
-            ("Réservoir AdBlue déformé", "Fissures, fuites, remplacement seul &gt; 1 500 € en concession.", "droplets"),
-            ("Injecteur AdBlue bouché", "Cristallisation urée, sonde NOx HS, défaut antipollution permanent.", "syringe"),
-            ("Frais exorbitants concession", "Devis 2 000 à 4 000 € sans garantie de fiabilité long terme.", "euro"),
-        ],
-        "solution_title": "Reprogrammation définitive FoxFlash",
-        "solution_intro": "Suppression AdBlue 69 par reprogrammation calculateur — plus de voyants, compteur débloqué, fin des recharges d'urée.",
-        "solution_points": [
-            "Suppression AdBlue 69 par reprogrammation définitive",
-            "Outils officiels FoxFlash — pas un simple effacement de défauts",
-            "Peugeot, Citroën, DS, Renault, VW, BMW, Mercedes…",
-            "Intervention Lyon, Villeurbanne, Vénissieux, métropole 69",
-        ],
-        "faq_intro": "« problème AdBlue Lyon », « défaut antipollution Peugeot Citroën Lyon », « suppression AdBlue 69 »",
-        "faqs": [
-            ("Quels symptômes d'un problème AdBlue sur Peugeot ou Citroën à Lyon ?", "Voyant antipollution, compteur bloqué, mode dégradé, injecteur bouché. Très fréquent sur BlueHDi / HDi PSA après 80 000 km."),
-            ("Combien coûte une réparation AdBlue en concession vs solution électronique 69 ?", "Concession : 2 000 à 4 000 €. Mecanoo : reprogrammation FoxFlash bien plus économique sur devis."),
-            ("Proposez-vous une suppression AdBlue définitive sur Lyon et le 69 ?", "Oui : reprogrammation définitive via FoxFlash, intervention métropole lyonnaise. Devis après diagnostic."),
-        ],
-        "wa_text": "Bonjour%2C%20probl%C3%A8me%20AdBlue%20Lyon",
-        "img_alt": "Diagnostic AdBlue à Lyon — calculateur SCR et électronique moteur sur l'établi, Rhône 69",
-    },
-    {
         "file": "service-cle-voiture.html",
         "slug": "service-cle-voiture",
-        "active": "ecu",
+        "active": "keys",
         "parent_label": None,
         "parent_url": None,
         "hub_url": "service-ecu-clonage.html",
@@ -899,7 +628,6 @@ SERVICES = [
         "img_alt": "Duplication et programmation de clé de voiture à Lyon — immobiliseur Rhône 69",
         "related_links": [
             ("service-ecu-clonage.html", "Clonage ECU/BSI &amp; codage VIN"),
-            ("service-immo-off.html", "Suppression d'immobiliseur"),
             ("services/reproduction-cles-auto/", "Reproduction de clés &amp; télécommandes"),
             ("services/perte-totale-cles-lyon/", "Perte totale de clés — création au garage"),
         ],
@@ -975,7 +703,6 @@ SERVICES = [
         "img_alt": "Suppression d'options automobile à Lyon — codage BSI et ECU Rhône 69",
         "related_links": [
             ("service-ecu-clonage.html", "Calculateurs ECU/BSI &amp; codage VIN"),
-            ("service-reprogrammation.html", "Reprog moteur — Stage 1 &amp; E85"),
         ],
         # --- Habillage UI spécifique à la page options (sections optionnelles) ---
         "cards_modern": True,
@@ -1483,7 +1210,7 @@ KEY_SERVICES = [
         "route": "services/programmation-electronique-ecu/",
         "slug": "programmation-electronique-ecu",
         "prefix": "/",
-        "active": "keys",
+        "active": "ecu",
         "legal": False,
         "pillar_blocks": True,
         "parent_label": "Services clés auto",
@@ -1529,7 +1256,6 @@ KEY_SERVICES = [
         "img_alt": "Programmation électronique ECU à Lyon — clonage de calculateurs et réparation sur table Rhône 69",
         "related_links": [
             ("service-ecu-clonage.html", "Clonage ECU/BSI &amp; codage VIN"),
-            ("service-immo-off.html", "Immo off — antidémarrage ECU/BSI"),
             ("services/reproduction-cles-auto/", "Reproduction de clés &amp; télécommandes"),
         ],
         "cards_modern": True,
@@ -2100,7 +1826,7 @@ def gallery_block(s):
           <div class="aspect-[4/5] bg-zinc-900/80">
             <video controls preload="none" playsinline poster="{g}img_2_golf_8.jpeg" aria-label="Vidéo d'une intervention carrosserie sur Volkswagen Golf 8 dans notre atelier de Lyon" class="size-full object-cover object-center">
               <source src="{g}vid_1_golf_8.mp4" type="video/mp4" />
-              Votre navigateur ne prend pas en charge cette vidéo — contactez-nous au 06&nbsp;03&nbsp;43&nbsp;99&nbsp;54.
+              Votre navigateur ne prend pas en charge cette vidéo — contactez-nous depuis la page contact.
             </video>
           </div>
           <figcaption class="px-4 py-3 text-sm text-zinc-400">Golf 8 — vidéo d'intervention carrosserie à Lyon (Rhône 69)</figcaption>
@@ -2149,7 +1875,7 @@ def contact_form_block(s):
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <div class="rounded-3xl border border-white/10 bg-gradient-to-br from-zinc-900/90 to-zinc-950 p-8 sm:p-12">
           <h2 id="devis-heading" class="text-3xl font-bold tracking-tight text-white">Demander un devis carrosserie peinture</h2>
-          <p class="mt-2 max-w-2xl text-zinc-400">Décrivez votre véhicule et le dégât ci-dessous — peinture complète en cabine (four), portière, pare-chocs ou tôlerie. Pour les photos, utilisez le bouton WhatsApp&nbsp;: les images s'ajoutent directement dans la conversation au <strong class="font-semibold text-zinc-200">06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</strong>.</p>
+          <p class="mt-2 max-w-2xl text-zinc-400">Décrivez votre véhicule et le dégât ci-dessous — peinture complète en cabine (four), portière, pare-chocs ou tôlerie. Pour les photos, utilisez le bouton WhatsApp&nbsp;: les images s'ajoutent directement dans la conversation WhatsApp.</p>
           <a href="{wa}" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>Envoyer mes photos sur WhatsApp</a>
           <form data-formspree class="mt-8 grid gap-6 sm:grid-cols-2" action="https://formspree.io/f/xzdddyle" method="post" id="contact-form-carrosserie">
             <input type="hidden" name="_next" value="{SITE}/thank-you.html" />
@@ -2261,7 +1987,7 @@ def build_page(s):
           <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">{s['h1']}</h1>
           <p class="text-lg text-zinc-400">{s['hero']}</p>
           <div class="mt-8 flex flex-wrap gap-4">
-            <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
+            <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>Appeler</a>
 {hero_wa_html}            <a href="{hero_href}"{hero_cta_attrs} class="{hero_cta_cls}">{s.get('hero_cta_label', 'Demander un devis')}{hero_cta_svg}</a>
           </div>{hero_note_html}
         </div>
@@ -2314,276 +2040,6 @@ def hub_breadcrumb(name, prefix=""):
         </ol>"""
 
 
-def build_reprogrammation_hub():
-    """service-reprogrammation.html — Reprogrammation moteur : Stage 1 & E85."""
-    cards = []
-    hub_items = [
-        ("service-stage1.html", "zap", "Stage 1 — puissance &amp; couple", "Reprog moteur sur mesure : gains typiques +20 à +40 ch, meilleure réponse, essence et diesel."),
-        ("service-flexfuel.html", "fuel", "Conversion Éthanol E85 (Flexfuel)", "Cartographie Flex Fuel intégrée au calculateur — E85 / SP95 indifféremment, sans boîtier."),
-    ]
-    for href, icon, title, desc in hub_items:
-        cards.append(HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href))
-
-    other = []
-    other_items = [
-        ("service-ecu-clonage.html", "cpu", "Clonage ECU &amp; programmation ECU/BSI", "Copie firmware, codage VIN, immo off — calculateurs."),
-        ("service-antipollution.html", "filter", "Anti-pollution — FAP, EGR, AdBlue", "Suppressions logicielles définitives FoxFlash."),
-        ("service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte et ABS."),
-    ]
-    for href, icon, title, desc in other_items:
-        other.append(HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href))
-
-    import json
-    faqs = [
-        ("Quelle est la différence entre Stage 1 et conversion E85 ?", "Le Stage 1 optimise la cartographie pour plus de puissance et de couple ; la conversion E85 (flexfuel) adapte la cartographie pour rouler à l'éthanol E85 ou à l'essence indifféremment, sans boîtier additif."),
-        ("La reprogrammation moteur est-elle disponible sur Lyon et la métropole lyonnaise ?", "Oui : Mecanoo intervient sur Lyon et sa métropole (69) avec outils FoxFlash — devis après marque, modèle et motorisation."),
-    ]
-    faq_entities = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]
-    schema = json.dumps({"@context": "https://schema.org", "@graph": [
-        automotive_business_node(),
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{SITE}/"},
-            {"@type": "ListItem", "position": 2, "name": "Reprogrammation moteur Lyon", "item": f"{SITE}/service-reprogrammation.html"},
-        ]},
-        {"@type": "Service", "@id": f"{SITE}/service-reprogrammation.html#service",
-         "serviceType": "Reprogrammation moteur Stage 1 & conversion Éthanol E85 Lyon",
-         "name": "Reprogrammation moteur Stage 1 & Éthanol E85 Lyon",
-         "description": "Reprogrammation moteur Lyon : Stage 1 gain de puissance/couple et conversion éthanol E85 flexfuel par FoxFlash — sans boîtier.",
-         "provider": {"@id": f"{SITE}/#localbusiness"},
-         "areaServed": [{"@type": "AdministrativeArea", "name": "Rhône"}, {"@type": "AdministrativeArea", "name": "Métropole de Lyon"}, {"@type": "City", "name": "Lyon"}],
-         "offers": offer_node(f"{SITE}/service-reprogrammation.html"),
-         "url": f"{SITE}/service-reprogrammation.html"},
-        {"@type": "FAQPage", "mainEntity": faq_entities},
-    ]}, ensure_ascii=False)
-
-    faq_items = "\n".join(
-        f"""          <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
-            <dt class="font-semibold text-white">{q}</dt>
-            <dd class="mt-2 text-zinc-400">{a}</dd>
-          </div>""" for q, a in faqs
-    )
-
-    head = render_head({
-        "description": "Reprogrammation moteur à Lyon : Stage 1 puissance/couple et conversion éthanol E85 sans boîtier, outils FoxFlash — Lyon et sa métropole (69).",
-        "keywords": "reprogrammation moteur Lyon, stage 1 Lyon, conversion E85 Lyon, flexfuel Lyon, reprog ECU 69, reprog moteur Rhône",
-        "title": "Reprogrammation Moteur Lyon — Stage 1 &amp; E85 | Mecanoo",
-        "canonical": f"{SITE}/service-reprogrammation.html",
-        "og_title": "Reprogrammation moteur Lyon — Stage 1 & E85 | Mecanoo",
-        "og_description": "Stage 1 puissance/couple et conversion éthanol E85 flexfuel par FoxFlash — Lyon et sa métropole (69).",
-        "schema": schema,
-    })
-    nav = render_nav("reprog")
-
-    return f"""{head}
-{nav}
-  <main>
-    <nav class="border-b border-white/5 bg-zinc-950/80 px-4 py-3 text-sm text-zinc-500 sm:px-6" aria-label="Fil d'Ariane">
-      <div class="mx-auto max-w-6xl">
-        {hub_breadcrumb('Reprogrammation moteur — Stage 1 &amp; E85')}
-      </div>
-    </nav>
-    <section class="relative overflow-hidden bg-gradient-to-b from-zinc-950 to-ink pb-16 pt-12 sm:pb-24 sm:pt-16 noise-bg">
-      <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-racing/15 to-transparent blur-3xl" aria-hidden="true"></div>
-      <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:grid lg:grid-cols-5 lg:items-center lg:gap-12">
-        <div class="lg:col-span-3">
-          <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#zap"></use></svg>&nbsp;reprogrammation moteur Lyon — Stage 1 &amp; E85</p>
-          <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Reprogrammation moteur — Stage 1 &amp; conversion Éthanol E85 à Lyon</h1>
-          <p class="text-lg text-zinc-400"><strong class="font-semibold text-zinc-200">Reprogrammation moteur Lyon</strong>&nbsp;: <strong class="font-semibold text-zinc-200">Stage 1</strong> (gain de puissance et couple) et <strong class="font-semibold text-zinc-200">conversion Éthanol E85</strong> (flexfuel) intégrée au calculateur — sans boîtier, outils <strong class="font-semibold text-zinc-200">FoxFlash</strong>, intervention sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
-          <div class="mt-8 flex flex-wrap gap-4">
-            <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
-            <a href="https://wa.me/33603439954?text=Bonjour%2C%20reprog%20moteur%20Lyon%20(stage%201%20%2F%20E85)" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
-            <a href="index.html#contact" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">Devis reprog moteur<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
-          </div>
-        </div>
-        <div class="mt-10 lg:col-span-2 lg:mt-0">
-          <figure class="overflow-hidden rounded-2xl border border-white/10">
-            <div class="aspect-[4/5] max-h-[520px] bg-zinc-900/80 sm:aspect-video sm:max-h-none">
-              <img src="images/seo-reparation-voiture-lyon_1.jpg" alt="Reprogrammation moteur Stage 1 et conversion éthanol E85 à Lyon — Mecanoo" width="1264" height="848" loading="eager" decoding="async" class="size-full object-cover object-center" />
-            </div>
-          </figure>
-        </div>
-      </div>
-    </section>
-    <section class="border-y border-white/5 bg-zinc-950 py-14 sm:py-20">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Nos reprogrammations moteur</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Deux spécialités, un seul rendez-vous — cartographies sur mesure FoxFlash, devis après diagnostic valise.</p>
-        <div class="mt-10 grid gap-6 sm:grid-cols-2">
-{chr(10).join(cards)}
-        </div>
-      </div>
-    </section>
-    <section class="border-b border-white/5 bg-ink py-14 sm:py-20">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Autres domaines d'intervention — électronique &amp; diagnostic</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le clonage calculateurs, l'anti-pollution et le diagnostic valise OBD sur Lyon et sa métropole (69).</p>
-        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-{chr(10).join(other)}
-        </div>
-      </div>
-    </section>
-    <section id="faq" class="border-b border-white/5 bg-ink py-20 sm:py-24" aria-labelledby="reprog-faq-heading">
-      <div class="mx-auto max-w-3xl px-4 sm:px-6">
-        <h2 id="reprog-faq-heading" class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Questions fréquentes — reprogrammation moteur Lyon</h2>
-        <p class="mt-4 text-lg text-zinc-400">Recherche Google : « reprogrammation moteur Lyon », « stage 1 Lyon », « conversion E85 Lyon ».</p>
-        <dl class="mt-10 space-y-6">
-{faq_items}
-        </dl>
-      </div>
-    </section>
-{LEGAL}
-    <section class="py-14 sm:py-20">
-      <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
-        <p class="text-lg font-medium text-white">Un devis Stage 1 ou E85 ?</p>
-        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation — réponse sous 24 h en général sur Lyon et sa métropole (69).</p>
-        <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-8 py-3.5 font-semibold text-white transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
-          <a href="https://wa.me/33603439954?text=Bonjour%2C%20reprog%20moteur%20Lyon%20(stage%201%20%2F%20E85)" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-8 py-3.5 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
-          <a href="index.html#contact" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-8 py-3.5 font-semibold text-zinc-200 transition hover:bg-white/10">Formulaire contact<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
-        </div>
-      </div>
-    </section>
-  </main>
-{render_footer("Bonjour%2C%20reprog%20moteur%20Lyon%20(stage%201%20%2F%20E85)")}
-"""
-
-
-def build_antipollution_hub():
-    """service-antipollution.html — Solutions anti-pollution : FAP, EGR, AdBlue."""
-    cards = []
-    hub_items = [
-        ("service-fap.html", "filter", "Suppression FAP", "Filtre à particules saturé, régénération impossible — reprogrammation DPF définitive."),
-        ("service-egr.html", "wind", "Suppression EGR", "Vanne EGR bloquée ou encrassée — désactivation logicielle + option démontage."),
-        ("service-adblue.html", "alert-triangle", "Dépannage AdBlue / SCR", "Défaut antipollution, compteur bloqué, injecteur urée — suppression définitive."),
-    ]
-    for href, icon, title, desc in hub_items:
-        cards.append(HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href))
-
-    other = []
-    other_items = [
-        ("service-ecu-clonage.html", "cpu", "Clonage ECU &amp; programmation ECU/BSI", "Copie firmware, codage VIN, immo off — calculateurs."),
-        ("service-reprogrammation.html", "zap", "Reprog moteur — Stage 1 &amp; E85", "Gain puissance/couple et conversion éthanol flexfuel."),
-        ("service-diagnostic.html", "scan-line", "Diagnostic électronique &amp; valise OBD", "Lecture codes défaut moteur, boîte et ABS."),
-    ]
-    for href, icon, title, desc in other_items:
-        other.append(HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href))
-
-    import json
-    faqs = [
-        ("La suppression FAP / EGR / AdBlue est-elle définitive ?", "Oui : la modification est gravée dans le calculateur via FoxFlash — ce n'est pas un simple effacement temporaire de voyants."),
-        ("Quel est le prix d'une suppression anti-pollution à Lyon ?", "Selon le système (FAP, EGR ou AdBlue) et le véhicule — devis après diagnostic valise. Toujours bien plus économique que le remplacement en concession (souvent 1 200 à 4 000 €)."),
-        ("Intervenez-vous sur Lyon et sa métropole ?", "Oui : Lyon et sa métropole (69) — accueil au garage, devis gratuit avant intervention."),
-    ]
-    faq_entities = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]
-    schema = json.dumps({"@context": "https://schema.org", "@graph": [
-        automotive_business_node(),
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{SITE}/"},
-            {"@type": "ListItem", "position": 2, "name": "Solutions anti-pollution Lyon", "item": f"{SITE}/service-antipollution.html"},
-        ]},
-        {"@type": "Service", "@id": f"{SITE}/service-antipollution.html#service",
-         "serviceType": "Suppression FAP, EGR & AdBlue — solutions anti-pollution Lyon",
-         "name": "Solutions anti-pollution FAP, EGR & AdBlue Lyon",
-         "description": "Solutions anti-pollution Lyon : suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — fin des voyants et des régénérations.",
-         "provider": {"@id": f"{SITE}/#localbusiness"},
-         "areaServed": [{"@type": "AdministrativeArea", "name": "Rhône"}, {"@type": "AdministrativeArea", "name": "Métropole de Lyon"}, {"@type": "City", "name": "Lyon"}],
-         "offers": offer_node(f"{SITE}/service-antipollution.html"),
-         "url": f"{SITE}/service-antipollution.html"},
-        {"@type": "FAQPage", "mainEntity": faq_entities},
-    ]}, ensure_ascii=False)
-
-    faq_items = "\n".join(
-        f"""          <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
-            <dt class="font-semibold text-white">{q}</dt>
-            <dd class="mt-2 text-zinc-400">{a}</dd>
-          </div>""" for q, a in faqs
-    )
-
-    head = render_head({
-        "description": "Solutions anti-pollution à Lyon : suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — fin des voyants. Lyon et sa métropole (69).",
-        "keywords": "suppression FAP EGR AdBlue Lyon, anti-pollution Lyon, FAP DPF 69, vanne EGR Lyon, problème AdBlue Rhône",
-        "title": "Anti-Pollution Lyon — FAP, EGR &amp; AdBlue | Mecanoo",
-        "canonical": f"{SITE}/service-antipollution.html",
-        "og_title": "Solutions anti-pollution Lyon — FAP, EGR, AdBlue | Mecanoo",
-        "og_description": "Suppression définitive FAP, EGR et AdBlue par reprogrammation FoxFlash — Lyon et sa métropole (69).",
-        "schema": schema,
-    })
-    nav = render_nav("antipollution")
-
-    return f"""{head}
-{nav}
-  <main>
-    <nav class="border-b border-white/5 bg-zinc-950/80 px-4 py-3 text-sm text-zinc-500 sm:px-6" aria-label="Fil d'Ariane">
-      <div class="mx-auto max-w-6xl">
-        {hub_breadcrumb('Solutions anti-pollution — FAP, EGR, AdBlue')}
-      </div>
-    </nav>
-    <section class="relative overflow-hidden bg-gradient-to-b from-zinc-950 to-ink pb-16 pt-12 sm:pb-24 sm:pt-16 noise-bg">
-      <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-racing/15 to-transparent blur-3xl" aria-hidden="true"></div>
-      <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:grid lg:grid-cols-5 lg:items-center lg:gap-12">
-        <div class="lg:col-span-3">
-          <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#filter"></use></svg>&nbsp;solutions anti-pollution Lyon — FAP · EGR · AdBlue</p>
-          <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Solutions anti-pollution — FAP, EGR &amp; AdBlue à Lyon</h1>
-          <p class="text-lg text-zinc-400"><strong class="font-semibold text-zinc-200">Solutions anti-pollution Lyon</strong>&nbsp;: <strong class="font-semibold text-zinc-200">suppression définitive FAP, EGR et AdBlue</strong> par reprogrammation logicielle <strong class="font-semibold text-zinc-200">FoxFlash</strong> — fin des voyants, des régénérations et des frais de concession sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
-          <div class="mt-8 flex flex-wrap gap-4">
-            <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
-            <a href="https://wa.me/33603439954?text=Bonjour%2C%20suppression%20FAP%2FEGR%2FAdBlue%20Lyon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
-            <a href="index.html#contact" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">Devis anti-pollution<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
-          </div>
-        </div>
-        <div class="mt-10 lg:col-span-2 lg:mt-0">
-          <figure class="overflow-hidden rounded-2xl border border-white/10">
-            <div class="aspect-[4/5] max-h-[520px] bg-zinc-900/80 sm:aspect-video sm:max-h-none">
-              <img src="images/seo-reparation-voiture-lyon_1.jpg" alt="Suppression FAP, EGR et AdBlue par reprogrammation à Lyon — Mecanoo" width="1264" height="848" loading="eager" decoding="async" class="size-full object-cover object-center" />
-            </div>
-          </figure>
-        </div>
-      </div>
-    </section>
-    <section class="border-y border-white/5 bg-zinc-950 py-14 sm:py-20">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Nos solutions anti-pollution</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Chaque système dispose d'une page dédiée optimisée SEO — cliquez pour en savoir plus.</p>
-        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-{chr(10).join(cards)}
-        </div>
-      </div>
-    </section>
-    <section class="border-b border-white/5 bg-ink py-14 sm:py-20">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Autres domaines d'intervention — électronique &amp; diagnostic</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Mecanoo Lyon couvre aussi le clonage calculateurs, la reprogrammation moteur et le diagnostic valise OBD sur Lyon et sa métropole (69).</p>
-        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-{chr(10).join(other)}
-        </div>
-      </div>
-    </section>
-    <section id="faq" class="border-b border-white/5 bg-ink py-20 sm:py-24" aria-labelledby="antipollution-faq-heading">
-      <div class="mx-auto max-w-3xl px-4 sm:px-6">
-        <h2 id="antipollution-faq-heading" class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Questions fréquentes — anti-pollution Lyon</h2>
-        <p class="mt-4 text-lg text-zinc-400">Recherche Google : « suppression FAP Lyon », « vanne EGR bloquée 69 », « problème AdBlue Lyon ».</p>
-        <dl class="mt-10 space-y-6">
-{faq_items}
-        </dl>
-      </div>
-    </section>
-{LEGAL}
-    <section class="py-14 sm:py-20">
-      <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
-        <p class="text-lg font-medium text-white">Un devis suppression FAP, EGR ou AdBlue ?</p>
-        <p class="mt-3 text-zinc-400">Marque, modèle, année, motorisation, symptômes — réponse sous 24 h en général sur Lyon et sa métropole (69).</p>
-        <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-8 py-3.5 font-semibold text-white transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
-          <a href="https://wa.me/33603439954?text=Bonjour%2C%20suppression%20FAP%2FEGR%2FAdBlue%20Lyon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-8 py-3.5 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
-          <a href="index.html#contact" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-8 py-3.5 font-semibold text-zinc-200 transition hover:bg-white/10">Formulaire contact<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
-        </div>
-      </div>
-    </section>
-  </main>
-{render_footer("Bonjour%2C%20suppression%20FAP%2FEGR%2FAdBlue%20Lyon")}
-"""
-
-
 def build_services_hub():
     """services/index.html — Services clés auto & électronique (hub du pilier).
 
@@ -2605,7 +2061,6 @@ def build_services_hub():
         ("/service-reset-airbag-crash.html", "shield-alert", "Reset Crash Data après choc", "Effacement des données de collision sur calculateur après déclenchement."),
         ("/service-modules-electroniques.html", "microchip", "Modules électroniques", "Compteurs, FRM BMW et EZS Mercedes — réparation et clonage sur table."),
         ("/service-suppression-options.html", "sliders-horizontal", "Suppression d'options", "Limiteur, start/stop, feux de jour, menu — codage BSI / ECU."),
-        ("/service-adblue.html", "droplet", "Suppression AdBlue", "Défaut SCR et dosage — diagnostic et solution."),
         ("/services/programmation-electronique-ecu/", "circuit-board", "Programmation électronique ECU", "Clonage de calculateurs, réinitialisation de boîtiers (BSI, compteur) et réparation sur table — sur place ou par colis."),
     ]
     electronics = [HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href) for href, icon, title, desc in electronics_items]
@@ -2621,7 +2076,7 @@ def build_services_hub():
 
     import json
     faqs = [
-        ("Quels services pour les clés de voiture proposez-vous à Lyon ?", "Trois prestations clés : reproduction de clés et de télécommandes (doubles, réfection de cartes), création de clé au garage en cas de perte totale et ouverture de véhicule sans clé non destructive. Le pôle Électronique & calculateurs complète l'offre avec sept prestations : clonage ECU/TCU, virginisation, reset Crash Data, réparation de modules, suppression d'options, AdBlue et programmation électronique ECU."),
+        ("Quels services pour les clés de voiture proposez-vous à Lyon ?", "Trois prestations clés : reproduction de clés et de télécommandes (doubles, réfection de cartes), création de clé au garage en cas de perte totale et ouverture de véhicule sans clé non destructive. Le pôle Électronique & calculateurs complète l'offre avec quatre prestations : clonage ECU/TCU, virginisation, reset Crash Data et réparation de modules électroniques."),
         ("Pouvez-vous intervenir quand toutes les clés sont perdues ?", "Oui : lecture ou reprogrammation de l'immobiliseur, décodage mécanique et création d'une clé neuve au garage — Lyon et sa métropole (69), devis avant intervention."),
         ("L'ouverture de véhicule sans clé abîme-t-elle la voiture ?", "Non : l'ouverture non destructive préserve la carrosserie, le joint et la serrure, sans percement ni déformation. Le verrouillage est recontrôlé avec vous avant le départ."),
         ("Clonage ECU et programmation électronique, c'est la même chose ?", "Le clonage copie les données d'un calculateur vers un autre ; la réinitialisation remet un boîtier codé à un état recodable ; la réparation sur table traite la panne matérielle. La bonne approche est choisie après diagnostic."),
@@ -2675,9 +2130,9 @@ def build_services_hub():
         <div class="lg:col-span-3">
           <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-racing/30 bg-racing/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-racing"><svg class="h-3.5 w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#key-round"></use></svg>&nbsp;services clés auto &amp; électronique — Lyon 69 / métropole</p>
           <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Services clés auto &amp; électronique à Lyon</h1>
-          <p class="text-lg text-zinc-400">Trois prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé au garage</strong> en cas de perte totale et <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> — accueil au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>. Le pôle <strong class="font-semibold text-zinc-200">Électronique &amp; calculateurs</strong> regroupe sept prestations&nbsp;: clonage ECU/TCU, virginisation, reset Crash Data, réparation de modules, suppression d'options, AdBlue et programmation électronique ECU — sur place ou par colis sécurisé.</p>
+          <p class="text-lg text-zinc-400">Trois prestations urgentes, un seul interlocuteur&nbsp;: <strong class="font-semibold text-zinc-200">reproduction de clés et télécommandes</strong>, <strong class="font-semibold text-zinc-200">création de clé au garage</strong> en cas de perte totale et <strong class="font-semibold text-zinc-200">ouverture de véhicule non destructive</strong> — accueil au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>. Le pôle <strong class="font-semibold text-zinc-200">Électronique &amp; calculateurs</strong> regroupe quatre prestations&nbsp;: clonage ECU/TCU, virginisation, reset Crash Data et réparation de modules électroniques — sur place ou par colis sécurisé.</p>
           <div class="mt-8 flex flex-wrap gap-4">
-            <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
+            <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>Appeler</a>
             <a href="{wa}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/40 bg-[#25D366]/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-[#25D366]/18"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#message-circle"></use></svg>WhatsApp</a>
             <a href="{P}index.html#contact" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">Devis express à Lyon<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
           </div>
@@ -2703,7 +2158,7 @@ def build_services_hub():
     <section class="border-y border-white/5 bg-zinc-950 py-14 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Électronique &amp; calculateurs</h2>
-        <p class="mt-4 max-w-2xl text-zinc-400">Le pôle électronique automobile de Mecanoo&nbsp;: sept prestations dédiées, chacune avec sa page — sur place à Lyon et dans le Rhône (69) ou par envoi du boîtier en colis sécurisé partout en France.</p>
+        <p class="mt-4 max-w-2xl text-zinc-400">Le pôle électronique automobile de Mecanoo&nbsp;: quatre prestations dédiées, chacune avec sa page — sur place à Lyon et dans le Rhône (69) ou par envoi du boîtier en colis sécurisé partout en France.</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {chr(10).join(electronics)}
         </div>
@@ -2760,7 +2215,6 @@ def build_actualites():
         ("service-abs.html", "shield-alert", "Voyant ABS allumé", "Capteur de roue ou bloc hydraulique : lire les codes C0xxx avant de remplacer."),
         ("service-diagnostic.html", "scan-line", "Lire les codes défaut sans se tromper", "Ce que la valise OBD révèle — et pourquoi ne rien effacer à l'aveugle."),
         ("service-suppression-options.html", "sliders-horizontal", "Limiteur &amp; start/stop : ce qui se code", "Options désactivables dans la BSI / ECU, configuration d'origine sauvegardée."),
-        ("service-fap.html", "filter", "FAP saturé : les vraies options", "Régénérations bloquées, factures qui s'accumulent — ce que dit le diagnostic."),
     ]
     guides_html = "\n".join(
         HUB_CARDS.format(icon=icon, title=title, desc=desc, href=href)
@@ -2823,7 +2277,7 @@ def build_actualites():
         <h1 class="mb-6 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Actualités &amp; guides — électronique automobile à Lyon</h1>
         <p class="max-w-3xl text-lg text-zinc-400">Conseils de diagnostic, explications de pannes et nouveautés de nos prestations&nbsp;: de quoi comprendre le problème avant d'ouvrir le capot — <strong class="font-semibold text-zinc-200">Mecanoo</strong> intervient au garage sur Lyon et sa métropole <strong class="font-semibold text-zinc-200">(69)</strong>.</p>
         <div class="mt-8 flex flex-wrap gap-4">
-          <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>06&nbsp;03&nbsp;43&nbsp;99&nbsp;54</a>
+          <a href="tel:+33603439954" class="inline-flex items-center gap-2 rounded-xl bg-racing-strong px-6 py-3 font-semibold text-white shadow-xl shadow-racing/30 transition hover:bg-racing-strong/90"><svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#phone"></use></svg>Appeler</a>
           <a href="index.html#services" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 bg-white/5 px-6 py-3 font-semibold text-zinc-200 transition hover:bg-white/10">Toutes nos prestations<svg class="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow-right"></use></svg></a>
         </div>
       </div>
@@ -2871,12 +2325,6 @@ if __name__ == "__main__":
         out.parent.mkdir(parents=True, exist_ok=True)  # services/<slug>/
         out.write_text(build_page(svc), encoding="utf-8")
         print(f"Generated {out.relative_to(BASE)}")
-    hub = BASE / "service-reprogrammation.html"
-    hub.write_text(build_reprogrammation_hub(), encoding="utf-8")
-    print(f"Generated {hub.name}")
-    anti = BASE / "service-antipollution.html"
-    anti.write_text(build_antipollution_hub(), encoding="utf-8")
-    print(f"Generated {anti.name}")
     keys_hub = BASE / "services" / "index.html"
     keys_hub.parent.mkdir(parents=True, exist_ok=True)
     keys_hub.write_text(build_services_hub(), encoding="utf-8")
